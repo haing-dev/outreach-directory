@@ -2,9 +2,951 @@
  "weeks": [
   {
    "week": "2026-11-29",
-   "generated_at": "2026-11-29T10:39:20+00:00",
+   "generated_at": "2026-11-29T19:27:45+00:00",
    "checked": 30,
    "items": [
+    {
+     "type": "flag",
+     "entry_id": "broad-segre",
+     "entry_name": "Segre Lab",
+     "text": "The PI is still at Mass Eye and Ear / HMS with a Broad associate membership, so no move was found. Her title differs by source: the HMS Ophthalmology page says Associate Professor, and the lab site says Assistant Professor."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-segre",
+     "entry_name": "Segre Lab",
+     "text": "The listing is a Broad associate-member affiliation. The lab is based at Mass Eye and Ear, not at the Broad."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-segre",
+     "entry_name": "Segre Lab",
+     "text": "The team page gives no dates, so it may be out of date. The two postdocs' details could not be verified against other pages."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-segre",
+     "entry_name": "Segre Lab",
+     "text": "I left out the MSc students (Songtao Xu, Levi Svaren), the HST MD student (Mauricio Garcia), the bioinformaticists, the undergraduate interns and the alumni, because they are not PhD students or postdocs."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-segre",
+     "entry_name": "Segre Lab",
+     "text": "The lab site says the lab is recruiting postdocs, graduate students, biostatisticians and bioinformaticians."
+    },
+    {
+     "type": "flag",
+     "entry_id": "ebi-petsalaki",
+     "entry_name": "Petsalaki Group (visiting)",
+     "text": "The PI's title on the lab and members pages is \"Group Leader (Incoming/Outgoing)\". This suggests a transition, but the pages give no destination or date, and I found no announcement of a move. Check with the PI directly before contacting."
+    },
+    {
+     "type": "flag",
+     "entry_id": "ebi-petsalaki",
+     "entry_name": "Petsalaki Group (visiting)",
+     "text": "No PhD students are listed on the members page. The gallery caption names about 15 people by first name only, with no roles, so it cannot be used to identify students."
+    },
+    {
+     "type": "flag",
+     "entry_id": "ebi-petsalaki",
+     "entry_name": "Petsalaki Group (visiting)",
+     "text": "The members page shows email addresses in obfuscated form (e.g. 'srahimi [at] ebi.ac.uk'). I left email as null for the members and did not reconstruct addresses."
+    },
+    {
+     "type": "flag",
+     "entry_id": "ebi-petsalaki",
+     "entry_name": "Petsalaki Group (visiting)",
+     "text": "I found no Google Scholar profile, so scholar_url is null."
+    },
+    {
+     "type": "flag",
+     "entry_id": "ebi-petsalaki",
+     "entry_name": "Petsalaki Group (visiting)",
+     "text": "The members page shows no dates, so I could not tell how recently it was updated."
+    },
+    {
+     "type": "flag",
+     "entry_id": "ebi-cortes-ciriano",
+     "entry_name": "Cortes-Ciriano Group",
+     "text": "The official members page lists only one person, Carolin M. Sauer, as a 'Visitor' (not a postdoc or PhD student), so no current postdocs or PhD students could be verified. The roster may be outdated or incomplete."
+    },
+    {
+     "type": "flag",
+     "entry_id": "ebi-cortes-ciriano",
+     "entry_name": "Cortes-Ciriano Group",
+     "text": "PI's current institution is EMBL-EBI according to the lab page, and no move was found. The page was not dated, and the Scholar URL was not verified."
+    },
+    {
+     "type": "flag",
+     "entry_id": "ebi-cortes-ciriano",
+     "entry_name": "Cortes-Ciriano Group",
+     "text": "PhD students are recruited through the EMBL International PhD Programme, and candidates are discouraged from contacting the PI directly."
+    },
+    {
+     "type": "flag",
+     "entry_id": "ebi-cortes-ciriano",
+     "entry_name": "Cortes-Ciriano Group",
+     "text": "The group's profile says it is recruiting PhD students, postdocs and clinical research fellows."
+    },
+    {
+     "type": "flag",
+     "entry_id": "ebi-thornton",
+     "entry_name": "Thornton Group (visiting)",
+     "text": "The members page rendered no member list when fetched, so no postdocs or PhD students could be verified. The list is left empty rather than guessed."
+    },
+    {
+     "type": "flag",
+     "entry_id": "ebi-thornton",
+     "entry_name": "Thornton Group (visiting)",
+     "text": "The lab page says the group can no longer take new students, trainees or postdoctoral fellows."
+    },
+    {
+     "type": "flag",
+     "entry_id": "ebi-thornton",
+     "entry_name": "Thornton Group (visiting)",
+     "text": "Search results say Thornton retired as EMBL-EBI Director in 2024 and the Royal Society lists her as Director Emeritus. She still appears to lead a small research group at EMBL-EBI, so no move to another institution was found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "ebi-thornton",
+     "entry_name": "Thornton Group (visiting)",
+     "text": "She was awarded the Royal Society Croonian Medal and Lecture (reported by EMBL in 2026)."
+    },
+    {
+     "type": "flag",
+     "entry_id": "ebi-thornton",
+     "entry_name": "Thornton Group (visiting)",
+     "text": "The student would need a UK visa, and the group is not recruiting."
+    },
+    {
+     "type": "flag",
+     "entry_id": "ebi-ewald",
+     "entry_name": "Ewald Group",
+     "text": "PI is a recently appointed EMBL-EBI Group Leader; EBI news announced the appointment in September 2025."
+    },
+    {
+     "type": "flag",
+     "entry_id": "ebi-ewald",
+     "entry_name": "Ewald Group",
+     "text": "An EMBL people-directory entry lists her as 'Visitor' in the Ewald group. This is likely outdated, because the EBI pages give Group Leader."
+    },
+    {
+     "type": "flag",
+     "entry_id": "ebi-ewald",
+     "entry_name": "Ewald Group",
+     "text": "The group has a separate site, https://ewaldlab.org/. It says it has more detailed and up-to-date information, and its Team page was not checked."
+    },
+    {
+     "type": "flag",
+     "entry_id": "ebi-ewald",
+     "entry_name": "Ewald Group",
+     "text": "Members page does not give individual research focuses or years, so member focus is the group focus."
+    },
+    {
+     "type": "flag",
+     "entry_id": "ebi-ewald",
+     "entry_name": "Ewald Group",
+     "text": "Emails are published in 'name [at] ebi.ac.uk' format on the EBI members page and are written out here."
+    },
+    {
+     "type": "members_changed",
+     "entry_id": "ebi-lees",
+     "entry_name": "Lees Group",
+     "text": "joined: Benjamin Maier, Jackie (Lily) Toussaint, Leonie Johanna Lorenz, Ou-li Xie; left: Jackie Toussaint, Johanna von Wachsmann, Leonie Lorenz, Ouli Xie"
+    },
+    {
+     "type": "flag",
+     "entry_id": "ebi-lees",
+     "entry_name": "Lees Group",
+     "text": "The PI is still at EMBL-EBI. I found no move."
+    },
+    {
+     "type": "flag",
+     "entry_id": "ebi-lees",
+     "entry_name": "Lees Group",
+     "text": "The EMBL-EBI members page lists no research focus for anyone. Member focus lines come from the group's own site, bacpop.org/group."
+    },
+    {
+     "type": "flag",
+     "entry_id": "ebi-lees",
+     "entry_name": "Lees Group",
+     "text": "Jackie Toussaint is a Predoctoral Fellow on the EMBL-EBI page but a postdoctoral fellow on bacpop.org. I listed them as a PhD student, so check this."
+    },
+    {
+     "type": "flag",
+     "entry_id": "ebi-lees",
+     "entry_name": "Lees Group",
+     "text": "Benjamin Maier is on the EMBL-EBI members page but not on bacpop.org, so they may have left or the page may be stale."
+    },
+    {
+     "type": "flag",
+     "entry_id": "ebi-lees",
+     "entry_name": "Lees Group",
+     "text": "Matt Russell's email differs between the two sources (marussel@ on EBI, mjrussell@ on bacpop.org). I used the EBI one."
+    },
+    {
+     "type": "flag",
+     "entry_id": "ebi-saez-rodriguez",
+     "entry_name": "Saez-Rodriguez Group",
+     "text": "PI is still at EMBL-EBI. He was appointed Head of Research there in 2024, and the lab page also lists a Heidelberg University affiliation. No move found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "ebi-saez-rodriguez",
+     "entry_name": "Saez-Rodriguez Group",
+     "text": "The members page does not give research focus or year of study, so those fields are null or only note the fellowship type."
+    },
+    {
+     "type": "flag",
+     "entry_id": "ebi-saez-rodriguez",
+     "entry_name": "Saez-Rodriguez Group",
+     "text": "Several people are marked 'Visiting' fellows, and three postdocs are on named programme fellowships (EIPOD, ESPOD, EAZPOD). Their status was taken from the page as listed."
+    },
+    {
+     "type": "flag",
+     "entry_id": "ebi-saez-rodriguez",
+     "entry_name": "Saez-Rodriguez Group",
+     "text": "PhD students are recruited through the EMBL International PhD Programme. Informal enquiries go to saezlab@ebi.ac.uk."
+    },
+    {
+     "type": "flag",
+     "entry_id": "ebi-saez-rodriguez",
+     "entry_name": "Saez-Rodriguez Group",
+     "text": "The group's own site, saezlab.org, is said to be more up to date. Its /team page could not be read, so this roster may differ from it."
+    },
+    {
+     "type": "flag",
+     "entry_id": "ebi-goldman",
+     "entry_name": "Goldman Group",
+     "text": "No PI move found: Goldman is still listed at EMBL-EBI."
+    },
+    {
+     "type": "flag",
+     "entry_id": "ebi-goldman",
+     "entry_name": "Goldman Group",
+     "text": "The members page gives no research focus for anyone. It also gives no year for any student or postdoc, and I did not check the profile pages for these."
+    },
+    {
+     "type": "flag",
+     "entry_id": "ebi-goldman",
+     "entry_name": "Goldman Group",
+     "text": "The page says 'Predoctoral Fellow', and I treated that as PhD student."
+    },
+    {
+     "type": "flag",
+     "entry_id": "ebi-goldman",
+     "entry_name": "Goldman Group",
+     "text": "Samuel Martin (Scientist in Molecular Evolution) is staff, so I left him out."
+    },
+    {
+     "type": "flag",
+     "entry_id": "ebi-goldman",
+     "entry_name": "Goldman Group",
+     "text": "I left out the visitors Andrea Rubbi, Fajia Sun, Lukas Weilguny, Nicola De Maio and Roman Sokolovskii."
+    },
+    {
+     "type": "flag",
+     "entry_id": "ebi-finn",
+     "entry_name": "Finn Group (Microbiome Informatics)",
+     "text": "The PI is still at EMBL-EBI. No move found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "ebi-finn",
+     "entry_name": "Finn Group (Microbiome Informatics)",
+     "text": "The members page gives no individual research focus or start year, so the 'focus' entries are generic and 'year' is null."
+    },
+    {
+     "type": "flag",
+     "entry_id": "ebi-finn",
+     "entry_name": "Finn Group (Microbiome Informatics)",
+     "text": "Emails come from the page's '[at] ebi.ac.uk' format and are read as name@ebi.ac.uk."
+    },
+    {
+     "type": "flag",
+     "entry_id": "ebi-finn",
+     "entry_name": "Finn Group (Microbiome Informatics)",
+     "text": "'Predoctoral Fellow' is treated as PhD student. These fellows may be EMBL-EBI predocs enrolled elsewhere, which was not verified."
+    },
+    {
+     "type": "flag",
+     "entry_id": "ebi-finn",
+     "entry_name": "Finn Group (Microbiome Informatics)",
+     "text": "Ellen Cameron (Visitor) and Licheng Zong (Unpaid Visitor) are excluded because they are visitors."
+    },
+    {
+     "type": "flag",
+     "entry_id": "ebi-keane",
+     "entry_name": "Keane Group (visiting)",
+     "text": "The EMBL people page lists the PI as 'Visiting Group Leader (outgoing)', so the group appears to be winding down. Confirm his status before contacting."
+    },
+    {
+     "type": "flag",
+     "entry_id": "ebi-keane",
+     "entry_name": "Keane Group (visiting)",
+     "text": "The members page loaded with no member entries, so no postdocs or PhD students could be verified."
+    },
+    {
+     "type": "flag",
+     "entry_id": "ebi-keane",
+     "entry_name": "Keane Group (visiting)",
+     "text": "No Google Scholar link was found on the official pages. The EMBL profile lists ORCID 0000-0001-7532-6898."
+    },
+    {
+     "type": "flag",
+     "entry_id": "ebi-keane",
+     "entry_name": "Keane Group (visiting)",
+     "text": "The PI's EMBL-EBI role (Team Leader, EGA/EVA) and his visiting group leader status are described inconsistently across profiles."
+    },
+    {
+     "type": "flag",
+     "entry_id": "ebi-uhlmann",
+     "entry_name": "Uhlmann Group (visiting)",
+     "text": "PI has moved: she is Assistant Professor at the University of Zurich (Department of Molecular Life Sciences, BioVisionCenter) since 2024, and the EBI page marks her as 'Visiting Group Leader (outgoing)'."
+    },
+    {
+     "type": "flag",
+     "entry_id": "ebi-uhlmann",
+     "entry_name": "Uhlmann Group (visiting)",
+     "text": "The EBI members page lists no PhD students. It lists one postdoc and one visitor (Callum Tromans-Coia, not included because visitors are not postdocs or PhD students)."
+    },
+    {
+     "type": "flag",
+     "entry_id": "ebi-uhlmann",
+     "entry_name": "Uhlmann Group (visiting)",
+     "text": "The UZH group members page (/en/research/uhlmann/groupmembers.html) was not opened, so the Zurich group's students and postdocs are not covered. It is probably the better place to look."
+    },
+    {
+     "type": "flag",
+     "entry_id": "ebi-uhlmann",
+     "entry_name": "Uhlmann Group (visiting)",
+     "text": "The student may need a UK visa for EMBL-EBI roles. Switzerland would also need a permit."
+    },
+    {
+     "type": "flag",
+     "entry_id": "ebi-uhlmann",
+     "entry_name": "Uhlmann Group (visiting)",
+     "text": "Google Scholar URL not verified."
+    },
+    {
+     "type": "flag",
+     "entry_id": "crick-fr-hlich",
+     "entry_name": "Dynamics of Living Systems Laboratory",
+     "text": "I could not open any Crick page directly (HTTP 403). The member list comes only from a search-result summary of the members page, so it is unverified and may be out of date."
+    },
+    {
+     "type": "flag",
+     "entry_id": "crick-fr-hlich",
+     "entry_name": "Dynamics of Living Systems Laboratory",
+     "text": "Roles, years, research focuses and profile links for the members could not be checked. No emails were seen."
+    },
+    {
+     "type": "flag",
+     "entry_id": "crick-fr-hlich",
+     "entry_name": "Dynamics of Living Systems Laboratory",
+     "text": "Staff excluded from the member list: Branwen Snelling (Senior Data Scientist) and Yoana Arroyo Berdugo (Senior Laboratory Research Scientist)."
+    },
+    {
+     "type": "flag",
+     "entry_id": "crick-fr-hlich",
+     "entry_name": "Dynamics of Living Systems Laboratory",
+     "text": "Job-board listings for a postdoctoral fellow in the lab appeared in the results (ISCB and workincharities). The ISCB one is marked expired, so the lab may be recruiting or have recruited recently."
+    },
+    {
+     "type": "flag",
+     "entry_id": "crick-fr-hlich",
+     "entry_name": "Dynamics of Living Systems Laboratory",
+     "text": "Fröhlich is listed as Group Leader at the Crick on the pages found. I saw no sign of a move, but I could not confirm this on the Crick pages themselves."
+    },
+    {
+     "type": "flag",
+     "entry_id": "crick-briscoe",
+     "entry_name": "Developmental Dynamics Laboratory",
+     "text": "PI is still at the Francis Crick Institute (no move found)."
+    },
+    {
+     "type": "flag",
+     "entry_id": "crick-briscoe",
+     "entry_name": "Developmental Dynamics Laboratory",
+     "text": "The lab people page shows no last-updated date. Its footer reads © 2026."
+    },
+    {
+     "type": "flag",
+     "entry_id": "crick-briscoe",
+     "entry_name": "Developmental Dynamics Laboratory",
+     "text": "The Crick members page returned 403, so I could not open it. A search snippet suggested it also lists Tiago Rito as a postdoc, and he is not on the lab site. I did not verify this, so I left him out."
+    },
+    {
+     "type": "flag",
+     "entry_id": "crick-briscoe",
+     "entry_name": "Developmental Dynamics Laboratory",
+     "text": "Year of study is not listed for any member."
+    },
+    {
+     "type": "flag",
+     "entry_id": "crick-briscoe",
+     "entry_name": "Developmental Dynamics Laboratory",
+     "text": "The Crick page lists 2026 PhD projects with Briscoe, which go through the Crick PhD programme. The PI's lab site says a speculative enquiry for a postdoc needs a CV, a research statement and two referees."
+    },
+    {
+     "type": "flag",
+     "entry_id": "crick-luscombe",
+     "entry_name": "Bioinformatics and Computational Biology Laboratory",
+     "text": "The Crick lab page and its members page returned HTTP 403, so I could not read them. The Crick roster is unverified and the member list above comes from the OIST unit only."
+    },
+    {
+     "type": "flag",
+     "entry_id": "crick-luscombe",
+     "entry_name": "Bioinformatics and Computational Biology Laboratory",
+     "text": "Possible PI move: OIST lists Luscombe as Professor of the Genomics and Regulatory Systems Unit since 2021. He was Dean of Research there from 2022 to 2024. The 2023 Crick faculty overview still listed him, so he may hold a part-time or joint Crick role. Verify his current status directly."
+    },
+    {
+     "type": "flag",
+     "entry_id": "crick-luscombe",
+     "entry_name": "Bioinformatics and Computational Biology Laboratory",
+     "text": "Searches turned up no postdocs, only former members. The OIST unit lists Charles Plessy as a senior staff scientist and two technicians, and none of them count as postdocs."
+    },
+    {
+     "type": "flag",
+     "entry_id": "crick-luscombe",
+     "entry_name": "Bioinformatics and Computational Biology Laboratory",
+     "text": "The OIST page at groups.oist.jp/node/882 redirected to a login, so I did not read it directly. Its details come from search snippets."
+    },
+    {
+     "type": "flag",
+     "entry_id": "crick-luscombe",
+     "entry_name": "Bioinformatics and Computational Biology Laboratory",
+     "text": "The student would need a visa for Japan or the UK. The OIST focus is far from cancer genomics."
+    },
+    {
+     "type": "flag",
+     "entry_id": "crick-turajlic",
+     "entry_name": "Cancer Dynamics Laboratory",
+     "text": "PI MOVED: the CRUK Manchester profile says Turajlic became Director of the CRUK Manchester Institute in 2025 and is now a Senior Group Leader there. The Cancer Dynamics group is listed there. She was previously a Crick Group Leader from 2019."
+    },
+    {
+     "type": "flag",
+     "entry_id": "crick-turajlic",
+     "entry_name": "Cancer Dynamics Laboratory",
+     "text": "The Crick lab page (listed as the discovery URL) returned HTTP 403, so I could not open it. Whether it is still live or lists any members is unverified."
+    },
+    {
+     "type": "flag",
+     "entry_id": "crick-turajlic",
+     "entry_name": "Cancer Dynamics Laboratory",
+     "text": "The Crick vacancies page, seen only through search snippets, is inconsistent. One section says the group is recruiting PhD students, postdocs and bioinformaticians, and another says there are no vacancies."
+    },
+    {
+     "type": "flag",
+     "entry_id": "crick-turajlic",
+     "entry_name": "Cancer Dynamics Laboratory",
+     "text": "The Manchester group page and the PI profile list no postdocs or PhD students, so no current members could be verified. The member list is deliberately empty rather than guessed."
+    },
+    {
+     "type": "flag",
+     "entry_id": "crick-turajlic",
+     "entry_name": "Cancer Dynamics Laboratory",
+     "text": "An older ICR directory listing, seen only in search results, names one Cancer Dynamics undergraduate (Ashley Tsoi). That person is not a postdoc or PhD student, so I excluded them."
+    },
+    {
+     "type": "members_changed",
+     "entry_id": "crick-santos",
+     "entry_name": "Quantitative Stem Cell Biology Laboratory",
+     "text": "joined: Joe Padgett, Oliver Inge"
+    },
+    {
+     "type": "flag",
+     "entry_id": "crick-santos",
+     "entry_name": "Quantitative Stem Cell Biology Laboratory",
+     "text": "Crick pages returned 403, so the people page was not opened directly; the roster comes from a search-result summary and the page date is unknown"
+    },
+    {
+     "type": "flag",
+     "entry_id": "crick-santos",
+     "entry_name": "Quantitative Stem Cell Biology Laboratory",
+     "text": "Borzo Gharibi (Principal Laboratory Research Scientist) is staff and was excluded"
+    },
+    {
+     "type": "flag",
+     "entry_id": "crick-santos",
+     "entry_name": "Quantitative Stem Cell Biology Laboratory",
+     "text": "No PI move found; the Crick still lists the lab"
+    },
+    {
+     "type": "flag",
+     "entry_id": "crick-santos",
+     "entry_name": "Quantitative Stem Cell Biology Laboratory",
+     "text": "Senior Laboratory Research Scientist job ads from 2024 and early 2026 suggest the lab is hiring"
+    },
+    {
+     "type": "flag",
+     "entry_id": "crick-santos",
+     "entry_name": "Quantitative Stem Cell Biology Laboratory",
+     "text": "The UK role would likely need a visa"
+    },
+    {
+     "type": "members_changed",
+     "entry_id": "crick-hadjivasiliou",
+     "entry_name": "Mathematical and Physical Biology Laboratory",
+     "text": "left: Dana Fakhreddine"
+    },
+    {
+     "type": "flag",
+     "entry_id": "crick-hadjivasiliou",
+     "entry_name": "Mathematical and Physical Biology Laboratory",
+     "text": "The Crick lab, members and profile pages all returned HTTP 403, so I could not open them. The member list comes from search-result snippets. It is undated and may be incomplete or out of date."
+    },
+    {
+     "type": "flag",
+     "entry_id": "crick-hadjivasiliou",
+     "entry_name": "Mathematical and Physical Biology Laboratory",
+     "text": "The PI is still listed as a Crick group leader in current search results, so I found no sign of a move. I did not verify this on the official page."
+    },
+    {
+     "type": "flag",
+     "entry_id": "crick-hadjivasiliou",
+     "entry_name": "Mathematical and Physical Biology Laboratory",
+     "text": "The snippets also listed Dana Fakhreddine (visiting PhD student) and Harry Booth (senior lab research scientist). I excluded both as visiting or staff."
+    },
+    {
+     "type": "flag",
+     "entry_id": "crick-hadjivasiliou",
+     "entry_name": "Mathematical and Physical Biology Laboratory",
+     "text": "Member years, emails and the Google Scholar URL were not verified."
+    },
+    {
+     "type": "flag",
+     "entry_id": "crick-hadjivasiliou",
+     "entry_name": "Mathematical and Physical Biology Laboratory",
+     "text": "The role is in the UK. The student may need a visa."
+    },
+    {
+     "type": "members_changed",
+     "entry_id": "lmb-cardona",
+     "entry_name": "Cardona Group (connectomics)",
+     "text": "left: Yijie Yin"
+    },
+    {
+     "type": "flag",
+     "entry_id": "lmb-cardona",
+     "entry_name": "Cardona Group (connectomics)",
+     "text": "Roles are not given on the lab page or the LMB page, so postdocs and PhD students could not be told apart. The members list is therefore left empty rather than guessed."
+    },
+    {
+     "type": "flag",
+     "entry_id": "lmb-cardona",
+     "entry_name": "Cardona Group (connectomics)",
+     "text": "Current names on the lab page: Elizabeth Barsotti, Jiaqi Chen, Marc Corrales, Ana Correia, Damian Demarest, Saroja Ellendula, Daniel Franco Barranco, Samia Mohinta, Viggo Tröback, Scott Wilson, Yudi Wu, Yijie Yin. The LMB page also lists Andre Ferreira Castro, Peter Hague, Daniel Lopez-Daikou and Al"
+    },
+    {
+     "type": "flag",
+     "entry_id": "lmb-cardona",
+     "entry_name": "Cardona Group (connectomics)",
+     "text": "The two pages disagree. The lab page lists André Castro as a 2020–2023 postdoc alumnus, but the LMB page lists Andre Ferreira Castro as a current member."
+    },
+    {
+     "type": "flag",
+     "entry_id": "lmb-cardona",
+     "entry_name": "Cardona Group (connectomics)",
+     "text": "The lab page says 'Last updated: March 5th, 2024', but it includes 2025 preprints and an alumni entry running to 2026."
+    },
+    {
+     "type": "flag",
+     "entry_id": "lmb-cardona",
+     "entry_name": "Cardona Group (connectomics)",
+     "text": "No move was found. The PI is still listed at MRC LMB, and I did not check a second source for the current date."
+    },
+    {
+     "type": "flag",
+     "entry_id": "lmb-murshudov",
+     "entry_name": "Murshudov Group (Computational structural biology)",
+     "text": "The group page lists names only, without roles, so no postdoc or PhD student could be confirmed. Names listed: Lucrezia Catapano, Jordan Dialpuri, Paul Emsley (leads the Coot team), Fei Long, Martin Maly, Alexander Shtyrov."
+    },
+    {
+     "type": "flag",
+     "entry_id": "lmb-murshudov",
+     "entry_name": "Murshudov Group (Computational structural biology)",
+     "text": "The members list differs between pages. An older LMB profile omitted Martin Maly, and the search snippet for the current page didn't show Jordan Dialpuri."
+    },
+    {
+     "type": "flag",
+     "entry_id": "lmb-murshudov",
+     "entry_name": "Murshudov Group (Computational structural biology)",
+     "text": "No lab email is published. The page only has a contact form."
+    },
+    {
+     "type": "flag",
+     "entry_id": "lmb-murshudov",
+     "entry_name": "Murshudov Group (Computational structural biology)",
+     "text": "The Google Scholar link on the LMB page is malformed. The scholar_url above is inferred from the user ID in that link."
+    },
+    {
+     "type": "flag",
+     "entry_id": "lmb-murshudov",
+     "entry_name": "Murshudov Group (Computational structural biology)",
+     "text": "I did not see any sign of a move: the LMB page still lists the PI at the MRC LMB."
+    },
+    {
+     "type": "members_changed",
+     "entry_id": "lmb-jefferis",
+     "entry_name": "Jefferis Group (connectomics)",
+     "text": "left: Catherine Whittle, Florian Kämpf, Isabella Beckett, Markus Pleijzier, Sebastian Cachero, Shahar Frechter, Tomke Stürner"
+    },
+    {
+     "type": "flag",
+     "entry_id": "lmb-jefferis",
+     "entry_name": "Jefferis Group (connectomics)",
+     "text": "No move found: PI remains at MRC LMB, with a joint Zoology (Cambridge) connectomics group."
+    },
+    {
+     "type": "flag",
+     "entry_id": "lmb-jefferis",
+     "entry_name": "Jefferis Group (connectomics)",
+     "text": "The official LMB page lists names only (Hana Babić, Isabella Beckett, Sebastian Cachero, Shahar Frechter, Florian Kampf, Myrto Mitletton, Philipp Schlegel, Tomke Stuerner, Catherine Whittle) with no roles, so postdocs and PhD students could not be confirmed. I did not list them as members."
+    },
+    {
+     "type": "flag",
+     "entry_id": "lmb-jefferis",
+     "entry_name": "Jefferis Group (connectomics)",
+     "text": "The Zoology team page (17 members) gives roles such as research associate, research assistant and senior staff, but does not identify any PhD students or postdocs."
+    },
+    {
+     "type": "flag",
+     "entry_id": "lmb-jefferis",
+     "entry_name": "Jefferis Group (connectomics)",
+     "text": "The informal lab people page (flybrain.mrc-lmb.cam.ac.uk/jefferislabwebsite/people) looks outdated, and I did not open it."
+    },
+    {
+     "type": "flag",
+     "entry_id": "lmb-jefferis",
+     "entry_name": "Jefferis Group (connectomics)",
+     "text": "Contact for the lab, per the search summary: jefferis@mrc-lmb.cam.ac.uk. The Zoology page lists gsxej2@cam.ac.uk for the PI."
+    },
+    {
+     "type": "flag",
+     "entry_id": "lmb-greener",
+     "entry_name": "Greener Group (biomolecular simulation / force fields)",
+     "text": "No PI move found: Greener is still listed at the MRC LMB."
+    },
+    {
+     "type": "flag",
+     "entry_id": "lmb-greener",
+     "entry_name": "Greener Group (biomolecular simulation / force fields)",
+     "text": "The members page gives no start years or emails, so year and email are null."
+    },
+    {
+     "type": "flag",
+     "entry_id": "lmb-greener",
+     "entry_name": "Greener Group (biomolecular simulation / force fields)",
+     "text": "Ben Lehner (Wellcome Sanger Institute) is listed as an affiliated LMB Fellow. He is not a group member and is excluded from the list. His genomics work is closer to the student's interests than the group's own work."
+    },
+    {
+     "type": "flag",
+     "entry_id": "lmb-greener",
+     "entry_name": "Greener Group (biomolecular simulation / force fields)",
+     "text": "The LMB page lists members by name only, without roles. Roles come from the lab's own members page."
+    },
+    {
+     "type": "flag",
+     "entry_id": "lmb-greener",
+     "entry_name": "Greener Group (biomolecular simulation / force fields)",
+     "text": "I did not check the date the members page was last updated. The alumni list includes entries dated 2026, so it appears current."
+    },
+    {
+     "type": "flag",
+     "entry_id": "lmb-kornfeld",
+     "entry_name": "Kornfeld Group (connectomics)",
+     "text": "The lab site (kornfeldlab.org/team) lists 2 postdocs and 5 PhD students. The LMB page lists only Aldea, Araujo, Medina and Sorokina (plus Alexandra Hovest in one fetch and Teresa Wood in one search summary). Hemesath, Rieger and Willenberg do not appear on the LMB page. They may still be based at th"
+    },
+    {
+     "type": "flag",
+     "entry_id": "lmb-kornfeld",
+     "entry_name": "Kornfeld Group (connectomics)",
+     "text": "The PI moved to the MRC LMB in 2024 as a new Group Leader, having started a group at the Max Planck Institute for Biological Intelligence in 2021. The LMB is the current institution."
+    },
+    {
+     "type": "flag",
+     "entry_id": "lmb-kornfeld",
+     "entry_name": "Kornfeld Group (connectomics)",
+     "text": "No member emails are published on the lab page. The LMB page gives only a contact form, and jkornfeld@mrclmb.ac.uk is inferred, not confirmed, so it is left out."
+    },
+    {
+     "type": "flag",
+     "entry_id": "lmb-kornfeld",
+     "entry_name": "Kornfeld Group (connectomics)",
+     "text": "Year of study is not listed for any member."
+    },
+    {
+     "type": "flag",
+     "entry_id": "lmb-kornfeld",
+     "entry_name": "Kornfeld Group (connectomics)",
+     "text": "Profile links are personal (LinkedIn, GitHub, Bluesky), not official university pages."
+    },
+    {
+     "type": "members_changed",
+     "entry_id": "lmb-clatworthy",
+     "entry_name": "Clatworthy Group (tissue immunology, single-cell genomics)",
+     "text": "left: Alyssa Nichols, Andy Stewart, Benjy Tan, Dennis Wang, Dominic McGovern, Emily Beltran, James McCaffrey, Karen Neish, Ping-Huang Tsai"
+    },
+    {
+     "type": "flag",
+     "entry_id": "lmb-clatworthy",
+     "entry_name": "Clatworthy Group (tissue immunology, single-cell genomics)",
+     "text": "The PI is still at MRC LMB. No move was found. She also holds a University of Cambridge professorship and a Sanger Associate Faculty role."
+    },
+    {
+     "type": "flag",
+     "entry_id": "lmb-clatworthy",
+     "entry_name": "Clatworthy Group (tissue immunology, single-cell genomics)",
+     "text": "The current LMB page lists 33 names with no roles, so the postdoc and PhD student roster could not be verified. Only Nathan Richoz is labelled (senior postdoc), so the member list is incomplete."
+    },
+    {
+     "type": "flag",
+     "entry_id": "lmb-clatworthy",
+     "entry_name": "Clatworthy Group (tissue immunology, single-cell genomics)",
+     "text": "The lab's own members page (clatworthylab.github.io) is dated January 2021, with alumni entries through 2022. It is out of date and I did not use it to assign current roles."
+    },
+    {
+     "type": "flag",
+     "entry_id": "lmb-clatworthy",
+     "entry_name": "Clatworthy Group (tissue immunology, single-cell genomics)",
+     "text": "Names on the 2021-22 page that also appear on the current LMB list include Kevin Loudon, Benjamin Stewart, Andrew Stewart, Ondrej Suchanek, James McCaffrey, Rory Fitzroy, Yang Cao and Dimple Patel. Several of these were clinicians, clinical lecturers or staff, and their current roles are unconfirmed"
+    },
+    {
+     "type": "flag",
+     "entry_id": "lmb-clatworthy",
+     "entry_name": "Clatworthy Group (tissue immunology, single-cell genomics)",
+     "text": "No emails are published. The LMB offers only contact forms."
+    },
+    {
+     "type": "members_changed",
+     "entry_id": "lmb-scheres",
+     "entry_name": "Scheres Group (cryo-EM computational methods, RELION)",
+     "text": "joined: Sofia Lövestam; left: Sofia Lovestam"
+    },
+    {
+     "type": "flag",
+     "entry_id": "lmb-scheres",
+     "entry_name": "Scheres Group (cryo-EM computational methods, RELION)",
+     "text": "PI is still at MRC LMB, Cambridge. No move found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "lmb-scheres",
+     "entry_name": "Scheres Group (cryo-EM computational methods, RELION)",
+     "text": "The LMB research-leader page also lists Chloe Fisher, Daniel Ji, Bogdan Toader and Alexey Murzin. They are not on the group's people page, so their roles are unverified and I left them out."
+    },
+    {
+     "type": "flag",
+     "entry_id": "lmb-scheres",
+     "entry_name": "Scheres Group (cryo-EM computational methods, RELION)",
+     "text": "Simon Knoblauch's role is inconsistent on the people page (labelled post-doc, bio says PhD student). I listed him as a PhD student based on the bio."
+    },
+    {
+     "type": "flag",
+     "entry_id": "lmb-scheres",
+     "entry_name": "Scheres Group (cryo-EM computational methods, RELION)",
+     "text": "No member emails or personal profile pages are published. The page says to email Scheres directly for postdoc enquiries but gives no address."
+    },
+    {
+     "type": "flag",
+     "entry_id": "lmb-scheres",
+     "entry_name": "Scheres Group (cryo-EM computational methods, RELION)",
+     "text": "I did not verify a working Google Scholar URL. The link on the LMB page appeared malformed."
+    },
+    {
+     "type": "flag",
+     "entry_id": "nygc-landau",
+     "entry_name": "Landau Lab",
+     "text": "The PI has not moved. He is still at NYGC and Weill Cornell Medicine. A 2026 lab news item says he was named inaugural Chair of Weill Cornell's Department of Systems and Computational Biomedicine in August 2026."
+    },
+    {
+     "type": "flag",
+     "entry_id": "nygc-landau",
+     "entry_name": "Landau Lab",
+     "text": "I could not read the People page text. The member names and roles come from a search-result summary of that page and are not verified. Please check them against the live page."
+    },
+    {
+     "type": "flag",
+     "entry_id": "nygc-landau",
+     "entry_name": "Landau Lab",
+     "text": "Per the same summary, the People page header reads 'Current Lab Members' but may be out of date. Some people also appear on the alumni page."
+    },
+    {
+     "type": "flag",
+     "entry_id": "nygc-landau",
+     "entry_name": "Landau Lab",
+     "text": "Sang-Ho Yoon appears as a postdoc in a lab news item but not on the People list I saw, so I left them out."
+    },
+    {
+     "type": "flag",
+     "entry_id": "nygc-landau",
+     "entry_name": "Landau Lab",
+     "text": "I excluded Husain Danish, an MSKCC neuro-oncology fellow, as a non-postdoc, and excluded staff such as Theo Botella, Catherine Potenski, Jane Park and Ivan Raimondi."
+    },
+    {
+     "type": "members_changed",
+     "entry_id": "nygc-knowles",
+     "entry_name": "Knowles Lab",
+     "text": "joined: Arghamitra Talukder, Isabella Grabski; left: Arghamitra (Argha) Talukder, Isabella (Izzy) Grabski"
+    },
+    {
+     "type": "flag",
+     "entry_id": "nygc-knowles",
+     "entry_name": "Knowles Lab",
+     "text": "The NYGC lab page (the discovery URL) lists no members. The roster comes from the lab site, whose people section is the #people anchor on the home page."
+    },
+    {
+     "type": "flag",
+     "entry_id": "nygc-knowles",
+     "entry_name": "Knowles Lab",
+     "text": "https://daklab.github.io redirects to daklab.org."
+    },
+    {
+     "type": "flag",
+     "entry_id": "nygc-knowles",
+     "entry_name": "Knowles Lab",
+     "text": "I could only read the first 100,000 of about 230,000 characters of the lab homepage, so the roster could be incomplete. I did not read the section after that."
+    },
+    {
+     "type": "flag",
+     "entry_id": "nygc-knowles",
+     "entry_name": "Knowles Lab",
+     "text": "Member focus areas, years, emails and profile links were not verified. Each member's focus is a placeholder to fill in from their own pages."
+    },
+    {
+     "type": "flag",
+     "entry_id": "nygc-knowles",
+     "entry_name": "Knowles Lab",
+     "text": "The PI's title differs between sources: Assistant Professor on the NYGC page, Associate Professor on a 2026 Columbia CV."
+    },
+    {
+     "type": "flag",
+     "entry_id": "nygc-g-rsoy",
+     "entry_name": "Gürsoy Lab",
+     "text": "PI MOVED: Gürsoy is now at the University of Cambridge (DAMTP, plus a wet lab in Genetics). The NYGC listing is outdated. The NYGC faculty-labs page did not list her lab, and her Columbia/NYGC affiliations appear to be legacy."
+    },
+    {
+     "type": "flag",
+     "entry_id": "nygc-g-rsoy",
+     "entry_name": "Gürsoy Lab",
+     "text": "The members page shows no years, and I did not see a last-updated date."
+    },
+    {
+     "type": "flag",
+     "entry_id": "nygc-g-rsoy",
+     "entry_name": "Gürsoy Lab",
+     "text": "The page mixes Cambridge and Columbia PhD students, so some Columbia-based students may be alumni or transitioning. Check before contacting."
+    },
+    {
+     "type": "flag",
+     "entry_id": "nygc-g-rsoy",
+     "entry_name": "Gürsoy Lab",
+     "text": "Email addresses were shown on the page in obfuscated form ('xx at cam.ac.uk') and are reconstructed here. Verify them before use."
+    },
+    {
+     "type": "flag",
+     "entry_id": "nygc-g-rsoy",
+     "entry_name": "Gürsoy Lab",
+     "text": "The members page may be out of date, because Columbia's DBMI trainee pages also list Florent Pollet and Seungwan Hong with her. They do not appear on g2lab.org/people, so I left them out."
+    },
+    {
+     "type": "flag",
+     "entry_id": "nygc-iossifov",
+     "entry_name": "Iossifov Lab",
+     "text": "Neither the NYGC lab page nor iossifovlab.com lists any postdocs or PhD students, so the members list is empty. This means no member list was published, not that the lab has no members."
+    },
+    {
+     "type": "flag",
+     "entry_id": "nygc-iossifov",
+     "entry_name": "Iossifov Lab",
+     "text": "I could not open the lab's research page (research.html), so the research summary comes from the NYGC and CSHL profile text."
+    },
+    {
+     "type": "flag",
+     "entry_id": "nygc-iossifov",
+     "entry_name": "Iossifov Lab",
+     "text": "The PI's primary affiliation appears to be CSHL, with NYGC as a joint appointment, so the 'listed at NYGC' framing is partial. I found no evidence of a recent move."
+    },
+    {
+     "type": "flag",
+     "entry_id": "nygc-iossifov",
+     "entry_name": "Iossifov Lab",
+     "text": "The SBS Ph.D. faculty page appears to pair his name with unrelated plant-development text, so don't rely on that page."
+    },
+    {
+     "type": "flag",
+     "entry_id": "nygc-iossifov",
+     "entry_name": "Iossifov Lab",
+     "text": "The PI's email is on the lab site: iossifov at cshl.edu. It is the PI's address, not a member's."
+    },
+    {
+     "type": "members_changed",
+     "entry_id": "nygc-imieli-ski",
+     "entry_name": "Imielinski Lab",
+     "text": "left: Andrew Ma, David Wilson, Iraj Eshghi, PhD, Juan Sebastián Andrade Martínez, Stanley Clarke, Vaughn Rogers"
+    },
+    {
+     "type": "flag",
+     "entry_id": "nygc-imieli-ski",
+     "entry_name": "Imielinski Lab",
+     "text": "The lab's people page (mskilab.org/our-team) returned only navigation text to my fetch tool, probably because it is rendered dynamically. No postdocs or PhD students could be verified, so the members list is empty. Check the page in a browser."
+    },
+    {
+     "type": "flag",
+     "entry_id": "nygc-imieli-ski",
+     "entry_name": "Imielinski Lab",
+     "text": "The NYGC lab page and the PI profile list no lab members."
+    },
+    {
+     "type": "flag",
+     "entry_id": "nygc-imieli-ski",
+     "entry_name": "Imielinski Lab",
+     "text": "The PI previously held an appointment at Weill Cornell Medicine, per the NYGC profile. The current affiliation is NYU Grossman School of Medicine plus NYGC, so the PI has moved since then."
+    },
+    {
+     "type": "flag",
+     "entry_id": "nygc-imieli-ski",
+     "entry_name": "Imielinski Lab",
+     "text": "The lab website shows the address CURE Building, 345 Park Ave S, New York, NY, which is NYU Langone-affiliated."
+    },
+    {
+     "type": "flag",
+     "entry_id": "nygc-imieli-ski",
+     "entry_name": "Imielinski Lab",
+     "text": "No Google Scholar link was found on the official pages."
+    },
+    {
+     "type": "flag",
+     "entry_id": "nygc-satija",
+     "entry_name": "Satija Lab",
+     "text": "No move found. The PI is still at NYGC with an NYU joint appointment."
+    },
+    {
+     "type": "flag",
+     "entry_id": "nygc-satija",
+     "entry_name": "Satija Lab",
+     "text": "The PI's title differs between pages: Associate Professor on the NYGC lab page, Professor on the NYGC profile page."
+    },
+    {
+     "type": "flag",
+     "entry_id": "nygc-satija",
+     "entry_name": "Satija Lab",
+     "text": "The members page has no date and no research focus or years for individual members. Member focus entries come only from listed degrees. 'PhD student' is an inference from the page's 'Graduate Student' label."
+    },
+    {
+     "type": "flag",
+     "entry_id": "nygc-satija",
+     "entry_name": "Satija Lab",
+     "text": "The lab says it takes graduate students through NYU's Biology program and other NYU programs, which doesn't fit a Canadian PhD student well. It takes postdocs by informal email application."
+    },
+    {
+     "type": "flag",
+     "entry_id": "nygc-satija",
+     "entry_name": "Satija Lab",
+     "text": "Staff (associate research scientists, computational biologist, software engineer) are excluded, as are alumni."
+    },
     {
      "type": "flag",
      "entry_id": "broad-shalek",
