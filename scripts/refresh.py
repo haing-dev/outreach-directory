@@ -44,6 +44,9 @@ from pathlib import Path
 import requests
 import yaml
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from program_filter import phd_ok  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 SEEDS = ROOT / "config" / "seeds.yaml"
 DISCOVERED = ROOT / "config" / "labs.discovered.yaml"
@@ -305,7 +308,8 @@ COMPANY_SCHEMA = """{
   "location": "HQ / main sites",
   "fit": {"score": 3, "reason": "one sentence: overlap with the student's interests. 5 = strongest fit, 1 = weakest"},
   "programs": [
-    {"name": "", "type": "internship | fellowship | residency | student researcher | visiting | other",
+    {"name": "", "type": "internship | fellowship | student researcher | visiting | collaboration | other",
+     "audience": "phd | mixed (PhD and others) | postdoc | masters | undergraduate | faculty",
      "requirements": "what applicants need: degree stage, skills, publications, languages, etc.",
      "eligibility": "who can apply incl. location / work authorization notes if stated",
      "location": "", "duration": "", "deadline": "YYYY-MM-DD or null",
@@ -350,8 +354,9 @@ def build_prompt(seed: dict, profile: dict, prev: dict | None) -> tuple[str, int
         "",
         "1. Identify founders and/or leaders of the biology / AI-for-science / computational team (2-4 people).",
         "2. Describe what they do in biology in 3-4 specific sentences.",
-        "3. List every current program a PhD student could use (internships, PhD fellowships, residencies, "
-        "student researcher roles, visiting roles) with REQUIREMENTS, eligibility, deadline and the official link. "
+        "3. List every current program that PhD students/candidates can apply to: internships, PhD fellowships, "
+        "student researcher roles, visiting or cross-collaboration roles. Exclude postdoc-only, faculty-only, "
+        "undergraduate-only programs, full-time jobs, courses and workshops. Give REQUIREMENTS, eligibility, deadline and the official link. "
         "If the next cycle isn't posted, say when it usually opens.",
         "4. Score fit 1-5 against the student's interests.",
         "",
@@ -424,17 +429,18 @@ def run_discovery(names: list[str]) -> list[dict]:
     return added
 
 
-INST_PROGRAMS_PROMPT = """List every CURRENT opportunity at {inst} that a PhD student from another university
-(the student is based in Canada) could apply to in bioinformatics, computational biology, genomics or ML for biology:
-visiting student / visiting researcher schemes, summer research programs, internships, fellowships open to external
-PhD students, upcoming postdoc fellowship schemes, funded summer schools, courses and workshops.
-Skip programs only for the institution's own undergraduates. Use official pages only.
+INST_PROGRAMS_PROMPT = """List every CURRENT opportunity at {inst} that a PhD student/candidate from another university
+(the student is based in Canada) can apply to in bioinformatics, computational biology, genomics or ML for biology.
+ONLY: internships, fellowships for PhD students, visiting student / visiting researcher schemes, and cross-institution
+collaboration or exchange programs for PhD students. EXCLUDE: postdoctoral fellowships, faculty awards,
+undergraduate-only programs, PhD admissions, courses, workshops, summer schools and conferences. Use official pages only.
 
 The student: {student}
 
 Return:
 ```json
-{{"programs": [{{"name": "", "type": "visiting | internship | fellowship | summer school | workshop | course | other",
+{{"programs": [{{"name": "", "type": "visiting | internship | fellowship | collaboration | other",
+  "audience": "phd | mixed | postdoc | masters | undergraduate | faculty",
   "requirements": "what applicants need", "eligibility": "who can apply, incl. international eligibility",
   "location": "", "duration": "", "deadline": "YYYY-MM-DD or null", "deadline_text": "",
   "status": "open|opens_soon|rolling|closed|unknown", "url": ""}}]}}
@@ -548,8 +554,9 @@ def clean_company(raw: dict, cited: list[dict]) -> dict:
             "requirements": _s(p.get("requirements"), 1000), "eligibility": _s(p.get("eligibility"), 700),
             "location": _s(p.get("location"), 200), "duration": _s(p.get("duration"), 160),
             "deadline": dl, "deadline_text": _s(p.get("deadline_text"), 120), "status": status,
-            "url": p.get("url") if _url(p.get("url")) else None,
+            "url": p.get("url") if _url(p.get("url")) else None, "audience": _s(p.get("audience"), 30),
         })
+        programs[-1]["phd_ok"] = phd_ok(programs[-1])
     return {
         "url": raw.get("url") if _url(raw.get("url")) else None,
         "leads": [{"name": _s(l.get("name"), 120), "role": _s(l.get("role"), 200), "background": _s(l.get("background"), 300),

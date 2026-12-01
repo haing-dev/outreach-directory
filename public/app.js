@@ -105,7 +105,7 @@
     return m.length ? `<div class="people">${pd} postdoc${pd === 1 ? "" : "s"}<br>${phd} PhD student${phd === 1 ? "" : "s"}</div>` : `<span class="pending">None listed</span>`;
   }
   function programsCell(e) {
-    const ps = (e.programs || []).filter((p) => p.status !== "closed");
+    const ps = (e.programs || []).filter((p) => p.status !== "closed" && p.phd_ok !== false);
     if (!e.refreshed_at) return `<span class="pending">–</span>`;
     if (!ps.length) return `<span class="pending">${(e.programs || []).length ? "All closed" : "None listed"}</span>`;
     return ps.slice(0, 2).map((p) => `<div class="prog"><div>${link(p.url, p.name, "name")} <span class="st ${p.status}">· ${p.deadline ? "Due " + fmtDate(p.deadline) : esc(p.deadline_text || PSTATUS[p.status])}</span></div>${p.requirements ? `<div class="req">${esc(p.requirements)}</div>` : ""}</div>`).join("")
@@ -170,12 +170,13 @@
   function viewPrograms() {
     let ps = DATA.entries.flatMap((e) => (e.programs || []).map((p) => ({ ...p, e })))
       .concat((INST.institutions || []).flatMap((i) => (i.programs || []).map((p) => ({ ...p, e: { id: "", name: i.name, institution: i.name } }))));
+    ps = ps.filter((p) => p.phd_ok !== false);   // internships / fellowships / visiting roles for PhD students only
     const total = ps.length;
     if (S.hideClosed) ps = ps.filter((p) => p.status !== "closed");
     const k = (p) => (p.deadline && p.deadline >= TODAY ? "0" + p.deadline : p.status === "opens_soon" ? "1" : p.status === "rolling" ? "2" : "3");
     ps.sort((a, b) => k(a).localeCompare(k(b)) || a.e.name.localeCompare(b.e.name));
     const openNow = ps.filter((p) => p.status === "open").length;
-    return `<div class="pagehead"><h1>${openNow} program${openNow === 1 ? " is" : "s are"} open now, with ${ps.length - openNow} more rolling or opening soon</h1><p>Internships, fellowships, residencies and visiting schemes from every company and institution, sorted by deadline.</p></div><hr class="keyline">
+    return `<div class="pagehead"><h1>${openNow} program${openNow === 1 ? " is" : "s are"} open now, with ${ps.length - openNow} more rolling or opening soon</h1><p>Internships, fellowships and visiting or collaboration roles open to PhD students, sorted by deadline. Postdoc-only programs, courses and workshops are left out.</p></div><hr class="keyline">
       <div class="toolbar"><div class="seg"><button class="${S.hideClosed ? "on" : ""}" data-closed="1">Open &amp; upcoming</button><button class="${!S.hideClosed ? "on" : ""}" data-closed="0">All (${total})</button></div><span class="count">${ps.length} programs · by deadline</span></div>
       <div class="tablewrap">${ps.length ? `<table><thead><tr><th>Deadline</th><th>Program</th><th>Organization</th><th>Type</th><th>Requirements</th><th>Eligibility</th><th>Status</th></tr></thead><tbody>
       ${ps.map((p) => `<tr ${p.e.id ? `data-open="${p.e.id}"` : 'style="cursor:default"'}><td class="name" style="white-space:nowrap">${p.deadline ? fmtDate(p.deadline) : `<span class="${p.status}">${esc(p.deadline_text || PSTATUS[p.status])}</span>`}</td>
@@ -207,7 +208,8 @@
       ${e.members.map((m) => `<tr><td>${link(m.profile_url, m.name, "name")}</td><td class="sub" style="white-space:nowrap">${esc(m.role)}${m.year ? " · " + esc(m.year) : ""}</td><td>${esc(m.focus || "")}</td>
         <td>${m.email ? `<a href="mailto:${esc(m.email)}">${esc(m.email)}</a>` : okUrl(m.profile_url) ? link(m.profile_url, "Profile") : '<span class="pending">–</span>'}</td></tr>`).join("")}
       </tbody></table></div>${okUrl(e.members_page) ? `<div class="links">${link(e.members_page, "Lab members page ↗")}</div>` : ""}` : `<div class="pending">${e.refreshed_at ? "No current postdocs or PhD students listed." : "Not researched yet."}</div>`}</section>` : "";
-    const programs = !lab ? `<section><h3>Programs (${(e.programs || []).length})</h3>${(e.programs || []).map((p) => `<div class="pcard">
+    const eprogs = (e.programs || []).filter((p) => p.phd_ok !== false);
+    const programs = !lab ? `<section><h3>Programs for PhD students (${eprogs.length})</h3>${eprogs.map((p) => `<div class="pcard">
         <div class="row"><span class="name">${link(p.url, p.name, "name")}</span><span class="st ${p.status}">${PSTATUS[p.status]}</span></div>
         <dl><dt>Type</dt><dd>${esc(p.type)}</dd>${p.requirements ? `<dt>Requirements</dt><dd>${esc(p.requirements)}</dd>` : ""}${p.eligibility ? `<dt>Eligibility</dt><dd>${esc(p.eligibility)}</dd>` : ""}
         ${p.location ? `<dt>Location</dt><dd>${esc(p.location)}</dd>` : ""}${p.duration ? `<dt>Duration</dt><dd>${esc(p.duration)}</dd>` : ""}

@@ -28,6 +28,9 @@ from pathlib import Path
 
 import yaml
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from program_filter import phd_ok  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 DIRECTORY = ROOT / "public" / "data" / "directory.json"
 INST = ROOT / "public" / "data" / "institution_programs.json"
@@ -53,7 +56,7 @@ def collect() -> list[dict]:
             out.append({**p, "org": i["name"], "kind": GROUP.get(i.get("category"), ""), "entry_id": ""})
     keep = []
     for p in out:
-        if p.get("status") == "closed":
+        if p.get("status") == "closed" or not phd_ok(p):
             continue
         if p.get("deadline") and p["deadline"] < TODAY.isoformat():
             continue
