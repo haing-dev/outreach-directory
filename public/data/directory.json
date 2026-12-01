@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T05:15:25+00:00",
+ "generated_at": "2026-12-01T05:18:39+00:00",
  "model": "claude-sonnet-5-5",
  "effort": "medium",
  "entries": [
@@ -48191,21 +48191,62 @@
    "group": null,
    "department_hint": null,
    "id": "onc-crescent",
-   "url": null,
-   "focus": null,
-   "topics": [],
+   "url": "https://www.crescentbiopharma.com/management/leadership/",
+   "focus": "Crescent is a clinical-stage oncology company. It was formed in 2024 and has been public since the June 2025 GlycoMimetics merger. It develops antibody-based cancer therapies, including a PD-1 x VEGF bispecific antibody and antibody-drug conjugates. The biology work I could verify is antibody and ADC discovery, preclinical development and translational research. The company is hiring a Senior Scientist in translational research (IHC), which points to tissue-biomarker work. I found no dedicated computational biology, bioinformatics or AI-for-science team or leader on the official leadership page. The company is small, with about 44 employees according to BuiltIn.",
+   "topics": [
+    "PD-1xVEGF bispecific",
+    "antibody-drug conjugates",
+    "translational research",
+    "immuno-oncology",
+    "biomarkers (IHC)"
+   ],
    "fit": {
-    "score": null,
-    "reason": null
+    "score": 1,
+    "reason": "Crescent is a therapeutics developer with no visible computational genomics team and no student programs, so it overlaps little with cancer WGS, structural-variant, single-cell or spatial work. The only link is general oncology translational biology."
    },
-   "flags": [],
-   "sources": [],
+   "flags": [
+    "No internship, fellowship, student researcher or visiting programs were found on the Lever job board (11 full-time roles, all in Waltham, MA) or in search results. I did not confirm the careers page itself says nothing about internships.",
+    "No computational biology, bioinformatics or AI-for-science leader appears on the official leadership page. Only the CSO and CMO were listed as relevant leads, and neither is computational.",
+    "The student would likely need a US visa for any role at Crescent.",
+    "Suggestion: an unsolicited, speculative inquiry to the CSO's team about translational or biomarker collaboration is the only possible route, and I did not verify that they accept one."
+   ],
+   "sources": [
+    {
+     "title": "Crescent Biopharma leadership",
+     "url": "https://www.crescentbiopharma.com/management/leadership/"
+    },
+    {
+     "title": "Crescent Biopharma Lever job board",
+     "url": "https://jobs.lever.co/crescent-biopharma"
+    },
+    {
+     "title": "Crescent Biopharma careers",
+     "url": "https://www.crescentbiopharma.com/careers/"
+    },
+    {
+     "title": "Crescent Q2 2025 results (merger / Nasdaq listing)",
+     "url": "https://www.biospace.com/press-releases/crescent-biopharma-reports-second-quarter-2025-financial-results-and-recent-business-highlights"
+    }
+   ],
    "broken_links": [],
-   "refreshed_at": null,
+   "refreshed_at": "2026-12-01T05:16:13+00:00",
    "error": null,
-   "leads": [],
+   "leads": [
+    {
+     "name": "Jan Pinkas, Ph.D.",
+     "role": "Chief Scientific Officer (joined July 2025)",
+     "background": "20+ years in oncology drug development and translational research (ADCs and antibodies). He built the preclinical R&D function at Pyxis Oncology and spent 10+ years at ImmunoGen. He has a Ph.D. in molecular and cellular biology from UMass Amherst.",
+     "profile_url": "https://www.crescentbiopharma.com/management/leadership/"
+    },
+    {
+     "name": "Ellie Im, M.D.",
+     "role": "Chief Medical Officer (joined April 2025)",
+     "background": "Medical oncologist with clinical development experience in ADCs and bispecifics. Previously SVP at Centessa and Mersana, and clinical lead on Jemperli at Tesaro.",
+     "profile_url": "https://www.crescentbiopharma.com/management/leadership/"
+    }
+   ],
    "programs": [],
-   "location": null
+   "location": "Waltham, MA (HQ; all listed roles are on-site there)"
   },
   {
    "name": "IDEAYA Biosciences",
@@ -48217,21 +48258,72 @@
    "group": null,
    "department_hint": null,
    "id": "onc-ideaya",
-   "url": null,
-   "focus": null,
-   "topics": [],
+   "url": "https://www.ideayabio.com",
+   "focus": "IDEAYA is a precision-oncology company that develops targeted therapies by matching drugs to genetically defined patient subsets. Its pipeline is built around synthetic lethality targets such as PARG, Pol theta (POLQ), and WRN, and around MAT2A/PRMT5 in MTAP-deleted tumours. It also develops the PKC inhibitor darovasertib for uveal melanoma. Its in-house bioinformatics and computational biology teams analyse multi-omic data, CRISPR screens, and cancer genomics and functional genomics resources such as TCGA and DepMap. They use these analyses to identify new targets and patient-selection biomarkers.",
+   "topics": [
+    "synthetic lethality",
+    "precision oncology",
+    "CRISPR screening",
+    "cancer genomics",
+    "biomarker discovery",
+    "target identification"
+   ],
    "fit": {
-    "score": null,
-    "reason": null
+    "score": 3,
+    "reason": "The company's work on cancer genomics, tumour multi-omics, and biomarker and target discovery overlaps with the student's interests. However, I found no current PhD-level student program, and the roles are US-based and need a visa."
    },
-   "flags": [],
-   "sources": [],
+   "flags": [
+    "No current graduate or PhD internship, fellowship, or student researcher program was found on IDEAYA's careers page (ideayabio.com/careers) or in search results.",
+    "The only student program found was a 2022 undergraduate internship (Spelman College), which is excluded as undergraduate-only and from a past cycle.",
+    "The Workday job board (ideayabio.wd501.myworkdayjobs.com/External) could not be read, so I could not check it for current postings. Check it directly for seasonal internships.",
+    "The bioinformatics and computational biology postings I found are full-time roles that require a PhD, so they are excluded. Most appear to date from 2021-2022.",
+    "I could not identify a named head of bioinformatics or computational biology. The management page was not readable."
+   ],
+   "sources": [
+    {
+     "title": "IDEAYA company page (founder bio)",
+     "url": "https://www.ideayabio.com/?p=7570"
+    },
+    {
+     "title": "IDEAYA appoints Michael White as CSO",
+     "url": "https://media.ideayabio.com/2021-10-18-IDEAYA-Biosciences-Appoints-Michael-White,-Ph-D-,-as-Chief-Scientific-Officer"
+    },
+    {
+     "title": "IDEAYA careers",
+     "url": "https://www.ideayabio.com/careers"
+    },
+    {
+     "title": "IDEAYA Workday job board",
+     "url": "https://ideayabio.wd501.myworkdayjobs.com/External"
+    },
+    {
+     "title": "IDEAYA welcomes Spelman College interns (2022)",
+     "url": "https://media.ideayabio.com/2022-05-03-IDEAYA-Biosciences-Welcomes-Spelman-College-Interns"
+    },
+    {
+     "title": "Research Scientist/Senior Research Scientist, General Bioinformatics",
+     "url": "https://www.biospace.com/job/2711709/research-scientist-senior-research-scientist-general-bioinformatics/"
+    }
+   ],
    "broken_links": [],
-   "refreshed_at": null,
+   "refreshed_at": "2026-12-01T05:16:16+00:00",
    "error": null,
-   "leads": [],
+   "leads": [
+    {
+     "name": "Yujiro S. Hata",
+     "role": "Founder, Chairman and CEO",
+     "background": "Incorporated IDEAYA in June 2015 and led its 2019 NASDAQ IPO. No separate computational leadership is named on the page I could read.",
+     "profile_url": "https://www.ideayabio.com/?p=7570"
+    },
+    {
+     "name": "Michael White, Ph.D.",
+     "role": "Chief Scientific Officer (since Nov 2021)",
+     "background": "Previously CSO and Head of Tumor Biology at Pfizer. He oversees IDEAYA's research organisation, which includes the bioinformatics and computational biology groups.",
+     "profile_url": "https://media.ideayabio.com/2021-10-18-IDEAYA-Biosciences-Appoints-Michael-White,-Ph-D-,-as-Chief-Scientific-Officer"
+    }
+   ],
    "programs": [],
-   "location": null
+   "location": "South San Francisco, CA (HQ)"
   },
   {
    "name": "Tango Therapeutics",
@@ -48243,21 +48335,68 @@
    "group": null,
    "department_hint": null,
    "id": "onc-tango",
-   "url": null,
-   "focus": null,
-   "topics": [],
+   "url": "https://www.tangotx.com/",
+   "focus": "Tango is a clinical-stage precision oncology company. It uses genome-wide CRISPR functional genomics screens to find synthetic lethal targets, meaning genes that cancer cells with a specific genetic alteration depend on. Its lead programs are vopimetostat (a PRMT5 inhibitor for MTAP-deleted cancers such as pancreatic cancer) and other synthetic lethal and target-discovery programs, including USP1 for BRCA1/2-mutant tumours. Its discovery platform links tumour genotype to vulnerability. Translational and computational biology feeds target selection and patient-selection biomarkers.",
+   "topics": [
+    "synthetic lethality",
+    "CRISPR functional genomics",
+    "PRMT5 / MTAP-deleted cancers",
+    "precision oncology",
+    "translational biomarkers",
+    "target discovery"
+   ],
    "fit": {
-    "score": null,
-    "reason": null
+    "score": 2,
+    "reason": "The science (genotype-driven vulnerabilities, somatic alterations, and biomarkers) overlaps with cancer genomics. However, I found no student programs, no dedicated computational team listed, and a US visa would be needed."
    },
-   "flags": [],
-   "sources": [],
+   "flags": [
+    "No current internship, PhD fellowship, student researcher, or visiting program was found. The Greenhouse board showed 17 openings (checked 2026-12-01), all senior full-time roles, and none mention intern, co-op, student, or PhD.",
+    "I did not open the careers page at tangotx.com/join-us/, so I could not confirm that it lists no student program.",
+    "The leadership page lists no computational or data-science head. Andersen's CSO title comes from a search summary and a LeadIQ listing, not the official leadership page, so verify it. There are no individual profile URLs.",
+    "The CEO changed in April 2026 (Malte Peters, MD), so scientific leadership may have changed since the older releases.",
+    "A speculative approach is to email scientists or recruiting directly, or to look for academic collaborations. Tango has no posted pathway for this."
+   ],
+   "sources": [
+    {
+     "title": "Tango leadership team",
+     "url": "https://www.tangotx.com/leadership/"
+    },
+    {
+     "title": "Tango leadership page (fetched)",
+     "url": "https://www.tangotx.com/?p=9"
+    },
+    {
+     "title": "Tango Therapeutics Greenhouse job board",
+     "url": "https://job-boards.greenhouse.io/tangotherapeutics"
+    },
+    {
+     "title": "Tango bolsters expertise in oncology translational (Andersen release)",
+     "url": "https://ir.tangotx.com/news-releases/news-release-details/tango-therapeutics-bolsters-expertise-oncology-translational"
+    },
+    {
+     "title": "Tango Join Us page",
+     "url": "https://www.tangotx.com/join-us/"
+    }
+   ],
    "broken_links": [],
-   "refreshed_at": null,
+   "refreshed_at": "2026-12-01T05:16:18+00:00",
    "error": null,
-   "leads": [],
+   "leads": [
+    {
+     "name": "Adam Crystal, MD, PhD",
+     "role": "President, Research & Development",
+     "background": "Listed on Tango's leadership page as the senior R&D leader. I did not open a full biography.",
+     "profile_url": "https://www.tangotx.com/leadership/"
+    },
+    {
+     "name": "Jannik N. Andersen, PhD",
+     "role": "Chief Scientific Officer (per a search summary of Tango's site and a LeadIQ listing). He does not appear on the leadership page I fetched, so this needs checking.",
+     "background": "Joined as VP Biology in 2019. Oversaw the integration of functional genomics, drug discovery biology, and translational and computational biology.",
+     "profile_url": "https://ir.tangotx.com/news-releases/news-release-details/tango-therapeutics-bolsters-expertise-oncology-translational"
+    }
+   ],
    "programs": [],
-   "location": null
+   "location": "Boston, MA (201 Brookline Ave, Fenway)"
   },
   {
    "name": "Relay Therapeutics",
@@ -48269,21 +48408,83 @@
    "group": null,
    "department_hint": null,
    "id": "onc-relay",
-   "url": null,
-   "focus": null,
-   "topics": [],
+   "url": "https://relaytx.com/dynamo-platform/",
+   "focus": "Relay's Dynamo platform puts protein dynamics at the centre of drug discovery. It combines molecular dynamics simulations (including a collaboration with D. E. Shaw Research and its Anton 2 supercomputer), machine learning, structural biology, biophysics and medicinal chemistry. The company uses this to design small-molecule precision oncology drugs against targets that are hard to drug, such as PI3Kα mutants. The 2021 ZebiAI acquisition added machine learning for hit finding. The work is mostly protein-structure and chemistry driven. I found no evidence of a genomics, sequencing or single-cell team.",
+   "topics": [
+    "precision oncology",
+    "protein dynamics",
+    "molecular dynamics",
+    "machine learning drug design",
+    "structural biology",
+    "PI3Kα"
+   ],
    "fit": {
-    "score": null,
-    "reason": null
+    "score": 2,
+    "reason": "Relay does computation-driven precision oncology, but its work is protein-dynamics and chemistry modelling. That overlaps little with cancer genomics, structural variants, tumour sequencing or single-cell and spatial omics, and I found no student programs."
    },
-   "flags": [],
-   "sources": [],
+   "flags": [
+    "No current graduate or PhD internship, fellowship or student program was found. The only internship listing I saw was a closed 2019 one in biochemistry, biophysics and structural biology.",
+    "The Greenhouse board showed only full-time roles, which are excluded. I did not open the careers page directly, so check https://job-boards.greenhouse.io/relaytherapeutics for any summer internship. I have no verified opening date for a next cycle.",
+    "Titles for Walters and Murcko came from search snippets and the team page, which doesn't show titles. Riley's role dates from 2021 and may be out of date. Verify these before outreach.",
+    "A US role would likely need a visa for a Canadian student."
+   ],
+   "sources": [
+    {
+     "title": "Relay Therapeutics team page",
+     "url": "https://relaytx.com/our-team/"
+    },
+    {
+     "title": "Dynamo platform",
+     "url": "https://relaytx.com/dynamo-platform/"
+    },
+    {
+     "title": "Relay strengthens computational leadership team (Patrick Riley)",
+     "url": "https://www.biospace.com/relay-therapeutics-strengthens-computational-leadership-team-with-addition-of-patrick-riley-ph-d-dr-riley-brings-extensive-experience-in-artificial-intelligence-with-a-focus-on-drug-discovery"
+    },
+    {
+     "title": "Imogen Pryce on the Dynamo Platform and Portfolio Strategy",
+     "url": "https://medium.com/lifesci-beat/imogen-pryce-coo-of-r-d-at-relay-therapeutics-on-the-dynamo-platform-and-portfolio-strategy-967f8b623cb2"
+    },
+    {
+     "title": "Relay Therapeutics 10-K FY2020",
+     "url": "https://www.sec.gov/Archives/edgar/data/1812364/000156459021015518/rlay-10k_20201231.htm"
+    },
+    {
+     "title": "Relay Greenhouse job board (example posting)",
+     "url": "https://job-boards.greenhouse.io/relaytherapeutics/jobs/6123386004"
+    }
+   ],
    "broken_links": [],
-   "refreshed_at": null,
+   "refreshed_at": "2026-12-01T05:16:43+00:00",
    "error": null,
-   "leads": [],
+   "leads": [
+    {
+     "name": "Pat Walters, Ph.D.",
+     "role": "Listed on Relay's leadership page. I couldn't confirm the exact title. Earlier sources describe the role as head of computation / group head.",
+     "background": "Computational chemistry and cheminformatics leader. I did not verify the details of their background.",
+     "profile_url": "https://relaytx.com/our-team/pat-walters-ph-d/"
+    },
+    {
+     "name": "Mark Murcko, Ph.D.",
+     "role": "Listed on Relay's team page, which appears to place them among the founders or scientific founders. The exact title wasn't confirmed.",
+     "background": "Computational and medicinal chemistry scientist. I did not verify the details of their background.",
+     "profile_url": "https://relaytx.com/our-team/mark-murcko/"
+    },
+    {
+     "name": "Imogen Pryce, Ph.D.",
+     "role": "COO of R&D, per a Medium interview that discusses the Dynamo platform and portfolio strategy",
+     "background": "Leads R&D execution across the Dynamo platform and portfolio. I did not verify the details of their background.",
+     "profile_url": "https://relaytx.com/our-team/imogen-pryce-ph-d/"
+    },
+    {
+     "name": "Patrick Riley, Ph.D.",
+     "role": "SVP of Artificial Intelligence, as announced in 2021. Their current status wasn't confirmed.",
+     "background": "More than a decade in data science and machine learning at Google, including on the Accelerated Science team",
+     "profile_url": "https://www.biospace.com/relay-therapeutics-strengthens-computational-leadership-team-with-addition-of-patrick-riley-ph-d-dr-riley-brings-extensive-experience-in-artificial-intelligence-with-a-focus-on-drug-discovery"
+    }
+   ],
    "programs": [],
-   "location": null
+   "location": "Cambridge, MA, USA (HQ)"
   },
   {
    "name": "Repare Therapeutics",
@@ -48295,21 +48496,71 @@
    "group": null,
    "department_hint": null,
    "id": "onc-repare",
-   "url": null,
-   "focus": null,
-   "topics": [],
+   "url": "https://www.reparerx.com",
+   "focus": "Repare was a precision-oncology company built on SNIPRx, a genome-wide CRISPR-enabled synthetic lethality screening platform. It combined CRISPR gene editing with protein crystallography, computational biology and clinical informatics to find targets in tumours with specific genomic alterations, especially in DNA damage repair and genome instability. Its pipeline included PKMYT1 and WEE1 inhibitors (a McGill internship posting describes cell-based oncology work on these), and it ran partnerships with Bristol Myers Squibb, Debiopharm and DCx Biotherapeutics. XenoTherapeutics acquired the company in January 2026, and Gilead bought the RP-3467 asset in December 2025. Repare is no longer a public company, so the team is probably much reduced and the programs may be gone. I could not verify its post-acquisition research activity.",
+   "topics": [
+    "synthetic lethality",
+    "CRISPR screens",
+    "DNA damage repair",
+    "precision oncology",
+    "cancer genomics"
+   ],
    "fit": {
-    "score": null,
-    "reason": null
+    "score": 2,
+    "reason": "Synthetic lethality and tumour-genomics themes overlap with the student's cancer genomics interests, but the company was acquired and delisted in January 2026. I found no current computational team or student programs, and the student would face a Montreal commute away from UBC."
    },
-   "flags": [],
-   "sources": [],
+   "flags": [
+    "Repare is no longer a smaller public company. XenoTherapeutics completed the acquisition on 2026-01-28 and the shares were delisted from Nasdaq.",
+    "Its assets were divided before the sale. RP-3467 went to Gilead in December 2025, and the CVR covers the BMS, Debiopharm and DCx partnerships.",
+    "I found no current student programs. The only student posting that turned up was a McGill Biochemistry honours internship (Winter 2024 or 2025), which is undergraduate-only and from a past cycle, so I excluded it.",
+    "I could not load the Repare leadership page (SSL error), so I could not verify current leaders. The computational team head is unidentified, and I did not name any Repare executives.",
+    "Founders are taken from news coverage and an NYU startup page. I did not verify them against an official Repare page. I did not confirm Frank Sicheri as a founder, so I left them out."
+   ],
+   "sources": [
+    {
+     "title": "Repare Announces Completion of Acquisition by XenoTherapeutics (Cooley)",
+     "url": "https://www.cooley.com/news/coverage/2026/2026-01-28-repare-announces-completion-of-acquisition-by-xenotherapeutics"
+    },
+    {
+     "title": "Repare finds fix as biotech agrees to XenoTherapeutics buyout (Fierce Biotech)",
+     "url": "https://www.fiercebiotech.com/biotech/repare-finds-fix-biotech-agrees-xenotherapeutics-buyout"
+    },
+    {
+     "title": "McGill Biochemistry internship posting featuring Repare",
+     "url": "https://mcgill.ca/biochemistry/files/biochemistry/internshipw2025_repare1.pdf"
+    },
+    {
+     "title": "Repare Therapeutics (NYU startup page)",
+     "url": "https://tov.med.nyu.edu/startup/repare-therapeutics/"
+    },
+    {
+     "title": "LTRI scientist Daniel Durocher celebrated as pioneer in precision oncology medicine",
+     "url": "https://www.sinaihealth.ca/news/ltri-scientist-daniel-durocher-celebrated-as-pioneer-in-precision-oncology-medicine"
+    },
+    {
+     "title": "Repare raises $68M in Series A to develop CRISPR-based synthetic lethality platform (GEN)",
+     "url": "https://www.genengnews.com/topics/drug-discovery/repare-raises-68m-in-series-a-to-develop-crispr-based-synthetic-lethality-platform/"
+    }
+   ],
    "broken_links": [],
-   "refreshed_at": null,
+   "refreshed_at": "2026-12-01T05:16:44+00:00",
    "error": null,
-   "leads": [],
+   "leads": [
+    {
+     "name": "Daniel Durocher",
+     "role": "Scientific co-founder (academic founder)",
+     "background": "Senior Investigator at the Lunenfeld-Tanenbaum Research Institute (Sinai Health) and professor at the University of Toronto. Described as a pioneer of synthetic lethality and DNA-repair research. I did not confirm whether they currently hold any Repare role.",
+     "profile_url": "https://www.sinaihealth.ca/news/ltri-scientist-daniel-durocher-celebrated-as-pioneer-in-precision-oncology-medicine"
+    },
+    {
+     "name": "Agnel Sfeir",
+     "role": "Scientific co-founder (academic founder)",
+     "background": "Academic researcher in cell biology and genome stability, linked to the Skirball Institute at NYU in the sources I saw. I did not check their current affiliation. I also did not confirm their Repare founder role from an official Repare page. It rests on the NYU startup page listing.",
+     "profile_url": "https://tov.med.nyu.edu/startup/repare-therapeutics/"
+    }
+   ],
    "programs": [],
-   "location": null
+   "location": "Montreal, Quebec (7171 Rue Frederick Banting, Saint-Laurent). Earlier Cambridge, MA presence is not verified in this res"
   },
   {
    "name": "Zymeworks",
@@ -48321,21 +48572,62 @@
    "group": null,
    "department_hint": null,
    "id": "onc-zymeworks",
-   "url": null,
-   "focus": null,
-   "topics": [],
+   "url": "https://www.zymeworks.com/",
+   "focus": "Zymeworks is a clinical-stage biotech that develops oncology biotherapeutics, mainly multispecific/bispecific antibodies and antibody-drug conjugates (ADCs). Its research groups include antibody discovery and engineering, protein engineering and production, immunology, in vitro pharmacology and pharmacokinetics. Its past job postings also show computational biology and molecular simulation roles that support drug discovery (structure-based antibody design and ML). I found no named head of a computational or AI-for-science team on the official pages I could read.",
+   "topics": [
+    "bispecific antibodies",
+    "antibody-drug conjugates",
+    "protein engineering",
+    "immuno-oncology",
+    "molecular simulation",
+    "oncology drug discovery"
+   ],
    "fit": {
-    "score": null,
-    "reason": null
+    "score": 2,
+    "reason": "It is a Vancouver oncology biotech, but its work is antibody and ADC engineering rather than tumour genomics, structural variants or single-cell/spatial omics, and I found no current graduate-level computational program."
    },
-   "flags": [],
-   "sources": [],
+   "flags": [
+    "No leader of a computational biology or AI-for-science team could be verified. The leadership page URL I tried returned 404, and Paul Moore's page names no other research leaders. Only the CSO is listed.",
+    "No current graduate-level (MS/PhD) program was verified. Zymeworks' Vancouver co-op postings (Antibody Discovery, Immunology, In Vitro Pharmacology, Molecular Biology, Protein Engineering and others) are described as aimed at undergraduate co-op students, so I excluded them.",
+    "A 'Co-op Student, Computational Biology & Software Development' posting appeared in search results (Python/bash, ML for drug discovery). When I opened it, the careers page showed only a job index with no such listing, so I could not confirm that it is current or whether it accepts graduate students.",
+    "A Mitacs Accelerate project with Zymeworks (computational peptide-binding design, PhD intern) exists but is undated and about peptide design, not cancer genomics. I excluded it as unverified. A Mitacs Accelerate internship through the Marra Lab's UBC department might be a possible route, and the stu",
+    "The Zymeworks careers site lists only a job index, so check https://ats.rippling.com/zymeworks-careers/jobs for new student postings."
+   ],
+   "sources": [
+    {
+     "title": "Paul Moore - Zymeworks",
+     "url": "https://www.zymeworks.com/our-people/paul-moore/"
+    },
+    {
+     "title": "Zymeworks careers (Rippling)",
+     "url": "https://ats.rippling.com/zymeworks-careers/jobs/7d7c693b-4bb7-4e6f-a0cf-8ac086d0b1f3"
+    },
+    {
+     "title": "Co-op Student, Antibody Discovery and Engineering",
+     "url": "https://ats.rippling.com/zymeworks-careers/jobs/18a70953-a6a5-4faa-b92c-8b8c4e1eb314"
+    },
+    {
+     "title": "Mitacs project with Zymeworks (peptide design)",
+     "url": "https://mitacs.ca/our-projects/computational-design-for-improving-the-affinity-of-peptide-ligands-for-carbohydrate-binding"
+    },
+    {
+     "title": "UBC profile: Paul Moore",
+     "url": "https://www.med.ubc.ca/profiles/paul-moore/"
+    }
+   ],
    "broken_links": [],
-   "refreshed_at": null,
+   "refreshed_at": "2026-12-01T05:16:53+00:00",
    "error": null,
-   "leads": [],
+   "leads": [
+    {
+     "name": "Paul Moore, PhD",
+     "role": "Chief Scientific Officer",
+     "background": "Joined Zymeworks in July 2022. Previously VP of Cell Biology and Immunology at MacroGenics (2008-2022), where he led antibody work including bispecifics and ADCs. Earlier roles at Celera and Human Genome Sciences (genomics-based target discovery). PhD in Molecular Genetics, University of Glasgow.",
+     "profile_url": "https://www.zymeworks.com/our-people/paul-moore/"
+    }
+   ],
    "programs": [],
-   "location": null
+   "location": "Vancouver, BC (research HQ); Bellevue, WA; New York, NY; Swords, Ireland"
   },
   {
    "name": "AbCellera",
@@ -48347,21 +48639,101 @@
    "group": null,
    "department_hint": null,
    "id": "onc-abcellera",
-   "url": null,
-   "focus": null,
-   "topics": [],
+   "url": "https://www.abcellera.com/team",
+   "focus": "AbCellera is a Vancouver-based antibody discovery company. Its platform uses microfluidic single-cell screening to find antibodies from the B cells of immunized animals and human donors. It uses machine vision, robotics and data science to screen millions of cells and sequence the antibodies it recovers. Its targets include difficult ones such as GPCRs, ion channels and other complex membrane proteins. Its work covers oncology, immunology and infectious disease. It runs discovery partnerships and also develops its own clinical pipeline, led by CMO Sarah Noonberg. It has sites in Vancouver, Boston and Australia.",
+   "topics": [
+    "antibody discovery",
+    "single-cell B-cell screening",
+    "microfluidics",
+    "membrane protein targets (GPCR/ion chann",
+    "machine vision and data science",
+    "oncology antibodies"
+   ],
    "fit": {
-    "score": null,
-    "reason": null
+    "score": 2,
+    "reason": "The company is in Vancouver and does single-cell and ML-enabled antibody discovery. It does very little tumour genomics, structural-variant or somatic-mutation work, so overlap with a cancer-genomics PhD is mostly through single-cell methods and ML."
    },
-   "flags": [],
-   "sources": [],
+   "flags": [
+    "The official /current-openings page lists no openings today (2026-12-01), so I found no verified current graduate-eligible program.",
+    "I excluded the 8-month internship postings for the 2026 cycle (deadline 2026-01-05) and older ones, such as a Bioinformatics Protein Engineering Intern posting from about 508 days ago. They are past cycles.",
+    "The co-op postings seen in search results appear aimed at co-op and undergraduate students. I did not confirm that MS or PhD students can apply.",
+    "No leader has an explicit AI or computational-biology title. Data science sits under the CTO. I found no separate computational biology team page.",
+    "The program row above is a placeholder for the recurring program, not a confirmed open posting."
+   ],
+   "sources": [
+    {
+     "title": "AbCellera Team",
+     "url": "https://www.abcellera.com/team"
+    },
+    {
+     "title": "Careers at AbCellera",
+     "url": "https://www.abcellera.com/careers"
+    },
+    {
+     "title": "AbCellera Current Openings",
+     "url": "https://www.abcellera.com/current-openings"
+    },
+    {
+     "title": "Student intern posting (DCVC job board)",
+     "url": "https://jobs.dcvc.com/companies/abcellera-biologics/jobs/42236932-help-shape-the-future-of-drug-development-join-us-as-a-student-intern-for-8-months"
+    },
+    {
+     "title": "Bioinformatics Protein Engineering Intern (old posting)",
+     "url": "https://bioinformatics.ca/jobs/bioinformatics-protein-engineering-intern-8-month-internship/"
+    },
+    {
+     "title": "How AbCellera grew from a UBC lab to a global biotech company",
+     "url": "https://news.ubc.ca/2025/11/how-abcellera-grew-from-a-ubc-lab-to-a-global-biotech-company/"
+    }
+   ],
    "broken_links": [],
-   "refreshed_at": null,
+   "refreshed_at": "2026-12-01T05:17:18+00:00",
    "error": null,
-   "leads": [],
-   "programs": [],
-   "location": null
+   "leads": [
+    {
+     "name": "Carl Hansen",
+     "role": "Founder, Chairman, CEO & President",
+     "background": "Founding CEO who works across engineering, biology and computation. Co-founded Precision NanoSystems and is an adjunct professor at UBC.",
+     "profile_url": "https://www.abcellera.com/team"
+    },
+    {
+     "name": "Véronique Lecault",
+     "role": "Cofounder, Director & CTO (oversees engineering, data science and infrastructure, plus process development, manufacturing and quality)",
+     "background": "Co-invented the high-throughput microfluidic single-cell platform behind AbCellera's discovery technology. She was COO from 2019 to 2025.",
+     "profile_url": "https://www.abcellera.com/team"
+    },
+    {
+     "name": "Adam Clarke",
+     "role": "SVP, Discovery",
+     "background": "Protein engineer with nearly 15 years in biologics. He previously led antibody discovery at Teva.",
+     "profile_url": "https://www.abcellera.com/team"
+    },
+    {
+     "name": "Sherie Duncan",
+     "role": "VP, Early Discovery & Partnerships",
+     "background": "Immunology and single-cell assay expert with a PhD in Experimental Medicine from UBC. She manages discovery programs from target to completion.",
+     "profile_url": "https://www.abcellera.com/team"
+    }
+   ],
+   "programs": [
+    {
+     "name": "AbCellera 8-month Co-op / Internship (Students team)",
+     "type": "internship",
+     "requirements": "The careers page says the program is for students from a range of disciplines. Past postings were mostly for lab roles (for example Biology, Molecular Interactions, and Molecular Biology and Antibody Expression interns). Those postings are old and I did not verify their requirements.",
+     "eligibility": "Not stated on the official page. Past postings were on-site in Vancouver for co-op and university students. I did not confirm whether graduate students are eligible.",
+     "location": "Vancouver, BC (on-site)",
+     "duration": "8 months",
+     "deadline": null,
+     "deadline_text": "No openings are listed now. The most recent cycle I found had a deadline of 2026-01-05 and a May 2026 start, so the next",
+     "status": "unknown",
+     "url": "https://www.abcellera.com/careers",
+     "audience": "mixed (PhD and others)",
+     "field": "biology",
+     "posted": null,
+     "in_scope": true
+    }
+   ],
+   "location": "Vancouver, BC (HQ, 2215 Yukon St); also Boston, USA and Australia"
   },
   {
    "name": "Personalis",
@@ -48373,21 +48745,78 @@
    "group": null,
    "department_hint": null,
    "id": "onc-personalis",
-   "url": null,
-   "focus": null,
-   "topics": [],
+   "url": "https://www.personalis.com",
+   "focus": "Personalis develops genomics tests for cancer, with a focus on ultra-sensitive MRD (minimal residual disease) detection. Its tumour-informed NeXT Personal assay uses whole-genome sequencing of a patient's tumour to select many patient-specific somatic variants, then tracks them in plasma cell-free DNA. The company also runs the ImmunoID NeXT platform, an enhanced exome and transcriptome assay. It combines tumour and immune-microenvironment features, such as neoantigens, HLA typing and expression, for biomarker discovery in immuno-oncology trials with pharma and academic partners. The bioinformatics team builds and maintains these pipelines. They cover somatic variant calling, cfDNA signal detection with applied AI, and QA of the clinical software. Job postings show active work on cfDNA technology development and collaborations.",
+   "topics": [
+    "MRD / ctDNA detection",
+    "tumour-informed WGS",
+    "cfDNA bioinformatics",
+    "somatic variant calling",
+    "tumour immunogenomics / neoantigens",
+    "clinical genomics"
+   ],
    "fit": {
-    "score": null,
-    "reason": null
+    "score": 3,
+    "reason": "The company's science overlaps strongly with the student's interests in tumour WGS, somatic mutation analysis and computational methods for cancer genomics. It has no open student or PhD program and no single-cell or spatial focus, and the US location means the student would need a visa."
    },
-   "flags": [],
-   "sources": [],
+   "flags": [
+    "No current internship, PhD fellowship, student researcher or visiting program was found for graduate students. The Greenhouse board (checked 2026-12-01) lists 15 openings, none of them internships or student roles.",
+    "The 'CGMBS Training Program 2027' listing is for internal applicants only, so it is excluded.",
+    "The open bioinformatics roles, such as Sr. Bioinformatics Scientist – Collaborations, are full-time senior jobs and are excluded. A cold email or networking approach is the realistic route. The board also has a general 'Apply Anyway' listing.",
+    "The company has not posted a recurring internship cycle that I could find, so I cannot say when one usually opens.",
+    "I could not verify a current head of computational biology. Sean Boyle's title comes from a 2022 source. Chris Hall's and Richard Chen's titles come from search snippets, because the March 2026 BusinessWire release returned 403."
+   ],
+   "sources": [
+    {
+     "title": "Personalis Greenhouse job board",
+     "url": "https://job-boards.greenhouse.io/personalisinc"
+    },
+    {
+     "title": "Personalis Appoints Dr. Richard Chen as President (Barchart)",
+     "url": "https://www.barchart.com/story/news/803318/personalis-appoints-dr-richard-chen-as-president-to-further-accelerate-mrd-adoption"
+    },
+    {
+     "title": "Personalis Appoints Christopher Hall as CEO (BioSpace)",
+     "url": "https://www.biospace.com/personalis-appoints-christopher-hall-as-chief-executive-officer"
+    },
+    {
+     "title": "BusinessWire 2022-11-07 release (Sean Boyle)",
+     "url": "https://www.businesswire.com/news/home/20221107006051/en"
+    },
+    {
+     "title": "Sr. Bioinformatics Scientist – DNA Technology Development & Applied AI (Built In)",
+     "url": "https://builtin.com/job/sr-bioinformatics-scientist-dna-technology-development-applied-ai/9408717"
+    },
+    {
+     "title": "Personalis bioinformatics and software engineering team (TheOrg)",
+     "url": "https://theorg.com/org/personalis/teams/bioinformatics-and-software-engineering-team"
+    }
+   ],
    "broken_links": [],
-   "refreshed_at": null,
+   "refreshed_at": "2026-12-01T05:17:21+00:00",
    "error": null,
-   "leads": [],
+   "leads": [
+    {
+     "name": "Richard Chen, MD",
+     "role": "President and Chief Medical Officer. He joined in 2011 as Chief Scientific Officer and has led R&D.",
+     "background": "Long-time scientific and R&D leader at Personalis. A March 2026 announcement expanded his role to President while he stays CMO, with a focus on MRD adoption. I could not open the press release itself, so these details come from search-result summaries.",
+     "profile_url": "https://www.barchart.com/story/news/803318/personalis-appoints-dr-richard-chen-as-president-to-further-accelerate-mrd-adoption"
+    },
+    {
+     "name": "Christopher Hall",
+     "role": "Chief Executive Officer and board member (appointed March 2023)",
+     "background": "Company CEO who was previously President. He is an executive leader, not a computational biologist.",
+     "profile_url": "https://www.biospace.com/personalis-appoints-christopher-hall-as-chief-executive-officer"
+    },
+    {
+     "name": "Sean Boyle, PhD",
+     "role": "Executive Director of Bioinformatics Science, per a 2022 press release. I could not confirm his current title.",
+     "background": "Senior bioinformatics scientist associated with the ImmunoID NeXT platform. Verify his current role before reaching out.",
+     "profile_url": "https://www.businesswire.com/news/home/20221107006051/en"
+    }
+   ],
    "programs": [],
-   "location": null
+   "location": "Fremont, California, USA (HQ, lab and main site; some roles are remote)"
   },
   {
    "name": "Caris Life Sciences",
@@ -48399,21 +48828,74 @@
    "group": null,
    "department_hint": null,
    "id": "onc-caris",
-   "url": null,
-   "focus": null,
-   "topics": [],
+   "url": "https://www.carislifesciences.com/",
+   "focus": "Caris runs a molecular profiling business for cancer. Its tests include tumour whole-exome and whole-transcriptome sequencing, and it also offers whole-genome and cell-free DNA assays. These tests feed a large database that links molecular data to clinical outcomes. Its computational teams build bioinformatics pipelines for NGS, biomarker discovery and drug-response prediction. They also build ML and foundation-model approaches on sequencing data, including the DEAN platform. An Innovation team and a Data Science team focus on AI for cancer biology. A job posting describes the Innovation team's work as generative AI, foundation models and agentic workflows applied to WGS, WES, RNA-seq and cfDNA data.",
+   "topics": [
+    "molecular profiling",
+    "tumour WES/WTS sequencing",
+    "cancer genomics AI",
+    "biomarker discovery",
+    "cfDNA / liquid biopsy",
+    "foundation models"
+   ],
    "fit": {
-    "score": null,
-    "reason": null
+    "score": 3,
+    "reason": "The company's tumour sequencing, somatic mutation and ML-for-genomics work overlaps strongly with the student's interests. But no verified PhD student program exists, and the work is mostly US-based and industrial."
    },
-   "flags": [],
-   "sources": [],
+   "flags": [
+    "I found no current Caris internship, fellowship or student-researcher program open to graduate students in bioinformatics, computational biology or biology. Searches were of the web and job aggregators, and I did not see the Caris careers site directly.",
+    "A listing titled 'Data Scientist - Innovation - PhD' (Irving, TX) is tagged 'Internship' on Built In and was 'reposted 3 months ago'. The description reads like a full-time role. It requires a completed PhD or about 2 years of postdoc experience, first-author ML or bioinformatics publications, and P",
+    "'Innovation's Intern' and 'Cyber Security Intern' postings exist but are business or IT roles, so I excluded them.",
+    "The Caris Precision Oncology Alliance Fellows Forum is for physician-scientist oncology fellows, so I excluded it.",
+    "Leadership titles are inconsistent across sources. Spetzler is quoted as President and CSO in a press release, while one aggregator lists Radovich as CSO. The official About page names only David Halbert (Chairman, Founder and CEO). I could not fetch the Leadership page."
+   ],
+   "sources": [
+    {
+     "title": "Caris About page",
+     "url": "https://www.carislifesciences.com/about/"
+    },
+    {
+     "title": "Milan Radovich joins Caris as Chief Precision Medicine Officer",
+     "url": "https://www.carislifesciences.com/about/news-and-media/dr-milan-radovich-ph-d-joins-caris-life-sciences-as-chief-precision-medicine-officer/"
+    },
+    {
+     "title": "Data Scientist - Innovation - PhD (Built In)",
+     "url": "https://builtin.com/job/data-scientist-innovation-phd-irving-tx/9342387"
+    },
+    {
+     "title": "Innovation's Intern (Caris job board)",
+     "url": "https://jobs.coatue.com/companies/caris-life-sciences/jobs/54170597-innovation-s-intern"
+    },
+    {
+     "title": "Caris Precision Oncology Alliance Fellows Forum 2025-2026 class",
+     "url": "https://www.carislifesciences.com/about/news-and-media/caris-precision-oncology-alliance-fellows-forum-welcomes-2025-2026-class/"
+    }
+   ],
    "broken_links": [],
-   "refreshed_at": null,
+   "refreshed_at": "2026-12-01T05:17:29+00:00",
    "error": null,
-   "leads": [],
+   "leads": [
+    {
+     "name": "David Spetzler",
+     "role": "President and Chief Scientific Officer (per a Caris press release quoted in search results; title not confirmed on an official leadership page)",
+     "background": "Senior scientific leader at Caris. I did not verify his background.",
+     "profile_url": null
+    },
+    {
+     "name": "Milan Radovich, PhD",
+     "role": "Chief Precision Medicine Officer. He leads the biomarker and drug intelligence teams and partners with the AI team on new algorithms.",
+     "background": "Joined Caris from academia. I did not verify the details of his earlier career.",
+     "profile_url": "https://www.carislifesciences.com/about/news-and-media/dr-milan-radovich-ph-d-joins-caris-life-sciences-as-chief-precision-medicine-officer/"
+    },
+    {
+     "name": "Jim Abraham",
+     "role": "Chief Innovation Officer. A third-party profile says he is responsible for machine-learning algorithm development on the DEAN AI platform.",
+     "background": "Innovation/AI leader at Caris. This comes from search-result snippets only, and I did not confirm that he leads the whole AI team.",
+     "profile_url": null
+    }
+   ],
    "programs": [],
-   "location": null
+   "location": "Irving, TX (HQ, and where the Innovation team works); Tempe, AZ (bioinformatics and data science roles). I did not verif"
   },
   {
    "name": "Kura Oncology",
@@ -48425,21 +48907,60 @@
    "group": null,
    "department_hint": null,
    "id": "onc-kura",
-   "url": null,
-   "focus": null,
-   "topics": [],
+   "url": "https://kuraoncology.com/about",
+   "focus": "Kura Oncology is a clinical-stage precision oncology company. Its pipeline is built on menin inhibitors (ziftomenib, aimed at NPM1-mutant and KMT2A-rearranged acute myeloid leukemia) and farnesyltransferase inhibitors (tipifarnib, for example in HRAS-mutant and head and neck cancers). The company says it emphasizes overcoming treatment resistance and finding novel biomarkers. Its translational research group focuses on identifying patient subsets by genetic markers. I found no dedicated AI-for-science or computational biology team and no named head of bioinformatics. Job postings mention bioinformatics and data science only in support of translational work.",
+   "topics": [
+    "precision oncology",
+    "menin inhibitors",
+    "farnesyltransferase inhibitors",
+    "AML",
+    "biomarkers",
+    "translational research"
+   ],
    "fit": {
-    "score": null,
-    "reason": null
+    "score": 2,
+    "reason": "Kura's biomarker and mutation-defined patient selection touches cancer genomics, but the company has no visible computational team and no student programs, and a US role would likely need a visa."
    },
-   "flags": [],
-   "sources": [],
+   "flags": [
+    "Kura's Greenhouse job board (checked 2026-12-01) lists 8 roles, all full-time and none for interns, students, PhD candidates or co-ops. They are clinical operations, supply chain, commercial, HR, IT/AI strategy, medical affairs and regulatory roles.",
+    "A search result mentioned a 'Senior Scientist, Precision Medicine - Contractor' role in San Diego. It was not on the board when I fetched it, and I did not verify it. It is a contractor role, not a student program.",
+    "I found no official internship, fellowship, or student-researcher program, and no regular opening cycle for one.",
+    "I found no named head of bioinformatics or computational biology. Burrows (CSO) is the closest scientific lead for translational and biomarker work. Troy Wilson is listed as a leader of the company, not the computational team.",
+    "A third-party site lists Yi Liu as co-founder and CSO. This is out of date, because Kura's own site and its January 2025 announcement list Burrows as CSO."
+   ],
+   "sources": [
+    {
+     "title": "Kura Oncology - About / Leadership",
+     "url": "https://kuraoncology.com/about"
+    },
+    {
+     "title": "Current openings at Kura Oncology (Greenhouse)",
+     "url": "https://job-boards.greenhouse.io/kuraoncology"
+    },
+    {
+     "title": "Kura Oncology press release: Mollie Leoni promoted to CMO (Burrows to CSO)",
+     "url": "https://ir.kuraoncology.com/node/12211"
+    }
+   ],
    "broken_links": [],
-   "refreshed_at": null,
+   "refreshed_at": "2026-12-01T05:17:41+00:00",
    "error": null,
-   "leads": [],
+   "leads": [
+    {
+     "name": "Francis Burrows, Ph.D.",
+     "role": "Chief Scientific Officer (promoted January 2025; previously SVP/VP Translational Research)",
+     "background": "Has led Kura's translational research and biomarker work since about 2015, before becoming CSO.",
+     "profile_url": "https://kuraoncology.com/about"
+    },
+    {
+     "name": "Troy Wilson, Ph.D., J.D.",
+     "role": "President and CEO",
+     "background": "Company leader. This is the executive leadership role, not a computational lead.",
+     "profile_url": "https://kuraoncology.com/about"
+    }
+   ],
    "programs": [],
-   "location": null
+   "location": "San Diego, CA (HQ, 4930 Directors Place); Boston, MA office"
   },
   {
    "name": "Black Diamond Therapeutics",
@@ -48451,21 +48972,74 @@
    "group": null,
    "department_hint": null,
    "id": "onc-blackdiamond",
-   "url": null,
-   "focus": null,
-   "topics": [],
+   "url": "https://www.blackdiamondtherapeutics.com",
+   "focus": "Black Diamond develops oral, brain-penetrant small-molecule kinase inhibitors for cancers driven by families of oncogenic mutations. Its approach groups structurally related mutations, such as EGFR non-classical mutations, so that one drug can cover the whole family. This differs from drugging single hotspot alleles. Its lead drug, silevertinib (BDTX-1535), is a fourth-generation EGFR inhibitor. In November 2026 the company reported a 60% ORR and an 86% CNS ORR in frontline EGFR non-classical NSCLC, and it plans a phase 3 program. It is also running a randomized phase 2 trial in newly diagnosed EGFRvIII-positive glioblastoma. I did not find a named AI or computational biology team. The company's computational work appears to be computational chemistry and biophysics, which supports drug design.",
+   "topics": [
+    "oncology",
+    "mutation-family targeting",
+    "EGFR non-classical mutations",
+    "NSCLC",
+    "glioblastoma (EGFRvIII)",
+    "precision oncology"
+   ],
    "fit": {
-    "score": null,
-    "reason": null
+    "score": 2,
+    "reason": "The company's focus on grouping oncogenic mutations into families loosely relates to somatic mutation analysis. However, it is a clinical-stage small-molecule company with no visible bioinformatics team, no genomics-focused student programs, and a US visa barrier."
    },
-   "flags": [],
-   "sources": [],
+   "flags": [
+    "I found no current internship, fellowship, student researcher, or visiting program for graduate students at Black Diamond. The only postings I saw were full-time jobs, mostly from 2019-2022 and now stale.",
+    "The official careers page returned 404 or redirect errors during fetching, so I could not check it directly. Please check it manually.",
+    "Old postings listed careers@bdtherapeutics.com as the application contact. This is from a stale posting and unverified for current use. An informal enquiry is the only possible route.",
+    "I could not identify a computational biology or AI-for-science lead. The leadership page could not be fetched, so the leads come from the 10-K and Yahoo Finance.",
+    "Epstein's current role is unconfirmed."
+   ],
+   "sources": [
+    {
+     "title": "Black Diamond Therapeutics 10-K FY2025",
+     "url": "https://www.sec.gov/Archives/edgar/data/1701541/000170154126000009/bdtx-20251231.htm"
+    },
+    {
+     "title": "Yahoo Finance BDTX profile",
+     "url": "https://finance.yahoo.com/quote/BDTX/profile"
+    },
+    {
+     "title": "Crunchbase: David M. Epstein",
+     "url": "https://crunchbase.com/person/david-m-epstein"
+    },
+    {
+     "title": "Black Diamond press release: positive phase 2 results for silevertinib",
+     "url": "https://blackdiamondtherapeutics.gcs-web.com/news-releases/news-release-details/black-diamond-therapeutics-announces-positive-phase-2-results"
+    },
+    {
+     "title": "BioSpace: Medicinal Chemistry Lead (older posting)",
+     "url": "https://www.biospace.com/job/2038753/medicinal-chemistry-lead/"
+    }
+   ],
    "broken_links": [],
-   "refreshed_at": null,
+   "refreshed_at": "2026-12-01T05:17:55+00:00",
    "error": null,
-   "leads": [],
+   "leads": [
+    {
+     "name": "Elizabeth Buck, Ph.D.",
+     "role": "Co-founder and Chief Scientific Officer",
+     "background": "Co-founder (2014). Previously led preclinical pharmacology and oncology translational research at OSI Pharmaceuticals. Listed as CSO in the FY2025 10-K.",
+     "profile_url": "https://www.sec.gov/Archives/edgar/data/1701541/000170154126000009/bdtx-20251231.htm"
+    },
+    {
+     "name": "David M. Epstein, Ph.D.",
+     "role": "Co-founder and Director",
+     "background": "Former CSO at Astellas/OSI Pharmaceuticals and a founder of Archemix. Yahoo Finance lists him as Co-Founder & Director. He is not named as an executive in the FY2025 10-K, so I could not confirm his current role.",
+     "profile_url": "https://finance.yahoo.com/quote/BDTX/profile"
+    },
+    {
+     "name": "Mark Velleca, M.D., Ph.D.",
+     "role": "Chairman, President and CEO",
+     "background": "Previously led G1 Therapeutics. He is the top executive and not a computational lead.",
+     "profile_url": "https://www.sec.gov/Archives/edgar/data/1701541/000170154126000009/bdtx-20251231.htm"
+    }
+   ],
    "programs": [],
-   "location": null
+   "location": "Cambridge, MA (HQ); earlier postings also listed New York, NY"
   },
   {
    "name": "Erasca",
@@ -48477,21 +49051,70 @@
    "group": null,
    "department_hint": null,
    "id": "onc-erasca",
-   "url": null,
-   "focus": null,
-   "topics": [],
+   "url": "https://www.erasca.com/people/",
+   "focus": "Erasca is a clinical-stage precision oncology company. Its goal is to shut down the RAS/MAPK pathway, which it calls cancer's most commonly mutated pathway, from several angles. The portfolio is modality-agnostic and includes small molecules aimed at RAS/MAPK nodes. One example is ERAS-0015, a pan-RAS molecular glue with Phase 1 data. The biology and translational teams work on target and patient-selection strategy, including genomic and NGS-based biomarkers for RAS/MAPK-driven tumours such as pancreatic cancer. I did not find a separate AI-for-science team.",
+   "topics": [
+    "RAS/MAPK signaling",
+    "pan-RAS molecular glue",
+    "precision oncology",
+    "patient selection biomarkers",
+    "NGS / computational biology",
+    "pancreatic cancer"
+   ],
    "fit": {
-    "score": null,
-    "reason": null
+    "score": 2,
+    "reason": "The company's focus on RAS-driven cancers and NGS-based patient selection overlaps with cancer genomics and somatic mutation analysis. However, I found no open graduate-level bioinformatics or biology programs, and the roles are US-based industry roles."
    },
-   "flags": [],
-   "sources": [],
+   "flags": [
+    "No current graduate (MS/PhD) bioinformatics, computational biology or biology internship or fellowship was found. The Erasca Greenhouse board listed 4 openings, all full-time senior roles (CMC, clinical development, regulatory), and none were internships.",
+    "Erasca ran a 2025 summer internship, described as paid for 8-10 weeks, and a clinical pharmacology data-visualization intern role (R tools). Both are from a past cycle and the second is not in a bioinformatics field, so I excluded them. I could not verify when the next summer cycle opens. Internship",
+    "I could not verify Erasca's official careers page or any posting dates. The Greenhouse board shows no dates.",
+    "Only Jonathan Lim is named as a co-founder on the official People page. Robert Shoemaker is described as helping launch the company.",
+    "The student would probably need a US work visa for any San Diego or South San Francisco role. Some roles are listed as remote."
+   ],
+   "sources": [
+    {
+     "title": "Erasca home page",
+     "url": "https://www.erasca.com/"
+    },
+    {
+     "title": "Erasca People / Leadership",
+     "url": "https://www.erasca.com/people/"
+    },
+    {
+     "title": "Erasca Greenhouse job board",
+     "url": "https://job-boards.greenhouse.io/erasca"
+    },
+    {
+     "title": "Erasca career opportunities",
+     "url": "https://erasca.com/?p=889"
+    }
+   ],
    "broken_links": [],
-   "refreshed_at": null,
+   "refreshed_at": "2026-12-01T05:18:08+00:00",
    "error": null,
-   "leads": [],
+   "leads": [
+    {
+     "name": "Robert Shoemaker, Ph.D.",
+     "role": "Chief Scientific Officer (helped launch Erasca in July 2018; formerly SVP Research and VP Biology)",
+     "background": "Led computational biology at Ignyta and built the patient-selection strategy for entrectinib. Has a bioinformatics and NGS background and a Ph.D. in biochemistry from UC San Diego.",
+     "profile_url": "https://www.erasca.com/people/"
+    },
+    {
+     "name": "Jonathan E. Lim, M.D.",
+     "role": "Chairman, CEO and Co-founder",
+     "background": "Co-founded Erasca in July 2018. Previously led Ignyta's work on entrectinib (ROZLYTREK). Not a biology or computational lead, but the founder.",
+     "profile_url": "https://www.erasca.com/people/"
+    },
+    {
+     "name": "Charles S. Fuchs, M.D., M.P.H.",
+     "role": "President, Research and Development",
+     "background": "Physician-scientist and oncology leader with prior roles at Genentech/Roche and Tubulis.",
+     "profile_url": "https://www.erasca.com/people/"
+    }
+   ],
    "programs": [],
-   "location": null
+   "location": "San Diego, CA (HQ, 3115 Merryfield Row); South San Francisco, CA"
   },
   {
    "name": "Arvinas",
@@ -48503,21 +49126,101 @@
    "group": null,
    "department_hint": null,
    "id": "onc-arvinas",
-   "url": null,
-   "focus": null,
-   "topics": [],
+   "url": "https://www.arvinas.com",
+   "focus": "Arvinas develops PROTAC protein degraders. These are heterobifunctional small molecules that recruit an E3 ubiquitin ligase to a target protein, so the cell's proteasome degrades it. Its oncology work centres on the oral estrogen receptor (ER) degrader vepdegestrant for ER+/HER2- breast cancer, and on androgen receptor-directed degraders in prostate cancer. Platform Biology studies the mechanisms of degradation, including new E3 ligases, and works on degraders that cross the blood-brain barrier for neurological targets. A small bioinformatics group supports the work with omics and proteomics analysis. I found no named head of that group or any AI-for-science lead, so none is listed.",
+   "topics": [
+    "PROTAC protein degraders",
+    "targeted protein degradation",
+    "ER+/HER2- breast cancer",
+    "prostate cancer",
+    "E3 ligases",
+    "proteomics"
+   ],
    "fit": {
-    "score": null,
-    "reason": null
+    "score": 2,
+    "reason": "Arvinas is a drug-discovery company focused on degrader pharmacology and chemistry. It has little public work on tumour WGS, structural variants, or single-cell and spatial omics, and its roles carry no visa sponsorship, so it fits a Marra Lab genomics student only weakly."
    },
-   "flags": [],
-   "sources": [],
+   "flags": [
+    "The Arvinas Greenhouse board on 2026-12-01 listed only 3 open roles: medicinal chemistry and technical operations. None are internships, co-ops or PhD programs, so I found no currently open student program.",
+    "Arvinas's postings state that it will not provide visa sponsorship, so a Canadian PhD student would need US work authorization.",
+    "Most of Arvinas's student roles are for undergraduates or co-ops, and the neuroscience internships are mostly undergraduate-only.",
+    "Arvinas has no public AI-for-science or computational biology leadership page that I could find. The two leads listed are R&D and science executives, not computational leads.",
+    "I did not verify the 'usually opens in spring' timing against past cycles."
+   ],
+   "sources": [
+    {
+     "title": "Arvinas Greenhouse job board",
+     "url": "https://job-boards.greenhouse.io/arvinas"
+    },
+    {
+     "title": "Summer Intern, Bioinformatics and Proteomics (Built In)",
+     "url": "https://builtin.com/job/summer-intern-bioinformatics-and-proteomics/8910389"
+    },
+    {
+     "title": "Summer Intern Platform Biology (Jobright)",
+     "url": "https://jobright.ai/jobs/info/69829dc80f6f7e7a2cdbf05a"
+    },
+    {
+     "title": "Arvinas Executive Committee: Angela Cacace",
+     "url": "https://www.arvinas.com/leadership/angela-m-cacace-ph-d/"
+    },
+    {
+     "title": "Arvinas promotions announcement",
+     "url": "https://ir.arvinas.com/news-releases/news-release-details/arvinas-announces-promotions-ian-taylor-phd-president-research"
+    }
+   ],
    "broken_links": [],
-   "refreshed_at": null,
+   "refreshed_at": "2026-12-01T05:18:12+00:00",
    "error": null,
-   "leads": [],
-   "programs": [],
-   "location": null
+   "leads": [
+    {
+     "name": "Angela M. Cacace, Ph.D.",
+     "role": "Chief Scientific Officer (promoted June 2024)",
+     "background": "Formerly SVP of Neuroscience and Platform Biology at Arvinas. Earlier VP of Biology at Fulcrum Therapeutics and roles at Bristol Myers Squibb. Ph.D. in pharmacology from Columbia University.",
+     "profile_url": "https://www.arvinas.com/leadership/angela-m-cacace-ph-d/"
+    },
+    {
+     "name": "Ian Taylor, Ph.D.",
+     "role": "President of Research and Development (promoted June 2024); chairs the Scientific Advisory Board",
+     "background": "Former Arvinas CSO. Leads R&D and the PROTAC discovery engine.",
+     "profile_url": "https://ir.arvinas.com/news-releases/news-release-details/arvinas-announces-promotions-ian-taylor-phd-president-research"
+    }
+   ],
+   "programs": [
+    {
+     "name": "Summer Intern, Bioinformatics and Proteomics (2026 cycle, now removed)",
+     "type": "internship",
+     "requirements": "Rising junior/senior undergraduates or Master's students in computational biology, bioinformatics, computer science or a related field. Python and/or R required. Linux and AWS are a plus. Neurobiology or cancer biology experience is desirable. PhD students are not explicitly named.",
+     "eligibility": "No visa sponsorship now or in the future. The role can be done remotely within the US.",
+     "location": "New Haven, CT, or US-remote",
+     "duration": "Summer (exact length not stated)",
+     "deadline": null,
+     "deadline_text": "Listing removed 2026-04-08. Arvinas summer internships have appeared in the spring, so the 2027 cycle will probably be p",
+     "status": "closed",
+     "url": "https://builtin.com/job/summer-intern-bioinformatics-and-proteomics/8910389",
+     "audience": "mixed (PhD and others)",
+     "field": "bioinformatics",
+     "posted": null,
+     "in_scope": true
+    },
+    {
+     "name": "Summer Intern, Platform Biology (past cycle)",
+     "type": "internship",
+     "requirements": "Search snippets say Master's or PhD students are preferred, in cell biology, immunology, pharmacology, biology or related fields. I did not open the posting.",
+     "eligibility": "Enrolled in a degree program. I did not verify the visa terms for this posting.",
+     "location": "New Haven, CT",
+     "duration": "Summer",
+     "deadline": null,
+     "deadline_text": "Past cycle. Check the Arvinas job board for the next posting.",
+     "status": "closed",
+     "url": "https://jobright.ai/jobs/info/69829dc80f6f7e7a2cdbf05a",
+     "audience": "mixed (PhD and others)",
+     "field": "biology",
+     "posted": null,
+     "in_scope": true
+    }
+   ],
+   "location": "New Haven, CT, USA (HQ); some roles are remote or hybrid"
   },
   {
    "name": "Compugen",
@@ -48529,21 +49232,68 @@
    "group": null,
    "department_hint": null,
    "id": "onc-compugen",
-   "url": null,
-   "focus": null,
-   "topics": [],
+   "url": "https://cgen.com",
+   "focus": "Compugen is a clinical-stage cancer immunotherapy company. It has used computational discovery for more than 20 years to find new drug targets, with a focus on immune checkpoints and other immuno-oncology targets. Its pipeline includes the anti-TIGIT antibody COM902 and the PVRIG-targeting antibody COM701, which is studied with pembrolizumab. It also has partnered assets (GS-0321 and rilvegostomig) and early discovery programs. Target candidates from the computational platform are validated experimentally in immunology and tumour-immunology models. I could not verify more detail on the specific algorithms or data types used.",
+   "topics": [
+    "immuno-oncology target discovery",
+    "computational target discovery",
+    "immune checkpoints (TIGIT, PVRIG)",
+    "antibody therapeutics",
+    "tumour immunology"
+   ],
    "fit": {
-    "score": null,
-    "reason": null
+    "score": 2,
+    "reason": "Compugen's computational discovery of immuno-oncology targets is loosely related to cancer genomics and ML for genomics, but I found no student programs, and its focus is on target and antibody discovery, not tumour WGS, structural variants or single-cell and spatial omics."
    },
-   "flags": [],
-   "sources": [],
+   "flags": [
+    "I found no current graduate, PhD, internship or visiting programs on Compugen's careers page (cgen.com/careers), which listed no openings. Only a LinkedIn check or a direct enquiry to the company could confirm this.",
+    "An older Compugen posting for a computational biologist/bioinformatician (the TAU PDF) was for a senior, non-student role, so it was excluded.",
+    "Zurit Levine's current title is unverified, and the profile listings are undated.",
+    "The student would need to apply for Israeli or US work authorization or a visa, and no student pathway is documented."
+   ],
+   "sources": [
+    {
+     "title": "Compugen careers",
+     "url": "https://cgen.com/careers"
+    },
+    {
+     "title": "Compugen Announces Leadership Transitions Effective September 2025",
+     "url": "https://www.prnewswire.com/il/news-releases/compugen-announces-leadership-transitions-effective-september-2025-302453626.html"
+    },
+    {
+     "title": "Compugen profile (Yahoo Finance)",
+     "url": "https://ca.finance.yahoo.com/q/pr?s=CGEN"
+    },
+    {
+     "title": "Compugen Senior Bioinformatics Scientist (TAU)",
+     "url": "https://en-exact-sciences.tau.ac.il/sites/exactsci_en.tau.ac.il/files/media_server/Exact_Science/Safrabio/Calls/Compugen_Senior%20Bioinformatics%20Scientist.pdf"
+    }
+   ],
    "broken_links": [],
-   "refreshed_at": null,
+   "refreshed_at": "2026-12-01T05:18:19+00:00",
    "error": null,
-   "leads": [],
+   "leads": [
+    {
+     "name": "Eran Ophir, Ph.D.",
+     "role": "President and CEO (from September 2025); previously Chief Scientific Officer",
+     "background": "Nearly a decade in managerial and executive roles at Compugen, mostly in immuno-oncology target discovery and research.",
+     "profile_url": "https://www.prnewswire.com/il/news-releases/compugen-announces-leadership-transitions-effective-september-2025-302453626.html"
+    },
+    {
+     "name": "Anat Cohen-Dayag, Ph.D.",
+     "role": "Executive Chair of the Board; President and CEO from 2010 until the 2025 transition",
+     "background": "Long-time leader of Compugen's strategy and collaborations.",
+     "profile_url": "https://www.prnewswire.com/il/news-releases/compugen-announces-leadership-transitions-effective-september-2025-302453626.html"
+    },
+    {
+     "name": "Zurit Levine, Ph.D.",
+     "role": "Senior VP Technology Innovation (per an undated profile listing, which may be stale)",
+     "background": "Executive with a technology and innovation focus. I did not verify her background or whether she still holds this role.",
+     "profile_url": "https://ca.finance.yahoo.com/q/pr?s=CGEN"
+    }
+   ],
    "programs": [],
-   "location": null
+   "location": "Holon, Israel (HQ); corporate office in San Francisco, CA, USA"
   },
   {
    "name": "Janux Therapeutics",
@@ -48555,21 +49305,78 @@
    "group": null,
    "department_hint": null,
    "id": "onc-janux",
-   "url": null,
-   "focus": null,
-   "topics": [],
+   "url": "https://www.januxrx.com",
+   "focus": "Janux develops conditionally activated T-cell-engaging bispecific molecules for cancer, with some work in autoimmune disease. Its TRACTr platform is a T-cell engager that stays inactive until proteases in the tumour microenvironment cleave a mask. This is meant to limit systemic cytokine release and on-target, off-tumour toxicity. The lead oncology programs are JANX007 and JANX014, both PSMA-targeted TRACTrs for prostate cancer. The TRACIr platform (JANX013, PSMA-TRACIr) uses a related masking approach. JANX011 is a CD19-targeted ARM molecule that has shown initial Phase 1 data in healthy volunteers and is planned for autoimmune disease. The official leadership page lists no dedicated computational or AI team. The closest roles are translational and systems immunology, and there is an open Translational Systems Immunology director job and a past Computational Immunology scientist posting",
+   "topics": [
+    "tumour-activated T-cell engagers",
+    "TRACTr / TRACIr masked bispecifics",
+    "PSMA prostate cancer",
+    "T-cell immunotherapy",
+    "translational biomarkers",
+    "autoimmune T-cell engagers"
+   ],
    "fit": {
-    "score": null,
-    "reason": null
+    "score": 2,
+    "reason": "The work is protein engineering and immuno-oncology drug development with no public cancer-genomics, structural-variant or sequencing research, and no student programs. The only overlap is possible translational and computational immunology (biomarkers, systems immunology, single-cell) work."
    },
-   "flags": [],
-   "sources": [],
+   "flags": [
+    "No internship, PhD fellowship, student researcher or visiting program found. The Lever board (jobs.lever.co/januxrx) listed 9 open roles, all full-time and none for students.",
+    "The leadership page shows no computational or AI-for-science leader. The 3 leads are the founder/CEO and the scientific and translational heads, not a computational team.",
+    "The CSO listing is inconsistent between sources: the official page says DiRaimondo, but a BioSpace announcement says Salek-Ardakani. I did not date the announcement.",
+    "A US role would need a visa for a Canadian student. A cold approach to the Translational Systems Immunology group is the only plausible route, and I could not verify it.",
+    "The Translational Systems Immunology director role is a full-time senior job and does not qualify as a student program."
+   ],
+   "sources": [
+    {
+     "title": "Janux Therapeutics home",
+     "url": "https://www.januxrx.com"
+    },
+    {
+     "title": "Janux leadership",
+     "url": "https://www.januxrx.com/leadership/"
+    },
+    {
+     "title": "Janux job openings (Lever)",
+     "url": "https://jobs.lever.co/januxrx"
+    },
+    {
+     "title": "Janux careers page",
+     "url": "https://www.januxrx.com/job-openings/"
+    },
+    {
+     "title": "Senior Scientist/Principal Scientist, Computational Immunology (Lever)",
+     "url": "https://jobs.lever.co/januxrx/6374d6e8-c102-49e1-8c8a-c0fa40f58e68"
+    },
+    {
+     "title": "Janux appoints Shahram Salek-Ardakani CSO (BioSpace)",
+     "url": "https://www.biospace.com/janux-therapeutics-appoints-shahram-salek-ardakani-ph-d-chief-scientific-officer"
+    }
+   ],
    "broken_links": [],
-   "refreshed_at": null,
+   "refreshed_at": "2026-12-01T05:18:39+00:00",
    "error": null,
-   "leads": [],
+   "leads": [
+    {
+     "name": "David Campbell, Ph.D.",
+     "role": "Founder, President & CEO",
+     "background": "Founded Janux in 2017. Earlier CEO and CSO roles at biotech companies that partnered with large pharma.",
+     "profile_url": "https://www.januxrx.com/team/david-campbell-ph-d/"
+    },
+    {
+     "name": "Tommy DiRaimondo, Ph.D.",
+     "role": "Chief Scientific Officer",
+     "background": "Leads research and discovery. The official leadership page lists them as CSO. A BioSpace announcement names a different CSO, Shahram Salek-Ardakani, and I could not date it.",
+     "profile_url": "https://www.januxrx.com/team/tommy-diraimondo-ph-d/"
+    },
+    {
+     "name": "Gregory Opiteck, Ph.D.",
+     "role": "Vice President, Translational Medicine",
+     "background": "Leads translational and biomarker work. I did not verify their background beyond the title on the leadership page.",
+     "profile_url": "https://www.januxrx.com/team/gregory-opiteck/"
+    }
+   ],
    "programs": [],
-   "location": null
+   "location": "San Diego (La Jolla), California, USA"
   },
   {
    "name": "Nuvalent",
@@ -48581,21 +49388,73 @@
    "group": null,
    "department_hint": null,
    "id": "onc-nuvalent",
-   "url": null,
-   "focus": null,
-   "topics": [],
+   "url": "https://www.nuvalent.com",
+   "focus": "Nuvalent is a clinical-stage company that designs kinase inhibitors for precision oncology. Its drugs target cancers driven by kinase alterations such as ALK and ROS1 fusions, and they aim to overcome resistance mutations while sparing related kinases. The company says its structure-based drug design avoids off-target toxicity, including CNS-related effects. I could not verify details of the lead programs from the pages I opened, so confirm them on nuvalent.com. I found no dedicated AI-for-science or computational biology team. The science is led by medicinal chemistry and drug-discovery groups.",
+   "topics": [
+    "precision oncology",
+    "kinase inhibitors",
+    "ALK / ROS1 fusions",
+    "drug resistance mutations",
+    "structure-based drug design"
+   ],
    "fit": {
-    "score": null,
-    "reason": null
+    "score": 1,
+    "reason": "Nuvalent is a small-molecule drug-discovery company with no public computational genomics team or student program, so it overlaps only loosely with cancer genomics and structural variants. Its kinase-fusion oncology targets are the only link to the student's interests."
    },
-   "flags": [],
-   "sources": [],
+   "flags": [
+    "I found no current internship, fellowship, student researcher, visiting or collaboration program for graduate students. The careers page (nuvalent.com/careers) mentions none. It only invites people to send a message through the contact page if no listed role fits.",
+    "The careers search returned only full-time roles, and these were not relevant. They require an advanced degree plus industry experience, so they are excluded.",
+    "I found no dedicated AI-for-science or computational biology leaders. The leads listed are the closest scientific leadership. Pelish's CSO promotion date was not confirmed.",
+    "Jim Porter's profile_url points to the Shair page because I did not see a separate Porter page. Treat it as unverified.",
+    "I did not open the company's /team page, which could list more scientific leaders."
+   ],
+   "sources": [
+    {
+     "title": "Nuvalent careers",
+     "url": "https://www.nuvalent.com/careers"
+    },
+    {
+     "title": "Henry Pelish - Nuvalent investor site",
+     "url": "https://investors.nuvalent.com/henry-pelish"
+    },
+    {
+     "title": "Matthew D. Shair - Nuvalent investor site",
+     "url": "https://investors.nuvalent.com/matthew-d-shair"
+    },
+    {
+     "title": "Nuvalent promotes Henry Pelish to Chief Scientific Officer (RTTNews)",
+     "url": "https://www.rttnews.com/amp/3459337/nuvalent-promotes-henry-pelish-to-chief-scientific-officer.aspx"
+    },
+    {
+     "title": "Nuvalent Management (Simply Wall St)",
+     "url": "https://simplywall.st/stocks/us/pharmaceuticals-biotech/nasdaq-nuvl/nuvalent/management"
+    }
+   ],
    "broken_links": [],
-   "refreshed_at": null,
+   "refreshed_at": "2026-12-01T05:18:39+00:00",
    "error": null,
-   "leads": [],
+   "leads": [
+    {
+     "name": "Henry Pelish",
+     "role": "Chief Scientific Officer",
+     "background": "Helped create Nuvalent and joined full-time in 2018. He previously led a research group in Matthew Shair's Harvard lab. He oversees discovery and early-stage development.",
+     "profile_url": "https://investors.nuvalent.com/henry-pelish"
+    },
+    {
+     "name": "Matthew D. Shair",
+     "role": "Scientific founder; Head of Scientific Advisory Board; Director",
+     "background": "Harvard chemistry professor who conceived Nuvalent and founded it in 2017 with Deerfield Management.",
+     "profile_url": "https://investors.nuvalent.com/matthew-d-shair"
+    },
+    {
+     "name": "James (Jim) R. Porter",
+     "role": "Chief Executive Officer and President",
+     "background": "PhD. CEO since February 2020. He is a business and company leader, not the head of a computational team.",
+     "profile_url": "https://investors.nuvalent.com/matthew-d-shair"
+    }
+   ],
    "programs": [],
-   "location": null
+   "location": "Cambridge, MA, USA (One Broadway, 14th Floor); the careers page also mentions flexible and remote work"
   }
  ]
 }
