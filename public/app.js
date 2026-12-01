@@ -8,6 +8,7 @@
     { id: "bigtech", label: "Big tech", lab: false },
     { id: "biotech", label: "Biotech & pharma", lab: false },
     { id: "startup", label: "Startups", lab: false },
+    { id: "oncobiotech", label: "Cancer biotech", lab: false },
   ];
   const BULK = new Set(["new_entry", "discovered"]);
   const PSTATUS = { open: "Open", opens_soon: "Opens soon", rolling: "Rolling", closed: "Closed", unknown: "Check page" };
@@ -105,7 +106,7 @@
     return m.length ? `<div class="people">${pd} postdoc${pd === 1 ? "" : "s"}<br>${phd} PhD student${phd === 1 ? "" : "s"}</div>` : `<span class="pending">None listed</span>`;
   }
   function programsCell(e) {
-    const ps = (e.programs || []).filter((p) => p.status !== "closed" && p.phd_ok !== false);
+    const ps = (e.programs || []).filter((p) => p.status !== "closed" && p.in_scope !== false && p.phd_ok !== false);
     if (!e.refreshed_at) return `<span class="pending">–</span>`;
     if (!ps.length) return `<span class="pending">${(e.programs || []).length ? "All closed" : "None listed"}</span>`;
     return ps.slice(0, 2).map((p) => `<div class="prog"><div>${link(p.url, p.name, "name")} <span class="st ${p.status}">· ${p.deadline ? "Due " + fmtDate(p.deadline) : esc(p.deadline_text || PSTATUS[p.status])}</span></div>${p.requirements ? `<div class="req">${esc(p.requirements)}</div>` : ""}</div>`).join("")
@@ -152,7 +153,7 @@
     const strong = researched.filter((e) => (e.fit?.score || 0) >= 4).length;
     const title = g.lab
       ? `${strong} of ${counts[S.group]} ${g.label.toLowerCase()} score 4 or 5 for fit with your research`
-      : `${strong} of ${counts[S.group]} ${{ bigtech: "big tech teams", biotech: "biotech and pharma companies", startup: "startups" }[S.group]} score 4 or 5 for fit with your research`;
+      : `${strong} of ${counts[S.group]} ${{ bigtech: "big tech teams", biotech: "biotech and pharma companies", startup: "startups", oncobiotech: "cancer biotechs" }[S.group]} score 4 or 5 for fit with your research`;
     return `
       <div class="pagehead"><h1>${esc(title)}</h1><p>Mark each one fit or not fit, and keep notes beside it. Scores are 1–5, where 5 is the strongest overlap with cancer genomics and computational biology.</p></div>
       <hr class="keyline">
@@ -170,13 +171,13 @@
   function viewPrograms() {
     let ps = DATA.entries.flatMap((e) => (e.programs || []).map((p) => ({ ...p, e })))
       .concat((INST.institutions || []).flatMap((i) => (i.programs || []).map((p) => ({ ...p, e: { id: "", name: i.name, institution: i.name } }))));
-    ps = ps.filter((p) => p.phd_ok !== false);   // internships / fellowships / visiting roles for PhD students only
+    ps = ps.filter((p) => p.in_scope !== false && p.phd_ok !== false);   // internships / fellowships / visiting roles for PhD students only
     const total = ps.length;
     if (S.hideClosed) ps = ps.filter((p) => p.status !== "closed");
     const k = (p) => (p.deadline && p.deadline >= TODAY ? "0" + p.deadline : p.status === "opens_soon" ? "1" : p.status === "rolling" ? "2" : "3");
     ps.sort((a, b) => k(a).localeCompare(k(b)) || a.e.name.localeCompare(b.e.name));
     const openNow = ps.filter((p) => p.status === "open").length;
-    return `<div class="pagehead"><h1>${openNow} program${openNow === 1 ? " is" : "s are"} open now, with ${ps.length - openNow} more rolling or opening soon</h1><p>Internships, fellowships and visiting or collaboration roles open to PhD students, sorted by deadline. Postdoc-only programs, courses and workshops are left out.</p></div><hr class="keyline">
+    return `<div class="pagehead"><h1>${openNow} program${openNow === 1 ? " is" : "s are"} open now, with ${ps.length - openNow} more rolling or opening soon</h1><p>Recent internships, fellowships and visiting or collaboration roles for graduate and PhD students in bioinformatics, computational biology and biology, sorted by deadline.</p></div><hr class="keyline">
       <div class="toolbar"><div class="seg"><button class="${S.hideClosed ? "on" : ""}" data-closed="1">Open &amp; upcoming</button><button class="${!S.hideClosed ? "on" : ""}" data-closed="0">All (${total})</button></div><span class="count">${ps.length} programs · by deadline</span></div>
       <div class="tablewrap">${ps.length ? `<table><thead><tr><th>Deadline</th><th>Program</th><th>Organization</th><th>Type</th><th>Requirements</th><th>Eligibility</th><th>Status</th></tr></thead><tbody>
       ${ps.map((p) => `<tr ${p.e.id ? `data-open="${p.e.id}"` : 'style="cursor:default"'}><td class="name" style="white-space:nowrap">${p.deadline ? fmtDate(p.deadline) : `<span class="${p.status}">${esc(p.deadline_text || PSTATUS[p.status])}</span>`}</td>
@@ -208,7 +209,7 @@
       ${e.members.map((m) => `<tr><td>${link(m.profile_url, m.name, "name")}</td><td class="sub" style="white-space:nowrap">${esc(m.role)}${m.year ? " · " + esc(m.year) : ""}</td><td>${esc(m.focus || "")}</td>
         <td>${m.email ? `<a href="mailto:${esc(m.email)}">${esc(m.email)}</a>` : okUrl(m.profile_url) ? link(m.profile_url, "Profile") : '<span class="pending">–</span>'}</td></tr>`).join("")}
       </tbody></table></div>${okUrl(e.members_page) ? `<div class="links">${link(e.members_page, "Lab members page ↗")}</div>` : ""}` : `<div class="pending">${e.refreshed_at ? "No current postdocs or PhD students listed." : "Not researched yet."}</div>`}</section>` : "";
-    const eprogs = (e.programs || []).filter((p) => p.phd_ok !== false);
+    const eprogs = (e.programs || []).filter((p) => p.in_scope !== false && p.phd_ok !== false);
     const programs = !lab ? `<section><h3>Programs for PhD students (${eprogs.length})</h3>${eprogs.map((p) => `<div class="pcard">
         <div class="row"><span class="name">${link(p.url, p.name, "name")}</span><span class="st ${p.status}">${PSTATUS[p.status]}</span></div>
         <dl><dt>Type</dt><dd>${esc(p.type)}</dd>${p.requirements ? `<dt>Requirements</dt><dd>${esc(p.requirements)}</dd>` : ""}${p.eligibility ? `<dt>Eligibility</dt><dd>${esc(p.eligibility)}</dd>` : ""}

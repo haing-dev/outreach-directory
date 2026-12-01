@@ -51,6 +51,23 @@ companies:
     - { id: bio-grail, name: GRAIL }
     - { id: bio-fmi, name: Foundation Medicine }
     - { id: bio-recursion, name: Recursion }
+  oncobiotech:   # smaller public, cancer-focused biotechs (research verifies status each week)
+    - { id: onc-crescent, name: Crescent Biopharma, hint: "NASDAQ: CBIO, oncology (PD-1xVEGF, ADCs)" }
+    - { id: onc-ideaya, name: IDEAYA Biosciences, hint: "precision oncology, synthetic lethality" }
+    - { id: onc-tango, name: Tango Therapeutics, hint: "synthetic lethal oncology targets" }
+    - { id: onc-relay, name: Relay Therapeutics, hint: "computation-driven precision oncology" }
+    - { id: onc-repare, name: Repare Therapeutics, hint: "Montreal, synthetic lethality / genomics (check current status)" }
+    - { id: onc-zymeworks, name: Zymeworks, hint: "Vancouver, oncology bispecifics and ADCs" }
+    - { id: onc-abcellera, name: AbCellera, hint: "Vancouver, antibody discovery incl. oncology" }
+    - { id: onc-personalis, name: Personalis, hint: "cancer genomics, MRD testing" }
+    - { id: onc-caris, name: Caris Life Sciences, hint: "molecular profiling, cancer genomics AI" }
+    - { id: onc-kura, name: Kura Oncology, hint: "precision oncology" }
+    - { id: onc-blackdiamond, name: Black Diamond Therapeutics, hint: "oncology, mutation-family targeting" }
+    - { id: onc-erasca, name: Erasca, hint: "RAS/MAPK pathway oncology" }
+    - { id: onc-arvinas, name: Arvinas, hint: "protein degraders, oncology" }
+    - { id: onc-compugen, name: Compugen, hint: "computational discovery of immuno-oncology targets" }
+    - { id: onc-janux, name: Janux Therapeutics, hint: "tumour-activated T-cell engagers" }
+    - { id: onc-nuvalent, name: Nuvalent, hint: "precision oncology kinase inhibitors" }
   startup:
     - { id: st-isomorphic, name: Isomorphic Labs }
     - { id: st-chai, name: Chai Discovery }

@@ -46,7 +46,12 @@ jobs:
           CLAUDE_TOKEN: ${{ secrets.CLAUDE_TOKEN }}
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
-        run: python scripts/digest.py --send
+        run: |
+          if [ "${{ github.event_name }}" = "push" ] && grep -q "resend_all: true" config/digest-request.yaml; then
+            python scripts/digest.py --send --resend-all
+          else
+            python scripts/digest.py --send
+          fi
 
       - name: Save what was sent
         if: always()

@@ -29,7 +29,7 @@ from pathlib import Path
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from program_filter import phd_ok  # noqa: E402
+from program_filter import in_scope  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 DIRECTORY = ROOT / "public" / "data" / "directory.json"
@@ -38,7 +38,7 @@ SENT = ROOT / "config" / "digest_sent.json"
 CONFIG = ROOT / "config" / "digest.yaml"
 PREVIEW = ROOT / "public" / "data" / "last-digest.html"
 TODAY = dt.date.today()
-GROUP = {"bigtech": "Big tech", "biotech": "Biotech and pharma", "startup": "Startup",
+GROUP = {"oncobiotech": "Cancer biotech", "bigtech": "Big tech", "biotech": "Biotech and pharma", "startup": "Startup",
          "academic": "University", "institute": "Institute"}
 
 
@@ -50,13 +50,13 @@ def collect() -> list[dict]:
     out = []
     for e in load(DIRECTORY, {"entries": []})["entries"]:
         for p in e.get("programs") or []:
-            out.append({**p, "org": e["name"], "kind": GROUP.get(e["category"], ""), "entry_id": e["id"]})
+            out.append({**p, "org": e["name"], "kind": GROUP.get(e["category"], ""), "entry_id": e["id"], "cat": e["category"]})
     for i in load(INST, {"institutions": []})["institutions"]:
         for p in i.get("programs") or []:
-            out.append({**p, "org": i["name"], "kind": GROUP.get(i.get("category"), ""), "entry_id": ""})
+            out.append({**p, "org": i["name"], "kind": GROUP.get(i.get("category"), ""), "entry_id": "", "cat": i.get("category", "")})
     keep = []
     for p in out:
-        if p.get("status") == "closed" or not phd_ok(p):
+        if p.get("status") == "closed" or not in_scope(p, p["cat"]):
             continue
         if p.get("deadline") and p["deadline"] < TODAY.isoformat():
             continue
@@ -144,11 +144,12 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--send", action="store_true")
     ap.add_argument("--preview", action="store_true")
+    ap.add_argument("--resend-all", action="store_true", help="ignore the sent log (send a revised full email)")
     args = ap.parse_args()
     cfg = yaml.safe_load(CONFIG.read_text()) if CONFIG.exists() else {}
     to = cfg.get("recipients") or []
     sent = load(SENT, {})
-    new = select_new(collect(), sent)
+    new = select_new(collect(), {} if args.resend_all else sent)
     print(f"{len(new)} programs to send")
     if not new:
         print("Nothing new this week; no email sent.")

@@ -45,7 +45,7 @@ import requests
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from program_filter import phd_ok  # noqa: E402
+from program_filter import phd_ok, in_scope  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 SEEDS = ROOT / "config" / "seeds.yaml"
@@ -84,10 +84,10 @@ AUTH = {"mode": "bearer" if _env("ANTHROPIC_AUTH_TOKEN") and not _env("CLAUDE_TO
 COLLECT_EMAILS = _env("COLLECT_EMAILS").lower() == "true"
 
 LAB_CATS = {"academic", "institute"}
-COMPANY_CATS = {"bigtech", "biotech", "startup"}
+COMPANY_CATS = {"bigtech", "biotech", "startup", "oncobiotech"}
 CATEGORY_LABEL = {
     "academic": "academic lab", "institute": "lab at an independent research institute",
-    "bigtech": "big-tech AI-for-biology team", "biotech": "biotech / pharma company", "startup": "AI-bio startup",
+    "bigtech": "big-tech AI-for-biology team", "biotech": "biotech / pharma company", "startup": "AI-bio startup", "oncobiotech": "smaller public cancer-focused biotech company",
 }
 PROGRAM_STATUSES = {"open", "opens_soon", "rolling", "closed", "unknown"}
 TODAY = dt.date.today()
@@ -127,7 +127,7 @@ def load_seeds() -> list[dict]:
         out.append({**lab, "category": lab.get("category", "academic")})
     for lab in (load_yaml(DISCOVERED).get("labs") or []):
         out.append(lab)
-    for cat in ("bigtech", "biotech", "startup"):
+    for cat in ("bigtech", "biotech", "startup", "oncobiotech"):
         for i, it in enumerate((raw.get("companies") or {}).get(cat) or []):
             out.append({**it, "category": cat, "region": it.get("region", ""), "institution": it["name"], "rank": i + 1})
     seen, uniq = set(), []
@@ -309,7 +309,9 @@ COMPANY_SCHEMA = """{
   "fit": {"score": 3, "reason": "one sentence: overlap with the student's interests. 5 = strongest fit, 1 = weakest"},
   "programs": [
     {"name": "", "type": "internship | fellowship | student researcher | visiting | collaboration | other",
-     "audience": "phd | mixed (PhD and others) | postdoc | masters | undergraduate | faculty",
+     "audience": "phd | mixed (PhD and others) | graduate (MS or PhD) | postdoc | masters | undergraduate | faculty",
+     "field": "bioinformatics | computational biology | biology | ml-general | software | chemistry | statistics | business | other",
+     "posted": "YYYY-MM-DD the posting was published or last updated, if shown, else null",
      "requirements": "what applicants need: degree stage, skills, publications, languages, etc.",
      "eligibility": "who can apply incl. location / work authorization notes if stated",
      "location": "", "duration": "", "deadline": "YYYY-MM-DD or null",
@@ -354,9 +356,11 @@ def build_prompt(seed: dict, profile: dict, prev: dict | None) -> tuple[str, int
         "",
         "1. Identify founders and/or leaders of the biology / AI-for-science / computational team (2-4 people).",
         "2. Describe what they do in biology in 3-4 specific sentences.",
-        "3. List every current program that PhD students/candidates can apply to: internships, PhD fellowships, "
-        "student researcher roles, visiting or cross-collaboration roles. Exclude postdoc-only, faculty-only, "
-        "undergraduate-only programs, full-time jobs, courses and workshops. Give REQUIREMENTS, eligibility, deadline and the official link. "
+        "3. List every CURRENT program that graduate (MS/PhD) students or PhD candidates can apply to, in bioinformatics, "
+        "computational biology or (wet-lab) biology only: internships, PhD fellowships, student researcher roles, "
+        "visiting or cross-collaboration roles. Exclude postdoc-only, faculty-only and undergraduate-only programs, "
+        "full-time jobs, courses, workshops, coffee chats / info sessions / events, software, general-ML, chemistry, "
+        "statistics and business roles, and anything from a past cycle or posted more than ~6 months ago. Give REQUIREMENTS, eligibility, deadline and the official link. "
         "If the next cycle isn't posted, say when it usually opens.",
         "4. Score fit 1-5 against the student's interests.",
         "",
@@ -433,7 +437,8 @@ INST_PROGRAMS_PROMPT = """List every CURRENT opportunity at {inst} that a PhD st
 (the student is based in Canada) can apply to in bioinformatics, computational biology, genomics or ML for biology.
 ONLY: internships, fellowships for PhD students, visiting student / visiting researcher schemes, and cross-institution
 collaboration or exchange programs for PhD students. EXCLUDE: postdoctoral fellowships, faculty awards,
-undergraduate-only programs, PhD admissions, courses, workshops, summer schools and conferences. Use official pages only.
+undergraduate-only programs, PhD admissions, courses, workshops, summer schools, conferences, info sessions,
+and anything from a past cycle or posted more than ~6 months ago. Use official pages only.
 
 The student: {student}
 
@@ -441,6 +446,7 @@ Return:
 ```json
 {{"programs": [{{"name": "", "type": "visiting | internship | fellowship | collaboration | other",
   "audience": "phd | mixed | postdoc | masters | undergraduate | faculty",
+  "field": "bioinformatics | computational biology | biology | other", "posted": "YYYY-MM-DD or null",
   "requirements": "what applicants need", "eligibility": "who can apply, incl. international eligibility",
   "location": "", "duration": "", "deadline": "YYYY-MM-DD or null", "deadline_text": "",
   "status": "open|opens_soon|rolling|closed|unknown", "url": ""}}]}}
@@ -456,6 +462,8 @@ def run_institution_programs() -> None:
                                   INST_PROGRAMS_PROMPT.format(inst=inst["name"], student=json.dumps(profile, ensure_ascii=False)),
                                   max_searches=12)
             progs = clean_company(extract_json(text), [])["programs"]
+            for p in progs:
+                p["in_scope"] = in_scope(p, inst["category"])
             print(f"  programs {inst['name']}: {len(progs)}")
             return {**inst, "programs": progs, "refreshed_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")}
         except Exception as e:  # noqa: BLE001
@@ -555,8 +563,8 @@ def clean_company(raw: dict, cited: list[dict]) -> dict:
             "location": _s(p.get("location"), 200), "duration": _s(p.get("duration"), 160),
             "deadline": dl, "deadline_text": _s(p.get("deadline_text"), 120), "status": status,
             "url": p.get("url") if _url(p.get("url")) else None, "audience": _s(p.get("audience"), 30),
+            "field": _s(p.get("field"), 40), "posted": _s(p.get("posted"), 10),
         })
-        programs[-1]["phd_ok"] = phd_ok(programs[-1])
     return {
         "url": raw.get("url") if _url(raw.get("url")) else None,
         "leads": [{"name": _s(l.get("name"), 120), "role": _s(l.get("role"), 200), "background": _s(l.get("background"), 300),
@@ -643,6 +651,8 @@ def research(seed: dict, profile: dict, prev: dict | None) -> dict:
         raw = extract_json(text)
         entry.update(clean_lab(raw, cited) if seed["category"] in LAB_CATS else clean_company(raw, cited))
         entry["url"] = entry.get("url") or seed.get("url")
+        for p in entry.get("programs", []):
+            p["in_scope"] = in_scope(p, seed["category"])
         check_links(entry)
         entry["refreshed_at"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
         n = len(entry.get("members", entry.get("programs", [])))
@@ -715,7 +725,7 @@ def main():
         args.next = int(b.get("per_run") or 10)
     targets = [] if (skip or args.skeleton) else seeds
     if args.next and targets:
-        order = {"academic": 0, "institute": 1, "bigtech": 2, "biotech": 3, "startup": 4}
+        order = {"academic": 0, "institute": 1, "oncobiotech": 2, "bigtech": 3, "biotech": 4, "startup": 5}
         stale_cut = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=7)).isoformat()
         def when(s):
             r = (prev_by_id.get(s["id"]) or {}).get("refreshed_at")

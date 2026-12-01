@@ -2,11 +2,11 @@
 # (Claude edits and pushes it when you ask from chat; you can also edit it on github.com.)
 #
 # only:      list of entry ids to refresh ([] = everything)
-# category:  academic | institute | bigtech | biotech | startup ("" = all)
+# category:  academic | institute | bigtech | biotech | startup | oncobiotech ("" = all)
 # discover:  institution names to (re)discover labs for, or [all]
 # skip_refresh: true = only run discovery, don't research labs yet
-request: 2
+request: 3
 only: []
-category: ""
-discover: [all]
-skip_refresh: true
+category: "oncobiotech"
+discover: []
+skip_refresh: false
