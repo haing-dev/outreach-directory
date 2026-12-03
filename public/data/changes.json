@@ -1,6 +1,981 @@
 {
  "weeks": [
   {
+   "week": "2026-12-03",
+   "generated_at": "2026-12-03T19:39:28+00:00",
+   "checked": 30,
+   "items": [
+    {
+     "type": "flag",
+     "entry_id": "stanford-curtis",
+     "entry_name": "Curtis Lab",
+     "text": "The old Stanford site (med.stanford.edu/curtislab) redirects to the new site curtis-lab.com. The old team.html URL returns 404."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-curtis",
+     "entry_name": "Curtis Lab",
+     "text": "I did not find a separate official page confirming the PI's title. It comes from a search-result summary of the Stanford Medicine team page."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-curtis",
+     "entry_name": "Curtis Lab",
+     "text": "The PI's Google Scholar URL and a dedicated Stanford profile URL were not verified, so they are null."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-curtis",
+     "entry_name": "Curtis Lab",
+     "text": "The People page gives no years, no emails, and no focus for several members."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-curtis",
+     "entry_name": "Curtis Lab",
+     "text": "The People page also lists four clinical fellows (Marni McClure, Audris Chiang, Colin Bergstrom, Zach Ziheng Xu). I excluded them because they are clinical fellows, not postdocs or PhD students."
+    },
+    {
+     "type": "flag",
+     "entry_id": "arc-goodarzi",
+     "entry_name": "Goodarzi Lab",
+     "text": "No move found. The PI is a Core Investigator at Arc Institute and also a UCSF professor, so the listing is consistent."
+    },
+    {
+     "type": "flag",
+     "entry_id": "arc-goodarzi",
+     "entry_name": "Goodarzi Lab",
+     "text": "The old lab site goodarzilab.ucsf.edu/people now redirects to arcinstitute.org, so the Arc lab page is the current roster. An older mirror of the lab site lists other people, such as Heather Karner, who are not on the current page."
+    },
+    {
+     "type": "flag",
+     "entry_id": "arc-goodarzi",
+     "entry_name": "Goodarzi Lab",
+     "text": "The members page gives no individual profile links, emails or per-person research descriptions. I did not check the 'focus' entries elsewhere, so they only repeat the affiliations and backgrounds shown on the page."
+    },
+    {
+     "type": "flag",
+     "entry_id": "arc-goodarzi",
+     "entry_name": "Goodarzi Lab",
+     "text": "The page shows no start years, so 'year' is null for everyone."
+    },
+    {
+     "type": "flag",
+     "entry_id": "arc-goodarzi",
+     "entry_name": "Goodarzi Lab",
+     "text": "Postdoc and graduate student inquiries go to hani.goodarzi@arcinstitute.org (a lab contact on the official page, not a personal member email). The page asks for a cover letter and CV."
+    },
+    {
+     "type": "members_changed",
+     "entry_id": "other-getz",
+     "entry_name": "Getz Lab",
+     "text": "joined: Arielle Medford, Arvind Ravi; left: Marcin Kaszkowiak"
+    },
+    {
+     "type": "flag",
+     "entry_id": "other-getz",
+     "entry_name": "Getz Lab",
+     "text": "No PI move found: Getz is still at the Broad Institute, MGH and Harvard Medical School."
+    },
+    {
+     "type": "flag",
+     "entry_id": "other-getz",
+     "entry_name": "Getz Lab",
+     "text": "The team page shows no last-updated date."
+    },
+    {
+     "type": "flag",
+     "entry_id": "other-getz",
+     "entry_name": "Getz Lab",
+     "text": "I read only the main team listing, not the individual profile pages, so member research focuses and emails are not verified. No emails appear on the team page."
+    },
+    {
+     "type": "flag",
+     "entry_id": "other-getz",
+     "entry_name": "Getz Lab",
+     "text": "Marcin Kaszkowiak is listed as a 'Visiting Graduate Student' and was excluded because he has no PhD designation."
+    },
+    {
+     "type": "flag",
+     "entry_id": "other-getz",
+     "entry_name": "Getz Lab",
+     "text": "Arielle Medford and Arvind Ravi are titled 'Instructor in Medicine' but appear in the postdoc section, so they may be more senior than typical postdocs."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-wold",
+     "entry_name": "Wold Lab",
+     "text": "PI is still listed at Caltech (Division of Biology and Biological Engineering). No move found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-wold",
+     "entry_name": "Wold Lab",
+     "text": "No current people or members page could be verified. The lab website woldlab.caltech.edu/people returned 404, and biology.caltech.edu/Members/Wold failed on a certificate error."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-wold",
+     "entry_name": "Wold Lab",
+     "text": "The only roster found is the cistematic.caltech.edu wiki people page, which looks dated (about 2020). It lists one graduate student, Say-Tar Goh, with no postdocs. I did not include Goh as a current member because that could not be verified. Its other entries are staff or software developers, not po"
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-wold",
+     "entry_name": "Wold Lab",
+     "text": "The PI's Google Scholar URL was not found, so it is null."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-wold",
+     "entry_name": "Wold Lab",
+     "text": "The members list is empty because no current roster was verified. Check the live lab site or the Caltech BBE directory."
+    },
+    {
+     "type": "needs_review",
+     "entry_id": "caltech-wold",
+     "entry_name": "Wold Lab",
+     "text": "Link not found (404)",
+     "url": "http://biology.caltech.edu/Members/Wold"
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-valen",
+     "entry_name": "Van Valen Lab",
+     "text": "PI is still at Caltech; no move found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-valen",
+     "entry_name": "Van Valen Lab",
+     "text": "The team page has no individual profile links, research focus or years for members, so member focus is mostly unknown."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-valen",
+     "entry_name": "Van Valen Lab",
+     "text": "The published emails are shown without a domain suffix (for example 'gaihara@caltech'). Presumably they are @caltech.edu, but this is unverified. Other addresses are obfuscated."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-valen",
+     "entry_name": "Van Valen Lab",
+     "text": "A search snippet listed Tom Dougherty as a graduate student, but the team page lists him under alumni or other, so he is excluded."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-valen",
+     "entry_name": "Van Valen Lab",
+     "text": "Uriah Israel, Erick Moen and Nitzan Raizen are listed as alumni, so they are excluded."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-rothenberg",
+     "entry_name": "Rothenberg Lab",
+     "text": "No PI move found: Caltech's current faculty catalog and the lab site both list Rothenberg at Caltech."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-rothenberg",
+     "entry_name": "Rothenberg Lab",
+     "text": "Some third-party sites still give her old title, Albert Billings Ruddock Professor. Her current title is Edward B. Lewis Professor, held since 2021."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-rothenberg",
+     "entry_name": "Rothenberg Lab",
+     "text": "The people page shows no dates, so I can't tell when it was last updated."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-rothenberg",
+     "entry_name": "Rothenberg Lab",
+     "text": "Individual profile pages were not opened, so member research focus and year are missing."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-rothenberg",
+     "entry_name": "Rothenberg Lab",
+     "text": "The two students are listed only as 'Graduate Student'. I assumed they are PhD students, since Caltech's graduate programme in this division is PhD-based."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-winfree",
+     "entry_name": "Winfree Lab",
+     "text": "PI is still at Caltech, so no move."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-winfree",
+     "entry_name": "Winfree Lab",
+     "text": "Members page last updated 24 April 2026."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-winfree",
+     "entry_name": "Winfree Lab",
+     "text": "The members page gives no individual profile links or start years."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-winfree",
+     "entry_name": "Winfree Lab",
+     "text": "No Google Scholar link was found on the official pages. The BBE page links only to a Caltech library publications feed: feeds.library.caltech.edu/people/Winfree-E/."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-winfree",
+     "entry_name": "Winfree Lab",
+     "text": "Inhoo Lee (Schmidt Academy Scholar) was excluded because the role is unclear."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-parker",
+     "entry_name": "Parker Lab",
+     "text": "The PI is still at Caltech, so there is no move."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-parker",
+     "entry_name": "Parker Lab",
+     "text": "The members page gives only a field of study for each person. It has no research descriptions or years of study, so the member 'focus' entries are field labels rather than project descriptions."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-parker",
+     "entry_name": "Parker Lab",
+     "text": "The emails are written as 'name [at] caltech [dot] edu' on the lab page. The page's mailto links reportedly all point to one other address, so verify them before use."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-parker",
+     "entry_name": "Parker Lab",
+     "text": "The page text did not state its own URL. I inferred https://www.beetles.caltech.edu/people from the site navigation."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-parker",
+     "entry_name": "Parker Lab",
+     "text": "No Google Scholar URL was seen."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-goentoro",
+     "entry_name": "Goentoro Lab",
+     "text": "The PI is still at Caltech. No move was found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-goentoro",
+     "entry_name": "Goentoro Lab",
+     "text": "The members page has no dates, and the people directory feed was last modified 2024-10-07. The roster may be out of date, so confirm it with the lab."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-goentoro",
+     "entry_name": "Goentoro Lab",
+     "text": "Member emails are on the page but are obfuscated by Cloudflare, so none could be read. They are left as null."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-goentoro",
+     "entry_name": "Goentoro Lab",
+     "text": "No individual profile links are listed for members."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-goentoro",
+     "entry_name": "Goentoro Lab",
+     "text": "The PI's Google Scholar URL was not verified, so it is null."
+    },
+    {
+     "type": "members_changed",
+     "entry_id": "caltech-pachter",
+     "entry_name": "Pachter Lab",
+     "text": "left: Catherine Felce, Kayla Jackson, Maria Carilli, Vera Beilinson"
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-pachter",
+     "entry_name": "Pachter Lab",
+     "text": "PI is still at Caltech. No move found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-pachter",
+     "entry_name": "Pachter Lab",
+     "text": "The members page lists them as 'Graduate students' and does not say they are PhD students. I recorded them as PhD students, which is an assumption."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-pachter",
+     "entry_name": "Pachter Lab",
+     "text": "The members page lists no current postdocs. Only former postdocs appear."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-pachter",
+     "entry_name": "Pachter Lab",
+     "text": "The members page shows no last-updated date, and it gives no research focus for the students."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-pachter",
+     "entry_name": "Pachter Lab",
+     "text": "I did not find the PI's Google Scholar URL, so it is null."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-cai",
+     "entry_name": "Cai Lab",
+     "text": "PI is still at Caltech; no move found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-cai",
+     "entry_name": "Cai Lab",
+     "text": "The team page has no last-updated date. The footer says ©2020, but an image path suggests 2026 content, so the roster may be partly stale."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-cai",
+     "entry_name": "Cai Lab",
+     "text": "Lex Colon appears in both the current and alumni sections, so his status is unclear."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-cai",
+     "entry_name": "Cai Lab",
+     "text": "Some student roles (e.g. the four 'additional grad students') were not described on the page and were assumed to be PhD students."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-cai",
+     "entry_name": "Cai Lab",
+     "text": "The PI's Google Scholar URL was not verified, so it is null."
+    },
+    {
+     "type": "members_changed",
+     "entry_id": "caltech-thomson",
+     "entry_name": "Thomson Lab",
+     "text": "left: Binglun Shao, Jiayi Yin"
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-thomson",
+     "entry_name": "Thomson Lab",
+     "text": "No PI move found; the Caltech directory still lists Thomson at Caltech."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-thomson",
+     "entry_name": "Thomson Lab",
+     "text": "The members page shows no update date. The most recent dated item is a photo uploaded in February 2026."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-thomson",
+     "entry_name": "Thomson Lab",
+     "text": "The members page gives no years for any member."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-thomson",
+     "entry_name": "Thomson Lab",
+     "text": "Binglun Shao and Jiayi Yin are listed under undergraduates and were excluded."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-thomson",
+     "entry_name": "Thomson Lab",
+     "text": "The page lists James Gornet's email as a gmail address, so it is omitted here."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-elowitz",
+     "entry_name": "Elowitz Lab",
+     "text": "The members list is empty because I could not read the lab's people page (https://www.elowitz.caltech.edu/people). The fetch returned only the page title, probably because the roster is loaded by JavaScript. No members were guessed. Check the page manually."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-elowitz",
+     "entry_name": "Elowitz Lab",
+     "text": "The PI is still at Caltech. The BBE profile and a 2024 CV confirm this, and no move was found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-elowitz",
+     "entry_name": "Elowitz Lab",
+     "text": "Google Scholar URL not verified, so it is null."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-elowitz",
+     "entry_name": "Elowitz Lab",
+     "text": "The PI is an HHMI Investigator. A visa would likely be needed for a US role."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-guttman",
+     "entry_name": "Guttman Lab",
+     "text": "PI is still at Caltech. He is also Executive Officer for Biology and Biological Engineering. No move found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-guttman",
+     "entry_name": "Guttman Lab",
+     "text": "The team page gives no start dates, so member years are null. Several alumni entries are dated 2024, so the roster may lag."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-guttman",
+     "entry_name": "Guttman Lab",
+     "text": "The page's mailto link for Asuka Sato points to btyeh@lncrna.caltech.edu, which looks like a site error. The email listed for her here is inferred from the lab's address pattern, so check it before using it."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-guttman",
+     "entry_name": "Guttman Lab",
+     "text": "The PI's Google Scholar URL was not verified, so it is null."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-guttman",
+     "entry_name": "Guttman Lab",
+     "text": "The student would likely need a US visa for any role here."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-pierce",
+     "entry_name": "Pierce Lab",
+     "text": "No postdocs are listed on the current people page; the staff listed are a Molecular Technologies Specialist, a NUPACK software engineer and an administrative assistant."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-pierce",
+     "entry_name": "Pierce Lab",
+     "text": "The people page gives no research focus, year or email for any member, and it shows no last-updated date (footer says Copyright 2026 Caltech)."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-pierce",
+     "entry_name": "Pierce Lab",
+     "text": "The PI is still at Caltech, so no move was found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-pierce",
+     "entry_name": "Pierce Lab",
+     "text": "The Google Scholar URL was not verified and is left null."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-pierce",
+     "entry_name": "Pierce Lab",
+     "text": "The Winfree lab page at dna.caltech.edu is a different group and was not used for the member list."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-sternberg",
+     "entry_name": "Sternberg Lab",
+     "text": "PI is still at Caltech; no move found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-sternberg",
+     "entry_name": "Sternberg Lab",
+     "text": "Members page has no last-updated date. It shows only a 2026 copyright notice."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-sternberg",
+     "entry_name": "Sternberg Lab",
+     "text": "The page gives no research focus or year for the three graduate students or for two of the postdocs."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-sternberg",
+     "entry_name": "Sternberg Lab",
+     "text": "No emails are published on the members page. The PI's BBE page has an obfuscated email link."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-sternberg",
+     "entry_name": "Sternberg Lab",
+     "text": "Visiting associates, staff and WormBase staff were excluded as not postdoc or PhD student."
+    },
+    {
+     "type": "members_changed",
+     "entry_id": "caltech-murray",
+     "entry_name": "Murray Group",
+     "text": "left: Zach Martinez"
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-murray",
+     "entry_name": "Murray Group",
+     "text": "PI is still at Caltech, so no move was found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-murray",
+     "entry_name": "Murray Group",
+     "text": "The group wiki has no separate people page. The 'Group' section of the main page lists only names, department codes and symbols, with no roles, years, focus areas, emails or profile links."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-murray",
+     "entry_name": "Murray Group",
+     "text": "Student roles are inferred from the 'co-advised' symbol, and the page does not say 'PhD student'. These four are a minimum list that may be incomplete."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-murray",
+     "entry_name": "Murray Group",
+     "text": "Miki Yun is listed as research staff and was excluded. No postdocs are listed."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-murray",
+     "entry_name": "Murray Group",
+     "text": "No Google Scholar profile was found on official pages. Caltech's library feed lists Murray's publications at feeds.library.caltech.edu/people/Murray-R-M/."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-phillips",
+     "entry_name": "Phillips Lab",
+     "text": "No PI move found: Rob Phillips is still listed at Caltech on the BBE page."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-phillips",
+     "entry_name": "Phillips Lab",
+     "text": "The lab people page has no date, so it may be out of date. Confirm the roster directly with the lab."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-phillips",
+     "entry_name": "Phillips Lab",
+     "text": "The people page gives no research focus or individual profile links for members, so member focus is null."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-phillips",
+     "entry_name": "Phillips Lab",
+     "text": "Member emails are not published on the page, apart from the PI's. They were inferred from a naming convention, so they are left out here."
+    },
+    {
+     "type": "flag",
+     "entry_id": "caltech-phillips",
+     "entry_name": "Phillips Lab",
+     "text": "Heun Jin Lee (staff scientist) and Melanie Tiangco (administrative assistant) are staff and were excluded."
+    },
+    {
+     "type": "members_changed",
+     "entry_id": "harvard-huttenhower",
+     "entry_name": "Huttenhower Lab",
+     "text": "joined: Hanseul Kim, Yunhe Wang, Zhongjie Wang"
+    },
+    {
+     "type": "flag",
+     "entry_id": "harvard-huttenhower",
+     "entry_name": "Huttenhower Lab",
+     "text": "PI has not moved: still at Harvard T.H. Chan School of Public Health, Department of Biostatistics (joined 2009)."
+    },
+    {
+     "type": "flag",
+     "entry_id": "harvard-huttenhower",
+     "entry_name": "Huttenhower Lab",
+     "text": "The members page shows no last-updated date."
+    },
+    {
+     "type": "flag",
+     "entry_id": "harvard-huttenhower",
+     "entry_name": "Huttenhower Lab",
+     "text": "The page gives program or joint-advisor information, not research focus. Member focus entries are therefore mostly 'not stated', and I did not look at individual profiles."
+    },
+    {
+     "type": "flag",
+     "entry_id": "harvard-huttenhower",
+     "entry_name": "Huttenhower Lab",
+     "text": "Etienne Nzabarushimana (postdoc, joint with Long Nguyen) has an end date of 07/06/2026 in the roster, so I left them out as probably departed."
+    },
+    {
+     "type": "flag",
+     "entry_id": "harvard-huttenhower",
+     "entry_name": "Huttenhower Lab",
+     "text": "Postdoc and PhD status for Hanseul Kim, Yunhe Wang and Zhongjie Wang is inferred from blank end dates."
+    },
+    {
+     "type": "flag",
+     "entry_id": "harvard-li",
+     "entry_name": "Li Lab",
+     "text": "PI has not moved. He is still at HMS/Dana-Farber, where he joined in 2018."
+    },
+    {
+     "type": "flag",
+     "entry_id": "harvard-li",
+     "entry_name": "Li Lab",
+     "text": "The team page gives no research focus, personal links or emails for members. The focus entries above are limited to what the page says."
+    },
+    {
+     "type": "flag",
+     "entry_id": "harvard-li",
+     "entry_name": "Li Lab",
+     "text": "The only email on the team page is the PI's (hli@jimmy.harvard.edu)."
+    },
+    {
+     "type": "flag",
+     "entry_id": "harvard-li",
+     "entry_name": "Li Lab",
+     "text": "The team page has no explicit last-updated date, but it lists a July 2026 start, so it is at least that recent."
+    },
+    {
+     "type": "flag",
+     "entry_id": "harvard-li",
+     "entry_name": "Li Lab",
+     "text": "Jakob Heinz is co-mentored with Matthew Meyerson, which gives a cancer genomics connection."
+    },
+    {
+     "type": "flag",
+     "entry_id": "harvard-farhat",
+     "entry_name": "Farhat Lab",
+     "text": "Could not open the lab pages (403 errors), so the roster is from search snippets and may be outdated"
+    },
+    {
+     "type": "flag",
+     "entry_id": "harvard-farhat",
+     "entry_name": "Farhat Lab",
+     "text": "One snippet says the directory lists nine graduate students, but only about four were named, so the PhD list is incomplete"
+    },
+    {
+     "type": "flag",
+     "entry_id": "harvard-farhat",
+     "entry_name": "Farhat Lab",
+     "text": "Several people may be alumni; Matthias Gröschel (research fellow), Gunjan Thakur (former postdoc) and Sravya Kuchibhotla (visiting student) were excluded"
+    },
+    {
+     "type": "flag",
+     "entry_id": "harvard-farhat",
+     "entry_name": "Farhat Lab",
+     "text": "No move found: the PI is still listed at Harvard Medical School, with an affiliate-member page at McGill's TB program"
+    },
+    {
+     "type": "flag",
+     "entry_id": "harvard-farhat",
+     "entry_name": "Farhat Lab",
+     "text": "Google Scholar URL not verified"
+    },
+    {
+     "type": "flag",
+     "entry_id": "harvard-aryee",
+     "entry_name": "Aryee Lab",
+     "text": "Could not access the lab people page (aryeelab.org timed out), so no members were verified; the list is intentionally empty rather than guessed."
+    },
+    {
+     "type": "flag",
+     "entry_id": "harvard-aryee",
+     "entry_name": "Aryee Lab",
+     "text": "PI institution and title not confirmed from an official page: search snippets give conflicting information (MGH Pathology vs Dana-Farber data science; alphaXiv says MGH pathology 2012-2022). A possible move or affiliation change to Dana-Farber is unresolved, so check the lab site directly."
+    },
+    {
+     "type": "flag",
+     "entry_id": "harvard-aryee",
+     "entry_name": "Aryee Lab",
+     "text": "The MGH pathology labs directory did not list the Aryee Lab in search results."
+    },
+    {
+     "type": "flag",
+     "entry_id": "harvard-aryee",
+     "entry_name": "Aryee Lab",
+     "text": "The lab site had an expired-certificate error on one hostname (aryee.mgh.harvard.edu) and DNS failure on aryeelab.org without www."
+    },
+    {
+     "type": "flag",
+     "entry_id": "harvard-baym",
+     "entry_name": "Baym Lab",
+     "text": "PI has not moved. The lab page still lists HMS Biomedical Informatics, and he was promoted to Associate Professor in March 2024."
+    },
+    {
+     "type": "flag",
+     "entry_id": "harvard-baym",
+     "entry_name": "Baym Lab",
+     "text": "The people page has no dates, so I can't tell how current it is. I did not check the page itself for a 'last updated' date."
+    },
+    {
+     "type": "flag",
+     "entry_id": "harvard-baym",
+     "entry_name": "Baym Lab",
+     "text": "Postdoc and student years are not listed on the page."
+    },
+    {
+     "type": "flag",
+     "entry_id": "harvard-baym",
+     "entry_name": "Baym Lab",
+     "text": "A search snippet described Sophia Wiesenfeld as a postdoc in one version of the page. The current page lists them as an SSQBio graduate student."
+    },
+    {
+     "type": "flag",
+     "entry_id": "harvard-baym",
+     "entry_name": "Baym Lab",
+     "text": "The page gives no research description for Sophia Wiesenfeld."
+    },
+    {
+     "type": "members_changed",
+     "entry_id": "harvard-gehlenborg",
+     "entry_name": "Gehlenborg Lab (HIDIVE)",
+     "text": "joined: Kiroong Choe, Md Dilshadur Rahman; left: David Kouril, Devin Lange, Huyen N. Nguyen, Sehi L'Yi"
+    },
+    {
+     "type": "flag",
+     "entry_id": "harvard-gehlenborg",
+     "entry_name": "Gehlenborg Lab (HIDIVE)",
+     "text": "The members page lists no current PhD students, only 3 postdocs. One MMSc student and one undergraduate intern are also listed, and both were excluded."
+    },
+    {
+     "type": "flag",
+     "entry_id": "harvard-gehlenborg",
+     "entry_name": "Gehlenborg Lab (HIDIVE)",
+     "text": "The lab website is now hidivelab.org. gehlenborglab.org did not load for me."
+    },
+    {
+     "type": "flag",
+     "entry_id": "harvard-gehlenborg",
+     "entry_name": "Gehlenborg Lab (HIDIVE)",
+     "text": "PI title: the lab members page and the BMI PhD page say Associate Professor, while the DBMI profile page said Professor. Treat the title as unconfirmed."
+    },
+    {
+     "type": "flag",
+     "entry_id": "harvard-gehlenborg",
+     "entry_name": "Gehlenborg Lab (HIDIVE)",
+     "text": "Several postdocs left in mid-2026: Devin Lange (Aug 2026), Huyen Nguyen (Aug 2026), David Kouril (Jul 2026), Eric Moerth (Jun 2026), Sehi L'Yi (May 2026)."
+    },
+    {
+     "type": "flag",
+     "entry_id": "harvard-gehlenborg",
+     "entry_name": "Gehlenborg Lab (HIDIVE)",
+     "text": "PI is still at Harvard Medical School, with no move found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "harvard-avillach",
+     "entry_name": "Avillach Lab",
+     "text": "The lab website returned HTTP 403 to the fetch tool, so the people page could not be opened and no postdocs or PhD students could be verified. The members list is empty because of this, not because the lab has none."
+    },
+    {
+     "type": "flag",
+     "entry_id": "harvard-avillach",
+     "entry_name": "Avillach Lab",
+     "text": "A search snippet of the people page showed about 82 listings. The visible entries were staff and interns (engineers, a project manager, a summer intern) plus Jumanah Alshenaifi, listed as a student in the MBI Biomedical Informatics program. That is a master's-level program, so I did not list them as"
+    },
+    {
+     "type": "flag",
+     "entry_id": "harvard-avillach",
+     "entry_name": "Avillach Lab",
+     "text": "The postdoc recruitment page (dbmi.hms.harvard.edu/node/243) is a job posting and does not confirm who currently holds a postdoc position. It may be dated."
+    },
+    {
+     "type": "flag",
+     "entry_id": "harvard-avillach",
+     "entry_name": "Avillach Lab",
+     "text": "I did not see the PI's Harvard profile pages directly. The PI's current Harvard affiliation comes from search results only, with no sign of a move."
+    },
+    {
+     "type": "flag",
+     "entry_id": "harvard-avillach",
+     "entry_name": "Avillach Lab",
+     "text": "A direct check of the people page is needed to list members."
+    },
+    {
+     "type": "flag",
+     "entry_id": "harvard-ma",
+     "entry_name": "Ma Group",
+     "text": "No move found: Harvard Chan School profile still lists Rong Ma as Assistant Professor of Biostatistics."
+    },
+    {
+     "type": "flag",
+     "entry_id": "harvard-ma",
+     "entry_name": "Ma Group",
+     "text": "The members page gives no dates, so I can't tell how recent it is."
+    },
+    {
+     "type": "flag",
+     "entry_id": "harvard-ma",
+     "entry_name": "Ma Group",
+     "text": "Several listed postdocs and PhD students are at other institutions (Broad, Yale, Heidelberg) and are mentees or co-advised, not core lab members; roles on the page are 'research mentor', 'thesis co-advisor' or 'faculty sponsor'."
+    },
+    {
+     "type": "flag",
+     "entry_id": "harvard-ma",
+     "entry_name": "Ma Group",
+     "text": "MS students and alumni on the page were excluded."
+    },
+    {
+     "type": "flag",
+     "entry_id": "harvard-ma",
+     "entry_name": "Ma Group",
+     "text": "Group email on the personal site is rongma@hsph.harvard.edu (PI only). No member emails were found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "harvard-cai",
+     "entry_name": "CELEHS (Cai Lab)",
+     "text": "The PI is still at Harvard (HMS DBMI and HSPH). No move was found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "harvard-cai",
+     "entry_name": "CELEHS (Cai Lab)",
+     "text": "No roster of postdocs or PhD students could be verified. The lab site returned no people content, and /people returned a redirect page or a 404."
+    },
+    {
+     "type": "flag",
+     "entry_id": "harvard-cai",
+     "entry_name": "CELEHS (Cai Lab)",
+     "text": "The DBMI Cai Lab page lists no open positions and only a project coordinator (staff, excluded)."
+    },
+    {
+     "type": "flag",
+     "entry_id": "harvard-cai",
+     "entry_name": "CELEHS (Cai Lab)",
+     "text": "A Google Scholar URL was not found. The Harvard Catalyst profile is https://connects.catalyst.harvard.edu/Profiles/display/Person/55356."
+    },
+    {
+     "type": "flag",
+     "entry_id": "harvard-cai",
+     "entry_name": "CELEHS (Cai Lab)",
+     "text": "The PI's published contact email on the DBMI page is tcai@hsph.harvard.edu."
+    },
+    {
+     "type": "new_program",
+     "entry_id": "bt-deepmind",
+     "entry_name": "Google DeepMind",
+     "text": "New program: Student Researcher, PhD, Winter-Summer 2027 (Google / DeepMind Student Researcher Program)",
+     "url": "https://deepmind.google/about/student-researcher-program/"
+    },
+    {
+     "type": "program_removed",
+     "entry_id": "bt-deepmind",
+     "entry_name": "Google DeepMind",
+     "text": "No longer listed: Student Researcher Program (Google DeepMind / Google Research)"
+    },
+    {
+     "type": "program_removed",
+     "entry_id": "bt-deepmind",
+     "entry_name": "Google DeepMind",
+     "text": "No longer listed: Google PhD Fellowship Program (Canada), via university nomination"
+    },
+    {
+     "type": "flag",
+     "entry_id": "bt-deepmind",
+     "entry_name": "Google DeepMind",
+     "text": "The Google PhD Fellowship (Canada) from last week is a nomination-only fellowship run by Google, not by DeepMind, and its 2026 cycle has closed. It is dropped from the programs list. The usual pattern is internal university deadlines in March-April, with the next cycle expected in early 2027."
+    },
+    {
+     "type": "flag",
+     "entry_id": "bt-deepmind",
+     "entry_name": "Google DeepMind",
+     "text": "The Google DeepMind Fellowship in Genomics and AI at the Sanger Institute is not listed. The page targets an early-career researcher and does not say whether PhD students are eligible. Applications closed in June 2026, and the fellow is due to be announced in Winter 2026/27."
+    },
+    {
+     "type": "flag",
+     "entry_id": "bt-deepmind",
+     "entry_name": "Google DeepMind",
+     "text": "The Student Researcher Program is general-ML and not biology-specific, so I marked it as out of scope for a strict biology filter. I kept it because it is the only open pipeline into DeepMind. The Google Careers posting text was truncated, so its qualifications and locations were not verified."
+    },
+    {
+     "type": "flag",
+     "entry_id": "bt-deepmind",
+     "entry_name": "Google DeepMind",
+     "text": "Sources disagree on John Jumper's current role. Scientific American reports that he left for Anthropic, so he is not listed as a lead. The AlphaGenome team lead was not identified by name."
+    },
+    {
+     "type": "flag",
+     "entry_id": "bt-deepmind",
+     "entry_name": "Google DeepMind",
+     "text": "A Canadian student would need US or UK work authorization for these roles."
+    },
+    {
+     "type": "program_removed",
+     "entry_id": "bio-tempus",
+     "entry_name": "Tempus AI",
+     "text": "No longer listed: Scientific Solutions Summer Analyst"
+    },
+    {
+     "type": "program_removed",
+     "entry_id": "bio-tempus",
+     "entry_name": "Tempus AI",
+     "text": "No longer listed: Applied AI & Research Summer Associate"
+    },
+    {
+     "type": "flag",
+     "entry_id": "bio-tempus",
+     "entry_name": "Tempus AI",
+     "text": "No open Tempus programs for graduate students were found. Both internships above are from the 2026 cycle and are closed. No Summer 2027 postings were seen as of 2026-12-03."
+    },
+    {
+     "type": "flag",
+     "entry_id": "bio-tempus",
+     "entry_name": "Tempus AI",
+     "text": "The Scientific Solutions Summer Analyst and Applied AI & Research Summer Associate roles are left out. The search snippets show them as 2026-cycle listings. The first is a quantitative role, and the second is mostly general ML. I did not verify either one in this session."
+    },
+    {
+     "type": "flag",
+     "entry_id": "bio-tempus",
+     "entry_name": "Tempus AI",
+     "text": "The Biostatistics Summer Associate role is left out because it is statistics-focused."
+    },
+    {
+     "type": "flag",
+     "entry_id": "bio-tempus",
+     "entry_name": "Tempus AI",
+     "text": "Kate Sasser's title differs across Tempus pages, so confirm it before contacting her."
+    },
+    {
+     "type": "flag",
+     "entry_id": "bio-tempus",
+     "entry_name": "Tempus AI",
+     "text": "I did not search for a PhD fellowship, a visiting role or a collaboration program."
+    },
+    {
+     "type": "program_removed",
+     "entry_id": "st-noetik",
+     "entry_name": "Noetik",
+     "text": "No longer listed: Express interest: Artificial Intelligence, Engineering, Data Foundry, Therapeutics (general talent pool)"
+    },
+    {
+     "type": "flag",
+     "entry_id": "st-noetik",
+     "entry_name": "Noetik",
+     "text": "The careers page (https://www.noetik.ai/careers) lists no internships, PhD or student programs. It only has 'Express interest' forms for AI, Engineering, Data Foundry and Therapeutics. These are a general talent pool, not defined programs, so they are excluded. The page states no dates or eligibilit"
+    },
+    {
+     "type": "flag",
+     "entry_id": "st-noetik",
+     "entry_name": "Noetik",
+     "text": "A web search for Noetik internship/fellowship returned nothing relevant."
+    },
+    {
+     "type": "flag",
+     "entry_id": "st-noetik",
+     "entry_name": "Noetik",
+     "text": "The company is US-based, so a Canadian PhD student would likely need a visa for any US role."
+    },
+    {
+     "type": "flag",
+     "entry_id": "st-noetik",
+     "entry_name": "Noetik",
+     "text": "The Greenhouse expression-of-interest forms were not opened, so any internship-specific postings behind them are unverified."
+    },
+    {
+     "type": "flag",
+     "entry_id": "st-noetik",
+     "entry_name": "Noetik",
+     "text": "I could not verify that Jacob Rinaldi (listed as co-founder and CSO in secondary press) is still at Noetik. He does not appear on the current team page, so I left him out."
+    }
+   ]
+  },
+  {
    "week": "2026-12-01",
    "generated_at": "2026-12-01T05:18:39+00:00",
    "checked": 16,
