@@ -1,6 +1,949 @@
 {
  "weeks": [
   {
+   "week": "2026-12-05",
+   "generated_at": "2026-12-05T02:00:24+00:00",
+   "checked": 30,
+   "items": [
+    {
+     "type": "flag",
+     "entry_id": "stanford-newman",
+     "entry_name": "Newman Lab",
+     "text": "I did not find a move: the PI is still at Stanford, and the lab site and Stanford profile both list him as an Associate Professor."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-newman",
+     "entry_name": "Newman Lab",
+     "text": "The members page shows no last-updated date, so the roster may be out of date."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-newman",
+     "entry_name": "Newman Lab",
+     "text": "The lab website is anlab.stanford.edu. The profile page linked newmanlab.stanford.edu, which I did not open."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-newman",
+     "entry_name": "Newman Lab",
+     "text": "The members page also lists a lab manager, two clinical and research fellows, a medical student and a collaborator who is a former postdoc. I excluded them as non-postdoc, non-PhD staff or trainees."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-newman",
+     "entry_name": "Newman Lab",
+     "text": "The Stanford profile also lists Minji Kang as a postdoctoral advisee, while the lab page lists Kang as a PhD student. I used the lab page's role."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-ioannidis",
+     "entry_name": "Ioannidis Lab",
+     "text": "No postdocs are listed. Daniel Mas Montserrat is listed as Chief Researcher, which is not a postdoc or PhD role, so he is excluded."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-ioannidis",
+     "entry_name": "Ioannidis Lab",
+     "text": "The PI holds a research-track appointment (Assistant Professor (Research)), not a tenure-track one. Check that he can take on PhD students as primary advisor."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-ioannidis",
+     "entry_name": "Ioannidis Lab",
+     "text": "The lab website is ioannidislab.ai, not the dbds.stanford.edu URL from discovery. Both point to the same PI."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-ioannidis",
+     "entry_name": "Ioannidis Lab",
+     "text": "The people page gives no member research focus, profile links, emails or years. The Google Scholar URL was not verified."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-ioannidis",
+     "entry_name": "Ioannidis Lab",
+     "text": "I did not open individual member profiles, so member focus is null or minimal."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-gentles",
+     "entry_name": "Gentles Lab",
+     "text": "The PI is still at Stanford, and no move was found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-gentles",
+     "entry_name": "Gentles Lab",
+     "text": "The members page has no last-updated date. Its footer reads Copyright 2026."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-gentles",
+     "entry_name": "Gentles Lab",
+     "text": "Emma Heaton is listed as a graduate student in the Majeti lab. Her PhD status is inferred, so verify it."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-gentles",
+     "entry_name": "Gentles Lab",
+     "text": "Patrick Bolan (Oncology Fellow) is clinical and was not counted as a postdoc."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-gentles",
+     "entry_name": "Gentles Lab",
+     "text": "The page also lists a staff scientist, a computational biologist, a visiting student and a master's student. These were excluded."
+    },
+    {
+     "type": "members_changed",
+     "entry_id": "stanford-kundaje",
+     "entry_name": "Kundaje Lab",
+     "text": "left: Jonathan Perera"
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-kundaje",
+     "entry_name": "Kundaje Lab",
+     "text": "PI is still at Stanford; no move found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-kundaje",
+     "entry_name": "Kundaje Lab",
+     "text": "Members page footer says last updated 11/19/2026, so it is current."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-kundaje",
+     "entry_name": "Kundaje Lab",
+     "text": "Jonathan Perera is listed as an MD-PhD student and was excluded."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-kundaje",
+     "entry_name": "Kundaje Lab",
+     "text": "I did not open the Google Scholar profile, so scholar_url is null."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-engelhardt",
+     "entry_name": "Engelhardt Lab",
+     "text": "The lab has a Gladstone Institutes site. PI has been a Gladstone Senior Investigator since 2021 and keeps her Stanford appointment as Professor (Research). This is a dual affiliation, not a move."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-engelhardt",
+     "entry_name": "Engelhardt Lab",
+     "text": "The PI's Stanford title is Professor (Research), which is not a standard tenure-line title."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-engelhardt",
+     "entry_name": "Engelhardt Lab",
+     "text": "I did not read the lab's research page or individual member pages, so member focus areas are unknown and no emails are published on the team page."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-engelhardt",
+     "entry_name": "Engelhardt Lab",
+     "text": "The team page lists only 2 graduate students. 'Bioinformatics Fellow' and 'Visiting Postdoc' were mapped to Postdoc, and this is my assumption. Priyanka Shrestha (Affiliate), staff and research associates were excluded."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-engelhardt",
+     "entry_name": "Engelhardt Lab",
+     "text": "I did not find the PI's Google Scholar URL."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-hie",
+     "entry_name": "Laboratory of Evolutionary Design",
+     "text": "No move found: Hie is still at Stanford and also holds an Arc Institute Innovation Investigator appointment."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-hie",
+     "entry_name": "Laboratory of Evolutionary Design",
+     "text": "The lab URL from discovery (datasciencemajor.stanford.edu events page) is a talk listing, not the lab site. The lab site is evodesign.org, and it has no members list."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-hie",
+     "entry_name": "Laboratory of Evolutionary Design",
+     "text": "The roster comes from the Arc Institute page, and I could not confirm when it was last updated."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-hie",
+     "entry_name": "Laboratory of Evolutionary Design",
+     "text": "The page lists no postdocs. It also lists Yasa Baig as a rotation student (not included above) and Pilita Parker as administrative staff (not included)."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-hie",
+     "entry_name": "Laboratory of Evolutionary Design",
+     "text": "No member emails, start years or individual research descriptions are published on the pages I checked."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-sabatti",
+     "entry_name": "Sabatti Lab",
+     "text": "PI is still at Stanford. No move was found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-sabatti",
+     "entry_name": "Sabatti Lab",
+     "text": "There is no separate people page. The team is listed in a 'The Team' section on the lab homepage, which shows no last-updated date."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-sabatti",
+     "entry_name": "Sabatti Lab",
+     "text": "Sarah Zhao (phenotype imputation, with E. Candes and Zihuai He) and Alexandru Lopotenco (Intrinsic Capacity score, with E. Candes and L. Lei) are listed without a stated role. They may be PhD students, but this was not verified, so they are left out of the members list."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-sabatti",
+     "entry_name": "Sabatti Lab",
+     "text": "Max Schuessler is listed as a doctoral advisee on the Stanford profile but not on the lab page. His role was not confirmed, so he is not listed."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-sabatti",
+     "entry_name": "Sabatti Lab",
+     "text": "Jamie Liu is a lab rotation member (virtual cell models), so is not counted as a PhD student."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-alsentzer",
+     "entry_name": "Alsentzer Lab",
+     "text": "No institution move found. The PI is still at Stanford."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-alsentzer",
+     "entry_name": "Alsentzer Lab",
+     "text": "The Stanford profile lists no Google Scholar link, only ORCID (https://orcid.org/0000-0002-5370-1746), so scholar_url is null."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-alsentzer",
+     "entry_name": "Alsentzer Lab",
+     "text": "The Stanford profile lists other advisees (for example Andrew Shen and Catherine Mailly in the doctoral program) who are not on the lab team page. I did not include them."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-alsentzer",
+     "entry_name": "Alsentzer Lab",
+     "text": "The lab is hiring students and postdocs (https://alsentzerlab.org/join/)."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-alsentzer",
+     "entry_name": "Alsentzer Lab",
+     "text": "The student may need a US visa for roles here."
+    },
+    {
+     "type": "members_changed",
+     "entry_id": "stanford-lundberg",
+     "entry_name": "Lundberg Lab",
+     "text": "joined: Jan Hansen, Paul Sun; left: Huangqingbo (Paul) Sun, Jan Niklas Hansen"
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-lundberg",
+     "entry_name": "Lundberg Lab",
+     "text": "PI's current institution confirmed as Stanford University; no move found. The Bioengineering page links to an announcement that she joined the department."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-lundberg",
+     "entry_name": "Lundberg Lab",
+     "text": "The people list is the 'Lab members' section of the lab homepage. It gives names and roles only, with no per-member research focus, year, email or profile links, so those fields are null."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-lundberg",
+     "entry_name": "Lundberg Lab",
+     "text": "Emily Laura Meyer is listed as a Visiting PhD Student and was left out of the members list."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-lundberg",
+     "entry_name": "Lundberg Lab",
+     "text": "Emmie Pohjanen, Jeffrey Reina and Iva Sutevski appear under Alumni, although the news section seems to treat them as ongoing lab activity, so check their status with the lab."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-lundberg",
+     "entry_name": "Lundberg Lab",
+     "text": "Only the PI profile lists PI title details (Associate Professor of Bioengineering and of Pathology, from the Stanford HAI page). I did not find or verify a Google Scholar URL."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-bejerano",
+     "entry_name": "Bejerano Lab",
+     "text": "PI is still at Stanford; no move found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-bejerano",
+     "entry_name": "Bejerano Lab",
+     "text": "Lab website bejerano.stanford.edu could not be fetched (TLS certificate mismatch), so no current postdoc or PhD student roster was verified. Check the site manually in a browser."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-bejerano",
+     "entry_name": "Bejerano Lab",
+     "text": "The Kingsley lab page lists a grad student, Heidi Chen, as jointly advised with Bejerano. I did not verify this and did not add it as a member."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-bejerano",
+     "entry_name": "Bejerano Lab",
+     "text": "The Google Scholar URL was not verified, so it is null."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-bejerano",
+     "entry_name": "Bejerano Lab",
+     "text": "Focus text is based on the Stanford profile and search snippets only."
+    },
+    {
+     "type": "members_changed",
+     "entry_id": "stanford-fries",
+     "entry_name": "Fries Lab",
+     "text": "left: Jiho Kim, Min Sun"
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-fries",
+     "entry_name": "Fries Lab",
+     "text": "The lab website says 'Lab website coming soon' and has no people or members page, so the roster is incomplete. Only one postdoc could be verified, through a Stanford profile naming Fries as sponsor. No PhD students could be verified."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-fries",
+     "entry_name": "Fries Lab",
+     "text": "The PI is still at Stanford, with no move found. His profile title is Assistant Professor in Biomedical Data Science and Medicine."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-fries",
+     "entry_name": "Fries Lab",
+     "text": "The lab is recruiting a postdoc for a January 2027 start. Applicants email jfries@stanford.edu."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-fries",
+     "entry_name": "Fries Lab",
+     "text": "Google Scholar URL not verified."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-fries",
+     "entry_name": "Fries Lab",
+     "text": "The lab GitHub organization is https://github.com/VISTA-Stanford."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-engreitz",
+     "entry_name": "Engreitz Lab",
+     "text": "No PI move found: the lab site lists Stanford Genetics. I did not check other sources, so this is unverified elsewhere."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-engreitz",
+     "entry_name": "Engreitz Lab",
+     "text": "PI title and Google Scholar URL were not verified, so the title is my best understanding and the Scholar URL is null."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-engreitz",
+     "entry_name": "Engreitz Lab",
+     "text": "The team page gives no emails, years or individual profile links."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-engreitz",
+     "entry_name": "Engreitz Lab",
+     "text": "Ben Doughty is listed as a 'Collaborator' on the team page, and the page also lists Michael Montgomery as a former PhD student and collaborator. Treat Doughty's membership as uncertain."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-engreitz",
+     "entry_name": "Engreitz Lab",
+     "text": "Many members are joint with other Stanford labs."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-pritchard",
+     "entry_name": "Pritchard Lab",
+     "text": "PI is still at Stanford. The Bio-X search snippet mentioned a leave from Jan-Jun 2026, but I could not confirm it on the page I fetched."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-pritchard",
+     "entry_name": "Pritchard Lab",
+     "text": "The members page has no individual profile links or emails for current members, so all are null."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-pritchard",
+     "entry_name": "Pritchard Lab",
+     "text": "The members page lists postdocs and students with start dates and no explicit 'last updated' date. It includes members who joined as recently as Oct 2026, so it appears current."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-pritchard",
+     "entry_name": "Pritchard Lab",
+     "text": "I did not open the Google Scholar profile, so scholar_url is null."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-pritchard",
+     "entry_name": "Pritchard Lab",
+     "text": "Several members are joint with other labs (Marson, Zou, Curtis, Engreitz, Tibshirani)."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-palacios",
+     "entry_name": "Palacios Lab",
+     "text": "The PI is still at Stanford, and no move was found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-palacios",
+     "entry_name": "Palacios Lab",
+     "text": "The discovery URL is the PI's Stanford profile. The actual lab site is juliapalacios.github.io."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-palacios",
+     "entry_name": "Palacios Lab",
+     "text": "The people page gives no individual emails or profile links. The only contact details are the PI's general ones."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-palacios",
+     "entry_name": "Palacios Lab",
+     "text": "The people page gives no dates, so I can't confirm how recently it was updated."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-palacios",
+     "entry_name": "Palacios Lab",
+     "text": "Most members' years are not stated."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-huang",
+     "entry_name": "Huang Lab",
+     "text": "The members page has no update date. Its footer says © 2026."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-huang",
+     "entry_name": "Huang Lab",
+     "text": "The members page gives no research focus for any member, so each focus field only repeats the listed department."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-huang",
+     "entry_name": "Huang Lab",
+     "text": "Morgan Zhang Su's profile_url came from a search result titled 'KC Huang Lab' and I did not open it, so I haven't confirmed it is their profile page."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-huang",
+     "entry_name": "Huang Lab",
+     "text": "I did not open the lab's research page or the PI's Google Scholar page. scholar_url is null because I did not see the URL. The PI's Scholar link is on the members page but its address was not captured."
+    },
+    {
+     "type": "members_changed",
+     "entry_id": "stanford-rivas",
+     "entry_name": "Rivas Lab",
+     "text": "left: Bem Iordaah, Jack O'Sullivan, Ruoyi Cai, Scott Oshiro"
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-rivas",
+     "entry_name": "Rivas Lab",
+     "text": "The people page has no 'current' section. It lists every member with year ranges and gives no last-updated date, though image folders are dated 2025/01 and 2025/11."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-rivas",
+     "entry_name": "Rivas Lab",
+     "text": "No current PhD students could be confirmed. The most recent PhD student, Bem Iordaah, is listed as 2024-2025."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-rivas",
+     "entry_name": "Rivas Lab",
+     "text": "Tuomo Kiiskinen is the only confirmed current postdoc: the Stanford profile names Rivas as his postdoctoral faculty sponsor. Scott Oshiro (quantum algorithms for genetics) and Ruoyi Cai (clinical-trial optimisation, joint with Euan Ashley) are listed as '2025' with no end date. I could not verify th"
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-rivas",
+     "entry_name": "Rivas Lab",
+     "text": "The Stanford profile also lists Ivan Lopez as a doctoral program advisee. The lab page does not list him, so I could not confirm his membership."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-rivas",
+     "entry_name": "Rivas Lab",
+     "text": "No emails are published on the lab page."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-musen",
+     "entry_name": "Stanford Center for Biomedical Informatics Research (BMIR)",
+     "text": "The Musen Lab page lists Brian Donovan as the only postdoc and no PhD students. The other 10 members are software or research engineers."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-musen",
+     "entry_name": "Stanford Center for Biomedical Informatics Research (BMIR)",
+     "text": "A search snippet mentioned postdocs Bo Xiong and Crystal Han (from Oslo). I could not confirm either on the current members page, so I left them out."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-musen",
+     "entry_name": "Stanford Center for Biomedical Informatics Research (BMIR)",
+     "text": "The old BMIR people URLs (bmir.stanford.edu/people and the med.stanford.edu BMIR faculty page) returned 404. No standalone lab website was found. The page lists related project sites: metadatacenter.org, bioontology.org, protege.stanford.edu, gemstoneproject.org."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-musen",
+     "entry_name": "Stanford Center for Biomedical Informatics Research (BMIR)",
+     "text": "The PI is still at Stanford, so no institutional move was found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-musen",
+     "entry_name": "Stanford Center for Biomedical Informatics Research (BMIR)",
+     "text": "The PI's Google Scholar URL was not verified. The scholar_url is null and profiles.stanford.edu/4164 is a Stanford Profiles page."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-covert",
+     "entry_name": "Covert Lab",
+     "text": "PI is still at Stanford (listed as Bioengineering chair); no move found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-covert",
+     "entry_name": "Covert Lab",
+     "text": "The members page has no last-updated date and its footer reads © 2023, so the roster may be out of date."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-covert",
+     "entry_name": "Covert Lab",
+     "text": "The page gives no individual profile links or emails."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-covert",
+     "entry_name": "Covert Lab",
+     "text": "Cyrus K. is listed with an abbreviated surname."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-covert",
+     "entry_name": "Covert Lab",
+     "text": "The student is a PhD student at a Canadian university; a US role may need a visa."
+    },
+    {
+     "type": "members_changed",
+     "entry_id": "stanford-rusu",
+     "entry_name": "Rusu Lab",
+     "text": "left: Cynthia Li, Golnaz Moallem, Hassan Jahanandish, Negar Golestani, Stefania Moroianu"
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-rusu",
+     "entry_name": "Rusu Lab",
+     "text": "I could not verify any current postdocs or PhD students. The people page puts every listed member under a single 'Alumni' heading, so I listed no one as current."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-rusu",
+     "entry_name": "Rusu Lab",
+     "text": "Names on that page with postdoc or PhD roles: Negar Golestani, Golnaz Moallem, Hassan Jahanandish, Wei Shao, Okyaz Eminaga, Ahmed Alsinan, Stefania Moroianu, Cynthia Li, Rewa Sood and Karin Stacke. Wei Shao is listed as Assistant Professor at the University of Florida, Rewa Sood as a Google ML engin"
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-rusu",
+     "entry_name": "Rusu Lab",
+     "text": "pimed.stanford.edu redirects to med.stanford.edu/rusulab."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-rusu",
+     "entry_name": "Rusu Lab",
+     "text": "The PI is still at Stanford, with no move found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-rusu",
+     "entry_name": "Rusu Lab",
+     "text": "I did not find a Google Scholar URL, so it is null."
+    },
+    {
+     "type": "members_changed",
+     "entry_id": "stanford-shah",
+     "entry_name": "Shah Lab",
+     "text": "joined: Ali Nowroozi, Chen-Yang Su; left: Francois Grolleau"
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-shah",
+     "entry_name": "Shah Lab",
+     "text": "No PI move found. The Stanford profile still lists Stanford University."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-shah",
+     "entry_name": "Shah Lab",
+     "text": "The members page was last modified 2026/12/03, so it is current."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-shah",
+     "entry_name": "Shah Lab",
+     "text": "The members page gives no research focus, year or email for anyone, so member focus fields are mostly unknown."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-shah",
+     "entry_name": "Shah Lab",
+     "text": "I could not find a Google Scholar URL, so it is null."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-shah",
+     "entry_name": "Shah Lab",
+     "text": "Ali Nowroozi is listed as 'MS student & Postdoc'. I included them as a postdoc, so verify the role."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-gevaert",
+     "entry_name": "Gevaert Lab",
+     "text": "PI is still at Stanford; no move found"
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-gevaert",
+     "entry_name": "Gevaert Lab",
+     "text": "The members page has no dates, only a 2026 copyright, so currency is uncertain"
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-gevaert",
+     "entry_name": "Gevaert Lab",
+     "text": "The members page lists no emails or individual profile links"
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-gevaert",
+     "entry_name": "Gevaert Lab",
+     "text": "Marija Pizurica is a visiting student, and the page lists her under Graduate Students"
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-gevaert",
+     "entry_name": "Gevaert Lab",
+     "text": "The page also lists Past Visitors and Alumni; these were excluded"
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-dror",
+     "entry_name": "Dror Lab",
+     "text": "PI is still at Stanford. No move found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-dror",
+     "entry_name": "Dror Lab",
+     "text": "The members page has no last-updated date, so the roster may be out of date."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-dror",
+     "entry_name": "Dror Lab",
+     "text": "The members page gives no year or research focus for any member, and the profile links are LinkedIn rather than lab pages."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-dror",
+     "entry_name": "Dror Lab",
+     "text": "Google Scholar URL not found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-dror",
+     "entry_name": "Dror Lab",
+     "text": "The fetched page lists 1 postdoc and 9 PhD students."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-linderman",
+     "entry_name": "Linderman Lab",
+     "text": "PI is still at Stanford; no move found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-linderman",
+     "entry_name": "Linderman Lab",
+     "text": "The roster is a section on the main page (#group). The /people/ URL returns 404."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-linderman",
+     "entry_name": "Linderman Lab",
+     "text": "The page lists no years or individual research foci, so those fields are null or 'Not listed'."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-linderman",
+     "entry_name": "Linderman Lab",
+     "text": "Most profile links are LinkedIn pages; only the PI's email is published (scott.linderman@stanford.edu), so no member emails are given."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-linderman",
+     "entry_name": "Linderman Lab",
+     "text": "I only checked the lab site. I did not check the Stanford department page or Google Scholar for the PI's institution or the roster."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-montgomery",
+     "entry_name": "Montgomery Lab",
+     "text": "No move for the PI: the Stanford profile and the 2026 lab site footer still list Stanford."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-montgomery",
+     "entry_name": "Montgomery Lab",
+     "text": "Members page could not be read: only the headings Postdocs, Graduate Students and Former Members were visible, so no roster was verified."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-montgomery",
+     "entry_name": "Montgomery Lab",
+     "text": "The lab's contact page still lists the PI as Associate Professor, so it is outdated. The Stanford profile shows the current title of Professor."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-montgomery",
+     "entry_name": "Montgomery Lab",
+     "text": "The student would likely need a visa for a US role."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-montgomery",
+     "entry_name": "Montgomery Lab",
+     "text": "Google Scholar URL not verified."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-quake",
+     "entry_name": "Quake Lab",
+     "text": "No institutional move found. The Stanford Bioengineering page lists Quake at Stanford and as Co-President of the Chan Zuckerberg Biohub."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-quake",
+     "entry_name": "Quake Lab",
+     "text": "Sources disagree on whether he still holds the CZI Head of Science role. A Feb 2026 event listing describes it as a past role."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-quake",
+     "entry_name": "Quake Lab",
+     "text": "The members page shows no update date, so I could not tell how current it is."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-quake",
+     "entry_name": "Quake Lab",
+     "text": "Member research focus lines come from department or program labels and co-advisors, because the pages give no project descriptions. I did not open the individual profile pages."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-quake",
+     "entry_name": "Quake Lab",
+     "text": "I did not open the lab homepage or research page. The Stanford Bioengineering page links to a different lab site, http://thebigone.stanford.edu/."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-plevritis",
+     "entry_name": "Plevritis Lab",
+     "text": "PI is still at Stanford; no move found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-plevritis",
+     "entry_name": "Plevritis Lab",
+     "text": "The members page gives no student years, research focuses or emails. Foci for Chang come from his profile page. Foci for the others are not stated."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-plevritis",
+     "entry_name": "Plevritis Lab",
+     "text": "A search snippet described Asmita Sood as an MS student, but the lab members page lists her as a PhD student in Biomedical Data Science. Please verify."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-plevritis",
+     "entry_name": "Plevritis Lab",
+     "text": "Elizabeth Miller is listed only as a fall-quarter rotation student, so she is excluded. Jeremy S. Edwards is a visiting scholar from the University of New Mexico and is excluded."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-plevritis",
+     "entry_name": "Plevritis Lab",
+     "text": "The lab's own site lists Staff (Anna Kaur, Anum Khan, Zahra Mesrizadeh) separately, so they are excluded."
+    },
+    {
+     "type": "members_changed",
+     "entry_id": "stanford-hernandez-boussard",
+     "entry_name": "Hernandez-Boussard Lab",
+     "text": "joined: Alejandro Buendia, Cesar Baeta, Joshua Lazaro, Keith Moore, Maya Drusinsky, Yanran Wang; left: César Baëta"
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-hernandez-boussard",
+     "entry_name": "Hernandez-Boussard Lab",
+     "text": "PI is still at Stanford; no move found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-hernandez-boussard",
+     "entry_name": "Hernandez-Boussard Lab",
+     "text": "The three rosters disagree: the lab people page, the Computational Medicine page and the PI's advisee list each name different people, so check the member list before reaching out."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-hernandez-boussard",
+     "entry_name": "Hernandez-Boussard Lab",
+     "text": "The lab people page gives no research focus, year or profile links for members."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-hernandez-boussard",
+     "entry_name": "Hernandez-Boussard Lab",
+     "text": "The PI's profile lists different titles in its Bio and Academic Appointments sections (Biomedical Informatics vs Computational Medicine)."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-hernandez-boussard",
+     "entry_name": "Hernandez-Boussard Lab",
+     "text": "Master's students and staff were excluded. Google Scholar URL was not found."
+    },
+    {
+     "type": "members_changed",
+     "entry_id": "stanford-greenleaf",
+     "entry_name": "Greenleaf Lab",
+     "text": "left: Sandy Klemm"
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-greenleaf",
+     "entry_name": "Greenleaf Lab",
+     "text": "PI is still at Stanford; no move found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-greenleaf",
+     "entry_name": "Greenleaf Lab",
+     "text": "The member list comes from one fetch of the people page. A separate search snippet of the same page showed only Georgi Marinov as a postdoc (joint with Kundaje), so the page may have changed or the snippet may be cached. Re-check the live page before outreach."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-greenleaf",
+     "entry_name": "Greenleaf Lab",
+     "text": "The page lists programs and fellowships, not research descriptions, so the member 'focus' fields are program affiliations only."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-greenleaf",
+     "entry_name": "Greenleaf Lab",
+     "text": "Sarah Sun and Tong Wang are listed as residents, not postdocs or PhD students, and were excluded. Sandy Klemm is listed as an alumnus."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-greenleaf",
+     "entry_name": "Greenleaf Lab",
+     "text": "The page gives no PI title and no Google Scholar link, and I did not verify the title elsewhere."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-qiu",
+     "entry_name": "Qiu Lab",
+     "text": "The PI is still at Stanford. The lab started on Dec 16, 2023, and no move was found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-qiu",
+     "entry_name": "Qiu Lab",
+     "text": "The people page gives no years, focus lines or individual emails. The only email is the lab contact, xiaojie@stanford.edu."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-qiu",
+     "entry_name": "Qiu Lab",
+     "text": "Many visiting researchers, research assistants, staff and undergraduates are listed. I excluded them."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-qiu",
+     "entry_name": "Qiu Lab",
+     "text": "A Stanford directory search listed Lei Xiong, Jielin Yan and Jeehyun Yoe as Genetics postdocs. The lab page does not list them, so I left them out."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-qiu",
+     "entry_name": "Qiu Lab",
+     "text": "I did not open the individual profile pages, so each member's focus is not verified."
+    },
+    {
+     "type": "members_changed",
+     "entry_id": "stanford-he",
+     "entry_name": "He Lab",
+     "text": "left: Julie F. Wang, Runbing Zheng, Zichu Fu"
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-he",
+     "entry_name": "He Lab",
+     "text": "No dedicated lab website or people/members page was found, so no postdocs or PhD students could be verified and the member list is empty."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-he",
+     "entry_name": "He Lab",
+     "text": "The PI is still at Stanford, with no move found. Stanford profile pages list different ranks (Assistant Professor (Research) on older pages, Associate Professor (Research) on the current profile)."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-he",
+     "entry_name": "He Lab",
+     "text": "No Google Scholar profile is linked from the Stanford profile. It lists an ORCID instead: https://orcid.org/0000-0002-8220-4183"
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-he",
+     "entry_name": "He Lab",
+     "text": "The Stanford profile page was only partly read (the first 100,000 of about 228,000 characters)."
+    }
+   ]
+  },
+  {
    "week": "2026-12-04",
    "generated_at": "2026-12-04T19:23:36+00:00",
    "checked": 30,
@@ -68432,1951 +69375,6 @@
      "entry_id": "st-noetik",
      "entry_name": "Noetik",
      "text": "Founder list: the 2023 press coverage names Jacob Rinaldi (Co-Founder and CSO), but he does not appear on the current team page, so I left him out. Leadership may have changed since then."
-    }
-   ]
-  },
-  {
-   "week": "2026-10-22",
-   "generated_at": "2026-10-22T11:54:51+00:00",
-   "checked": 23,
-   "items": [
-    {
-     "type": "new_entry",
-     "entry_id": "bt-openai",
-     "entry_name": "OpenAI",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "bt-microsoft",
-     "entry_name": "Microsoft Research",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "bt-nvidia",
-     "entry_name": "NVIDIA",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "bt-meta",
-     "entry_name": "Meta FAIR",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "bt-ibm",
-     "entry_name": "IBM Research",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "bio-genentech",
-     "entry_name": "Genentech",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "bio-lilly",
-     "entry_name": "Eli Lilly",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "bio-ginkgo",
-     "entry_name": "Ginkgo Bioworks",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "bio-illumina",
-     "entry_name": "Illumina",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "bio-regeneron",
-     "entry_name": "Regeneron Genetics Center",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "bio-astrazeneca",
-     "entry_name": "AstraZeneca",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "bio-grail",
-     "entry_name": "GRAIL",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "bio-fmi",
-     "entry_name": "Foundation Medicine",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "bio-recursion",
-     "entry_name": "Recursion",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "st-isomorphic",
-     "entry_name": "Isomorphic Labs",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "st-chai",
-     "entry_name": "Chai Discovery",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "st-xaira",
-     "entry_name": "Xaira Therapeutics",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "st-evoscale",
-     "entry_name": "EvolutionaryScale",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "st-generate",
-     "entry_name": "Generate:Biomedicines",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "st-profluent",
-     "entry_name": "Profluent",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "st-latent",
-     "entry_name": "Latent Labs",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "st-bioptimus",
-     "entry_name": "Bioptimus",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "st-inceptive",
-     "entry_name": "Inceptive",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "sanger-seb-pedr-s",
-     "entry_name": "Sebé-Pedrós Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "sanger-lehner",
-     "entry_name": "Lehner Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "sanger-fraser",
-     "entry_name": "Fraser Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "sanger-davenport",
-     "entry_name": "Davenport Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "sanger-theis",
-     "entry_name": "Stegle and Theis Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "sanger-trynka",
-     "entry_name": "Trynka Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "sanger-lee-six",
-     "entry_name": "Lee-Six Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "sanger-martin",
-     "entry_name": "Martin Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "sanger-martincorena",
-     "entry_name": "Martincorena Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "sanger-meier",
-     "entry_name": "Meier Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "sanger-taipale",
-     "entry_name": "Taipale Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "sanger-nangalia",
-     "entry_name": "Nangalia Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "sanger-jaron",
-     "entry_name": "Jaron Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "sanger-garnett",
-     "entry_name": "Garnett Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "sanger-hurles",
-     "entry_name": "Hurles Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "sanger-stratton",
-     "entry_name": "Stratton Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "sanger-lotfollahi",
-     "entry_name": "Lotfollahi Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "sanger-haniffa",
-     "entry_name": "Haniffa Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "sanger-thomson",
-     "entry_name": "Thomson Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "sanger-soranzo",
-     "entry_name": "Soranzo Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "sanger-stegle",
-     "entry_name": "Stegle and Theis Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "sanger-jones",
-     "entry_name": "Jones Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "sanger-rahbari",
-     "entry_name": "Rahbari Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "sanger-durbin",
-     "entry_name": "Durbin Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "sanger-vento-tormo",
-     "entry_name": "Vento-Tormo Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "sanger-lawley",
-     "entry_name": "Lawley Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "bt-google-research",
-     "entry_name": "Google Research",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "bt-anthropic",
-     "entry_name": "Anthropic",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "bt-amazon",
-     "entry_name": "Amazon / AWS",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "bt-calico",
-     "entry_name": "Calico (Alphabet)",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "nygc-zhu",
-     "entry_name": "Zhu Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "scripps-torkamani",
-     "entry_name": "Torkamani Lab (Genome Informatics, Translational Institute)",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "scripps-su",
-     "entry_name": "Su Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "scripps-kennedy",
-     "entry_name": "Kennedy Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "scripps-olson",
-     "entry_name": "Molecular Graphics Laboratory",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "scripps-briney",
-     "entry_name": "Briney Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "scripps-quer",
-     "entry_name": "Digital Medicine / AI (Translational Institute)",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "scripps-hogenesch",
-     "entry_name": "Hogenesch Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "scripps-andersen",
-     "entry_name": "Andersen Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "scripps-mravic",
-     "entry_name": "Mravic Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "scripps-ken",
-     "entry_name": "Ken Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "scripps-sanner",
-     "entry_name": "Sanner Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "scripps-peng",
-     "entry_name": "Peng Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "scripps-forli",
-     "entry_name": "Forli Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "scripps-balch",
-     "entry_name": "Balch Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "icr-sadanandam",
-     "entry_name": "Systems and Precision Cancer Medicine Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "icr-bakal",
-     "entry_name": "Dynamical Cell Systems Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "icr-turnbull",
-     "entry_name": "Translational Genetics Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "icr-shipley",
-     "entry_name": "Computational Pathology and Integrative Genomics Group (interim lead)",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "icr-garcia-closas",
-     "entry_name": "Integrative Cancer Epidemiology Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "icr-houlston",
-     "entry_name": "Houlston Group (Cancer Genomics)",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "icr-graham",
-     "entry_name": "Genomics and Evolutionary Dynamics Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "sanger-anderson",
-     "entry_name": "Anderson Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "sanger-buckee",
-     "entry_name": "Buckee Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "sanger-colijn",
-     "entry_name": "Colijn Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "sanger-corander",
-     "entry_name": "Corander Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "sanger-blaxter",
-     "entry_name": "Blaxter Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "sanger-croucher",
-     "entry_name": "Croucher Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "sanger-bayraktar",
-     "entry_name": "Bayraktar Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "sanger-behjati",
-     "entry_name": "Behjati Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "ebi-petsalaki",
-     "entry_name": "Petsalaki Group (visiting)",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "ebi-thornton",
-     "entry_name": "Thornton Group (visiting)",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "ebi-lees",
-     "entry_name": "Lees Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "ebi-saez-rodriguez",
-     "entry_name": "Saez-Rodriguez Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "ebi-goldman",
-     "entry_name": "Goldman Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "ebi-finn",
-     "entry_name": "Finn Group (Microbiome Informatics)",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "ebi-keane",
-     "entry_name": "Keane Group (visiting)",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "ebi-uhlmann",
-     "entry_name": "Uhlmann Group (visiting)",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "crick-fr-hlich",
-     "entry_name": "Dynamics of Living Systems Laboratory",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "crick-briscoe",
-     "entry_name": "Developmental Dynamics Laboratory",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "crick-luscombe",
-     "entry_name": "Bioinformatics and Computational Biology Laboratory",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "crick-turajlic",
-     "entry_name": "Cancer Dynamics Laboratory",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "crick-santos",
-     "entry_name": "Quantitative Stem Cell Biology Laboratory",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "crick-hadjivasiliou",
-     "entry_name": "Mathematical and Physical Biology Laboratory",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "lmb-cardona",
-     "entry_name": "Cardona Group (connectomics)",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "lmb-murshudov",
-     "entry_name": "Murshudov Group (Computational structural biology)",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "lmb-jefferis",
-     "entry_name": "Jefferis Group (connectomics)",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "lmb-greener",
-     "entry_name": "Greener Group (biomolecular simulation / force fields)",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "lmb-kornfeld",
-     "entry_name": "Kornfeld Group (connectomics)",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "lmb-clatworthy",
-     "entry_name": "Clatworthy Group (tissue immunology, single-cell genomics)",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "lmb-scheres",
-     "entry_name": "Scheres Group (cryo-EM computational methods, RELION)",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "nygc-landau",
-     "entry_name": "Landau Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "nygc-knowles",
-     "entry_name": "Knowles Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "nygc-g-rsoy",
-     "entry_name": "Gürsoy Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "nygc-iossifov",
-     "entry_name": "Iossifov Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "nygc-imieli-ski",
-     "entry_name": "Imielinski Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "nygc-sanjana",
-     "entry_name": "Sanjana Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "nygc-satija",
-     "entry_name": "Satija Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "nygc-vickovi",
-     "entry_name": "Technology Innovation Lab (Vicković)",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "nygc-lappalainen",
-     "entry_name": "Lappalainen Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-shalek",
-     "entry_name": "Shalek Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-villani",
-     "entry_name": "Villani Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-segre",
-     "entry_name": "Segre Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-zhang",
-     "entry_name": "Zhang Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-uhler",
-     "entry_name": "Uhler Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-smillie",
-     "entry_name": "Smillie Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-robinson",
-     "entry_name": "Robinson Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-rheinbay",
-     "entry_name": "Rheinbay Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-vazquez-garcia",
-     "entry_name": "Vazquez-Garcia Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-zitnik",
-     "entry_name": "Zitnik Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-springer",
-     "entry_name": "Springer Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-talkowski",
-     "entry_name": "Talkowski Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-udler",
-     "entry_name": "Udler Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-sabeti",
-     "entry_name": "Sabeti Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-rigollet",
-     "entry_name": "Rigollet Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-xavier",
-     "entry_name": "Xavier Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-sunyaev",
-     "entry_name": "Sunyaev Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-zhou",
-     "entry_name": "Zhou Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "czb-streets",
-     "entry_name": "Streets Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "czb-purdom",
-     "entry_name": "Purdom Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "czb-fox",
-     "entry_name": "Fox Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "czb-paull",
-     "entry_name": "AI and Computational Biology group (Biohub New York)",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "czb-pollard",
-     "entry_name": "Pollard Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "czb-lareau",
-     "entry_name": "Lareau Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "czb-barreiro",
-     "entry_name": "Barreiro Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "czb-altemose",
-     "entry_name": "Altemose Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "czb-ioannidis",
-     "entry_name": "Ioannidis Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "ebi-cortes-ciriano",
-     "entry_name": "Cortes-Ciriano Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "ebi-ewald",
-     "entry_name": "Ewald Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "ebi-coorens",
-     "entry_name": "Coorens Group",
-     "text": "Added"
-    },
-    {
-     "type": "needs_review",
-     "entry_id": "broad-shalek",
-     "entry_name": "Shalek Lab",
-     "text": "Refresh failed, showing last known data (Claude Code error: You've hit your session limit · resets 7:40am (UTC))"
-    },
-    {
-     "type": "needs_review",
-     "entry_id": "broad-villani",
-     "entry_name": "Villani Lab",
-     "text": "Refresh failed, showing last known data (Claude Code error: You've hit your session limit · resets 7:40am (UTC))"
-    },
-    {
-     "type": "needs_review",
-     "entry_id": "broad-segre",
-     "entry_name": "Segre Lab",
-     "text": "Refresh failed, showing last known data (Claude Code error: You've hit your session limit · resets 7:40am (UTC))"
-    },
-    {
-     "type": "needs_review",
-     "entry_id": "broad-zhang",
-     "entry_name": "Zhang Lab",
-     "text": "Refresh failed, showing last known data (Claude Code error: You've hit your session limit · resets 7:40am (UTC))"
-    },
-    {
-     "type": "needs_review",
-     "entry_id": "broad-uhler",
-     "entry_name": "Uhler Lab",
-     "text": "Refresh failed, showing last known data (Claude Code error: You've hit your session limit · resets 7:40am (UTC))"
-    },
-    {
-     "type": "needs_review",
-     "entry_id": "broad-smillie",
-     "entry_name": "Smillie Lab",
-     "text": "Refresh failed, showing last known data (Claude Code error: You've hit your session limit · resets 7:40am (UTC))"
-    },
-    {
-     "type": "needs_review",
-     "entry_id": "broad-robinson",
-     "entry_name": "Robinson Lab",
-     "text": "Refresh failed, showing last known data (Claude Code error: You've hit your session limit · resets 7:40am (UTC))"
-    },
-    {
-     "type": "needs_review",
-     "entry_id": "broad-rheinbay",
-     "entry_name": "Rheinbay Lab",
-     "text": "Refresh failed, showing last known data (Claude Code error: You've hit your session limit · resets 7:40am (UTC))"
-    },
-    {
-     "type": "needs_review",
-     "entry_id": "broad-vazquez-garcia",
-     "entry_name": "Vazquez-Garcia Lab",
-     "text": "Refresh failed, showing last known data (Claude Code error: You've hit your session limit · resets 7:40am (UTC))"
-    },
-    {
-     "type": "needs_review",
-     "entry_id": "broad-zitnik",
-     "entry_name": "Zitnik Lab",
-     "text": "Refresh failed, showing last known data (Claude Code error: You've hit your session limit · resets 7:40am (UTC))"
-    },
-    {
-     "type": "needs_review",
-     "entry_id": "broad-springer",
-     "entry_name": "Springer Lab",
-     "text": "Refresh failed, showing last known data (Claude Code error: You've hit your session limit · resets 7:40am (UTC))"
-    },
-    {
-     "type": "needs_review",
-     "entry_id": "broad-talkowski",
-     "entry_name": "Talkowski Lab",
-     "text": "Refresh failed, showing last known data (Claude Code error: You've hit your session limit · resets 7:40am (UTC))"
-    },
-    {
-     "type": "needs_review",
-     "entry_id": "broad-udler",
-     "entry_name": "Udler Lab",
-     "text": "Refresh failed, showing last known data (Claude Code error: You've hit your session limit · resets 7:40am (UTC))"
-    },
-    {
-     "type": "needs_review",
-     "entry_id": "broad-sabeti",
-     "entry_name": "Sabeti Lab",
-     "text": "Refresh failed, showing last known data (Claude Code error: You've hit your session limit · resets 7:40am (UTC))"
-    },
-    {
-     "type": "needs_review",
-     "entry_id": "broad-rigollet",
-     "entry_name": "Rigollet Lab",
-     "text": "Refresh failed, showing last known data (Claude Code error: You've hit your session limit · resets 7:40am (UTC))"
-    },
-    {
-     "type": "needs_review",
-     "entry_id": "broad-xavier",
-     "entry_name": "Xavier Lab",
-     "text": "Refresh failed, showing last known data (Claude Code error: You've hit your session limit · resets 7:40am (UTC))"
-    },
-    {
-     "type": "needs_review",
-     "entry_id": "broad-sunyaev",
-     "entry_name": "Sunyaev Lab",
-     "text": "Refresh failed, showing last known data (Claude Code error: You've hit your session limit · resets 7:40am (UTC))"
-    },
-    {
-     "type": "needs_review",
-     "entry_id": "broad-zhou",
-     "entry_name": "Zhou Lab",
-     "text": "Refresh failed, showing last known data (Claude Code error: You've hit your session limit · resets 7:40am (UTC))"
-    },
-    {
-     "type": "needs_review",
-     "entry_id": "czb-streets",
-     "entry_name": "Streets Lab",
-     "text": "Refresh failed, showing last known data (Claude Code error: You've hit your session limit · resets 7:40am (UTC))"
-    },
-    {
-     "type": "needs_review",
-     "entry_id": "czb-purdom",
-     "entry_name": "Purdom Lab",
-     "text": "Refresh failed, showing last known data (Claude Code error: You've hit your session limit · resets 7:40am (UTC))"
-    },
-    {
-     "type": "needs_review",
-     "entry_id": "czb-fox",
-     "entry_name": "Fox Group",
-     "text": "Refresh failed, showing last known data (Claude Code error: You've hit your session limit · resets 7:40am (UTC))"
-    },
-    {
-     "type": "needs_review",
-     "entry_id": "czb-paull",
-     "entry_name": "AI and Computational Biology group (Biohub New York)",
-     "text": "Refresh failed, showing last known data (Claude Code error: You've hit your session limit · resets 7:40am (UTC))"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "czb-zou",
-     "entry_name": "Zou Group",
-     "text": "Added"
-    },
-    {
-     "type": "needs_review",
-     "entry_id": "czb-pollard",
-     "entry_name": "Pollard Lab",
-     "text": "Refresh failed, showing last known data (Claude Code error: You've hit your session limit · resets 7:40am (UTC))"
-    },
-    {
-     "type": "needs_review",
-     "entry_id": "czb-lareau",
-     "entry_name": "Lareau Lab",
-     "text": "Refresh failed, showing last known data (Claude Code error: You've hit your session limit · resets 7:40am (UTC))"
-    },
-    {
-     "type": "needs_review",
-     "entry_id": "czb-barreiro",
-     "entry_name": "Barreiro Lab",
-     "text": "Refresh failed, showing last known data (Claude Code error: You've hit your session limit · resets 7:40am (UTC))"
-    },
-    {
-     "type": "needs_review",
-     "entry_id": "czb-altemose",
-     "entry_name": "Altemose Lab",
-     "text": "Refresh failed, showing last known data (Claude Code error: You've hit your session limit · resets 7:40am (UTC))"
-    },
-    {
-     "type": "needs_review",
-     "entry_id": "czb-ioannidis",
-     "entry_name": "Ioannidis Group",
-     "text": "Refresh failed, showing last known data (Claude Code error: You've hit your session limit · resets 7:40am (UTC))"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "ebi-bateman",
-     "entry_name": "Bateman Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "ebi-birney",
-     "entry_name": "Birney Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-palotie",
-     "entry_name": "Palotie Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-nirmal",
-     "entry_name": "Nirmal Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-martin",
-     "entry_name": "Martin Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-price",
-     "entry_name": "Price Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-klein",
-     "entry_name": "Klein Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-luria",
-     "entry_name": "O'Donnell-Luria Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-neale",
-     "entry_name": "Neale Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-patel",
-     "entry_name": "Patel Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-neafsey",
-     "entry_name": "Neafsey Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-marks",
-     "entry_name": "Marks Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-macosko",
-     "entry_name": "Macosko Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-mahmood",
-     "entry_name": "Mahmood Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-michor",
-     "entry_name": "Michor Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-lahav",
-     "entry_name": "Lahav Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-li",
-     "entry_name": "Li Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-korsunsky",
-     "entry_name": "Korsunsky Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-mercader",
-     "entry_name": "Mercader Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-liang",
-     "entry_name": "Liang Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-pinello",
-     "entry_name": "Pinello Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-o-connor",
-     "entry_name": "O'Connor Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-meyerson",
-     "entry_name": "Meyerson Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-lawrence",
-     "entry_name": "Lawrence Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-loh",
-     "entry_name": "Loh Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-naqvi",
-     "entry_name": "Naqvi Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-ovchinnikov",
-     "entry_name": "Ovchinnikov Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-raychaudhuri",
-     "entry_name": "Raychaudhuri Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-mccarroll",
-     "entry_name": "McCarroll Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-lieberman",
-     "entry_name": "Lieberman Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-lin",
-     "entry_name": "Lin Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-reshef",
-     "entry_name": "Reshef Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-gusev",
-     "entry_name": "Gusev Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-burge",
-     "entry_name": "Burge Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-coley",
-     "entry_name": "Coley Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-huttenhower",
-     "entry_name": "Huttenhower Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-gifford",
-     "entry_name": "Gifford Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-fraenkel",
-     "entry_name": "Fraenkel Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-chen",
-     "entry_name": "Chen Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-getz",
-     "entry_name": "Getz Lab (Cancer Genome Computational Analysis)",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-huang",
-     "entry_name": "Huang Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-finucane",
-     "entry_name": "Finucane Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-collins",
-     "entry_name": "Collins Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-buenrostro",
-     "entry_name": "Buenrostro Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-flannick",
-     "entry_name": "Flannick Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-hirschhorn",
-     "entry_name": "Hirschhorn Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-karczewski",
-     "entry_name": "Karczewski Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-kellis",
-     "entry_name": "Kellis Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-daly",
-     "entry_name": "Daly Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-bulyk",
-     "entry_name": "Bulyk Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-hemberg",
-     "entry_name": "Hemberg Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-ghassemi",
-     "entry_name": "Healthy ML Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-claussnitzer",
-     "entry_name": "Claussnitzer Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-desai",
-     "entry_name": "Desai Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-gehlenborg",
-     "entry_name": "Gehlenborg Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-hacohen",
-     "entry_name": "Hacohen Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-irizarry",
-     "entry_name": "Irizarry Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-beroukhim",
-     "entry_name": "Beroukhim Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-duan",
-     "entry_name": "Duan Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-hormoz",
-     "entry_name": "Hormoz Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-ge",
-     "entry_name": "Ge Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-hovestadt",
-     "entry_name": "Hovestadt Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "other-ding",
-     "entry_name": "Ding Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "arc-hie",
-     "entry_name": "Laboratory of Evolutionary Design",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "arc-hsu",
-     "entry_name": "Hsu Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "arc-konermann",
-     "entry_name": "Konermann Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "arc-song",
-     "entry_name": "Song Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-berger",
-     "entry_name": "Berger Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-allen",
-     "entry_name": "Van Allen Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "broad-baym",
-     "entry_name": "Baym Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "cam-wood",
-     "entry_name": "Wood Group (statistical methodology, risk prediction)",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "cam-simons",
-     "entry_name": "Simons Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "cam-welch",
-     "entry_name": "Molecular Evolution",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "cam-whittaker",
-     "entry_name": "Whittaker (Bayesian statistical modelling, biomedical)",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "cam-schaar",
-     "entry_name": "van der Schaar Lab / Cambridge Centre for AI in Medicine",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "cam-vroomans",
-     "entry_name": "Computational evolution of development in plants",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "cam-teichmann",
-     "entry_name": "Teichmann Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "ox-ansari",
-     "entry_name": "Host-pathogen genomics group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "ox-schuster-b-ckler",
-     "entry_name": "Computational Genomics Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "ox-lindgren",
-     "entry_name": "Lindgren Group (Genomic Endocrinology & Metabolism)",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "ox-deane",
-     "entry_name": "Oxford Protein Informatics Group (OPIG)",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "ox-holmes",
-     "entry_name": "Holmes Group (Biostatistics in Genomics)",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "ox-fraser",
-     "entry_name": "Pathogen Dynamics Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "ox-aanensen",
-     "entry_name": "Centre for Genomic Pathogen Surveillance",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "ox-clifton",
-     "entry_name": "Computational Health Informatics (CHI) Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "ox-gavaghan",
-     "entry_name": "Computational Biology Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "ox-band",
-     "entry_name": "Statistical Genomics Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "ox-kelleher",
-     "entry_name": "Kelleher Group (Biomedical Data Science / tskit)",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "ox-palamara",
-     "entry_name": "Palamara Group (Statistical and Population Genetics)",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "ox-erban",
-     "entry_name": "Erban Group (mathematical and computational methods for biological systems)",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "ox-myers",
-     "entry_name": "Myers Group (Mathematical Genomics)",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "ox-ideker",
-     "entry_name": "Ideker Group (systems biology, AI)",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "ucl-orengo",
-     "entry_name": "Orengo Group (CATH, protein structure/function bioinformatics)",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "ucl-secrier",
-     "entry_name": "Computational Cancer Biology Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "ucl-nachev",
-     "entry_name": "Nachev group (computational modelling and machine learning for the damaged brain)",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "ucl-zaccaria",
-     "entry_name": "Computational Cancer Genomics (CCG) Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "ucl-yang",
-     "entry_name": "Yang group (molecular evolution, phylogenetics); Director, UCL Centre for Computational Biology",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "cam-butterworth",
-     "entry_name": "Butterworth Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "cam-cagan",
-     "entry_name": "Comparative Somatic Evolutionary Genomics",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "cam-scally",
-     "entry_name": "Evolutionary Genomics",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "cam-g-ttgens",
-     "entry_name": "Göttgens Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "cam-houldcroft",
-     "entry_name": "Virus Genomics",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "cam-markowetz",
-     "entry_name": "Markowetz Group (Computational Oncology)",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "cam-g-rsoy",
-     "entry_name": "Computational Biology and Bioinformatics (G2 Lab)",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "cam-micklem",
-     "entry_name": "Bioinformatics and Genomics (Micklem Lab)",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "cam-aliee",
-     "entry_name": "Aliee Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "cam-machado",
-     "entry_name": "Lymphocyte somatic evolution in ageing and disease",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "cam-salje",
-     "entry_name": "Infectious disease dynamics",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "cam-baker",
-     "entry_name": "Applied Microbial Genomics",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "cam-jamnik",
-     "entry_name": "Jamnik Group (explainable ML, personalised medicine)",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "cam-boemo",
-     "entry_name": "Computational Biology of DNA Replication and Repair",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "cam-inouye",
-     "entry_name": "Systems Genomics / Inouye Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "cam-lawrence",
-     "entry_name": "Lawrence Group (probabilistic ML, computational biology)",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "cam-maio",
-     "entry_name": "Large-scale evolutionary inference",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "cam-cunniffe",
-     "entry_name": "Theoretical and Computational Epidemiology Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "cam-creixell",
-     "entry_name": "Creixell Group (Cancer signalling and therapeutics)",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "cam-li",
-     "entry_name": "Liò Group (ML and computational models for health, multi-omics)",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "cam-ali",
-     "entry_name": "Ali Group (Systems cancer pathology)",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "cam-durbin",
-     "entry_name": "Evolutionary and Computational Genomics",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "cam-collepardo",
-     "entry_name": "Computational Physics of Chromatin",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "cam-holden",
-     "entry_name": "Holden Group (ML, organelle proteomics)",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "cam-burgess",
-     "entry_name": "Burgess Group (Mendelian randomization / genetic epidemiology)",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "other-alexandrov",
-     "entry_name": "Alexandrov Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "other-ideker",
-     "entry_name": "Ideker Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "stanford-sidow",
-     "entry_name": "Sidow Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "stanford-wang",
-     "entry_name": "Wang Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "stanford-sabatti",
-     "entry_name": "Sabatti Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "stanford-wall",
-     "entry_name": "Wall Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "stanford-zou",
-     "entry_name": "Zou Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "stanford-witte",
-     "entry_name": "Witte Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "stanford-salzman",
-     "entry_name": "Salzman Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "stanford-steinmetz",
-     "entry_name": "Steinmetz Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "stanford-rivas",
-     "entry_name": "Rivas Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "stanford-snyder",
-     "entry_name": "Snyder Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "stanford-rusu",
-     "entry_name": "Rusu Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "stanford-shah",
-     "entry_name": "Shah Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "stanford-tibshirani",
-     "entry_name": "Tibshirani Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "stanford-yeung-levy",
-     "entry_name": "Medical AI and Computer Vision Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "stanford-quake",
-     "entry_name": "Quake Lab",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "ucl-andr-s",
-     "entry_name": "Andrés Group (population/evolutionary genomics), UCL Genetics Institute",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "ucl-barnes",
-     "entry_name": "Computational and Systems Biology group (Barnes Lab)",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "ucl-curtis",
-     "entry_name": "Curtis group (statistical genetics)",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "ucl-jones",
-     "entry_name": "Bioinformatics Group (UCL Computer Science)",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "ucl-balloux",
-     "entry_name": "Balloux Lab (UCL Genetics Institute; computational/systems biology, microbial genomics)",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "ucl-hellenthal",
-     "entry_name": "Hellenthal Group (statistical genetics, human population history)",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "ucl-hemingway",
-     "entry_name": "Institute of Health Informatics (Director)",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "ucl-cole",
-     "entry_name": "MANIFOLD lab (machine learning, AI and neuroimaging for longevity and dementia)",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "ucl-b-hler",
-     "entry_name": "Bähler Lab (functional genomics, wet/dry)",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "ucl-mcgranahan",
-     "entry_name": "Cancer Genome Evolution Research Group",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "ucl-mott",
-     "entry_name": "Mott Group (computational and statistical genetics)",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "ucl-castellano",
-     "entry_name": "Castellano Group (translational/computational genomics, UCL Genomics)",
-     "text": "Added"
-    },
-    {
-     "type": "new_entry",
-     "entry_id": "ucl-bartlett",
-     "entry_name": "Bartlett Lab",
-     "text": "Added"
     }
    ]
   }
