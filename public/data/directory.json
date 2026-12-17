@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T06:07:38+00:00",
+ "generated_at": "2026-12-17T13:21:20+00:00",
  "model": "claude-sonnet-5-5",
  "effort": "medium",
  "entries": [
@@ -14487,88 +14487,58 @@
    "group": null,
    "department_hint": "Bioengineering, UC Berkeley",
    "id": "czb-lareau",
-   "url": "http://www.lareaulab.org/",
-   "focus": "The lab studies how gene expression is controlled after transcription, with a focus on RNA processing and translation. It combines machine learning and other computational methods with high-throughput experiments. The aim is to understand how post-transcriptional regulation gives robust and flexible control of gene expression, and how disruptions to it cause disease. A 2025 Berkeley profile describes work on kill switches that deactivate disease-causing genes, especially for Huntington's disease. The CZ Biohub announcement says the lab will build machine learning models of how much protein is needed to treat certain diseases, which could inform mRNA therapeutic design. The lab does not appear to work on cancer genomics or on structural variant calling.",
+   "url": "http://www.lareaulab.org",
+   "focus": "The lab studies post-transcriptional gene regulation, meaning how regulatory instructions are encoded in gene sequences and how disrupting them contributes to disease. It combines computational methods, including machine learning, with high-throughput experiments. The work centres on gene expression control, such as mRNA processing and translation. This is a summary of the Berkeley Center for Computational Biology profile only, because I couldn't open the lab website for more detail.",
    "topics": [
     "post-transcriptional regulation",
-    "translation",
-    "RNA processing and splicing",
-    "machine learning for genomics",
+    "gene expression",
+    "machine learning",
     "high-throughput assays",
-    "mRNA therapeutics"
+    "functional genomics"
    ],
    "fit": {
     "score": 2,
-    "reason": "The lab shares an interest in computational and machine learning methods for genomics. It has little overlap with cancer genomics, tumour WGS, structural variants, or single-cell and spatial omics in cancer. The student would also need a US visa."
+    "reason": "The lab shares the student's computational and machine-learning focus, but it works on RNA regulation and functional genomics, not cancer genomics, structural variants, or tumour sequencing, and a US role may need a visa."
    },
    "flags": [
-    "The PI is still at UC Berkeley. No move found. The lab URL given in discovery was a CDSS news page, not the lab site.",
-    "The lab website (lareaulab.org) failed to load with a certificate error, so I could not open its people page. The member list comes from the Berkeley CCB profile page and may be incomplete or out of date.",
-    "No postdocs appear on the CCB page. The lab site may list some, so this needs checking.",
-    "Maria McSharry is listed on the CCB page as a Designated Emphasis student. I left them out because I could not confirm they count as a PhD student.",
-    "A search snippet suggested an older version of the CCB page also named Helen Sakharova (PhD student) and Karinna Vivanco (DE student). I did not verify either name, and both look like former members."
+    "The lab people page could not be loaded (timeout and certificate error), so the member list is unverified and empty.",
+    "The PI is at UC Berkeley, consistent with the hint. No move was found.",
+    "The discovery URL is a CDSS news item about the Chan Zuckerberg Biohub cohort, not a lab page.",
+    "Listed at Chan Zuckerberg Biohub as an investigator, but the primary appointment is at UC Berkeley.",
+    "No Google Scholar URL was found."
    ],
    "sources": [
     {
-     "title": "Nine CDSS faculty among latest Chan Zuckerberg Biohub cohort",
-     "url": "https://cdss.berkeley.edu/news/nine-cdss-faculty-among-latest-chan-zuckerberg-biohub-cohort"
-    },
-    {
-     "title": "Liana Lareau - Berkeley Center for Computational Biology",
+     "title": "Liana Lareau - Center for Computational Biology, UC Berkeley",
      "url": "https://ccb.berkeley.edu/people/liana-lareau"
     },
     {
-     "title": "Liana Lareau - Berkeley Bioengineering",
-     "url": "https://bioeng.berkeley.edu/?p=180304"
+     "title": "Liana Lareau - CDSS",
+     "url": "https://cdss.berkeley.edu/people/liana-lareau"
+    },
+    {
+     "title": "Berkeley Bioengineering people",
+     "url": "https://bioeng.berkeley.edu/people"
+    },
+    {
+     "title": "CDSS news: Nine CDSS faculty among latest CZ Biohub cohort",
+     "url": "https://cdss.berkeley.edu/news/nine-cdss-faculty-among-latest-chan-zuckerberg-biohub-cohort"
     }
    ],
    "broken_links": [],
-   "refreshed_at": "2026-12-08T02:12:12+00:00",
+   "refreshed_at": "2026-12-17T13:17:56+00:00",
    "error": null,
    "pi_profile": {
     "name": "Liana Lareau",
-    "title": "Associate Professor of Bioengineering and MCB; Timothy & Karen Guertin Chair in Bioengineering",
+    "title": "Associate Professor of Bioengineering and Molecular & Cell Biology (Guertin Associate Professor per Bioengineering listing)",
     "profile_url": "https://ccb.berkeley.edu/people/liana-lareau",
     "scholar_url": null
    },
-   "members": [
-    {
-     "name": "Carmelle Catamura",
-     "role": "PhD student",
-     "year": null,
-     "focus": "Not verified; the lab website could not be opened.",
-     "email": null,
-     "profile_url": null
-    },
-    {
-     "name": "Prakruthi Burra",
-     "role": "PhD student",
-     "year": null,
-     "focus": "Not verified; the lab website could not be opened.",
-     "email": null,
-     "profile_url": null
-    },
-    {
-     "name": "Rebecca Eliscu",
-     "role": "PhD student",
-     "year": null,
-     "focus": "Not verified; the lab website could not be opened.",
-     "email": null,
-     "profile_url": null
-    },
-    {
-     "name": "Sahil Shah",
-     "role": "PhD student",
-     "year": null,
-     "focus": "Not verified; the lab website could not be opened.",
-     "email": null,
-     "profile_url": null
-    }
-   ],
-   "department": "Bioengineering; Molecular and Cell Biology (MCB); Center for Computational Biology. Also a Chan Zuckerberg Biohub Investigator.",
+   "members": [],
+   "department": "Bioengineering; Molecular and Cell Biology; Center for Computational Biology; Computing, Data Science, and Society; Chan Zuckerberg Biohub investigator",
    "location": "Berkeley, California, USA",
    "current_institution": "University of California, Berkeley",
-   "members_page": "https://ccb.berkeley.edu/people/liana-lareau"
+   "members_page": null
   },
   {
    "name": "Barreiro Lab",
@@ -26904,43 +26874,51 @@
    "department_hint": "Integrative Structural and Computational Biology",
    "id": "scripps-torkamani",
    "url": "https://www.scripps.edu/faculty/torkamani/",
-   "focus": "The lab uses genomic and informatic technologies to find the genetic causes and mechanisms of human disease. It works on interpreting the human genome and discovering new rare diseases. It applies machine and deep learning to predict risk for common diseases, including polygenic risk scores. It also studies how to communicate genetically informed disease risk, for example through the MyGeneRank app.",
+   "focus": "The lab uses genomic and informatic technologies to find the genetic causes and mechanisms of human disease. Its main areas are human genome interpretation and the discovery of genes behind rare diseases. It also builds machine-learning and deep-learning models that predict risk for common diseases from genetic data. A further area is digital communication of genetically informed risk. The work is centred on germline and clinical genomics, not cancer.",
    "topics": [
-    "human genomics",
-    "rare disease discovery",
+    "genome interpretation",
+    "rare disease genomics",
     "polygenic risk prediction",
     "machine/deep learning",
-    "genome interpretation"
+    "clinical genomics"
    ],
    "fit": {
-    "score": 3,
-    "reason": "The lab shares the student's interest in computational and machine learning methods for genomics, but it focuses on germline disease risk and rare disease rather than cancer, somatic structural variants or single-cell/spatial omics."
+    "score": 2,
+    "reason": "The lab shares the student's interest in computational and ML methods for genomics. Its focus is germline, rare-disease and common-disease risk, with no evident work on cancer genomics, somatic or structural variants, or single-cell and spatial omics, and a US role would need a visa."
    },
    "flags": [
-    "No lab people/members page could be found or verified, so no postdocs or PhD students are listed.",
-    "The lab site mygenerank.scripps.edu did not resolve, and the Translational Institute profile URLs returned 404.",
-    "No PI move detected; Scripps Research confirmed as current.",
-    "The student may need a US visa."
+    "PI is still at Scripps Research as of the faculty page I fetched. I found no sign of a move.",
+    "I could not find a lab people/members page. The faculty page lists none, and the lab site mygenerank.scripps.edu did not resolve. No postdocs or PhD students were verified.",
+    "The PI's Google Scholar URL was not seen, so it is left null.",
+    "The PI's Scripps profile pages at /science-and-medicine/translational-institute/... returned 404 when fetched, though they appeared in search results."
    ],
    "sources": [
     {
-     "title": "Ali Torkamani faculty page, Scripps Research",
+     "title": "Ali Torkamani – Scripps Research faculty page",
      "url": "https://www.scripps.edu/faculty/torkamani/"
+    },
+    {
+     "title": "Ali Torkamani, PhD – Translational Institute",
+     "url": "https://www.scripps.edu/science-and-medicine/translational-institute/about/people/ali-torkamani"
+    },
+    {
+     "title": "Translational Institute executive committee – Ali Torkamani",
+     "url": "https://www.scripps.edu/science/translational-institute/about/leadership/executive-committee/ali-torkamani/"
     }
    ],
    "broken_links": [],
-   "refreshed_at": "2026-12-08T02:15:11+00:00",
+   "refreshed_at": "2026-12-17T13:20:14+00:00",
    "error": null,
    "pi_profile": {
     "name": "Ali Torkamani",
-    "title": "Professor; Director of Genome Informatics, Scripps Research Translational Institute",
+    "title": "Professor; Director of Genomics and Genome Informatics, Scripps Research Translational Institute",
     "profile_url": "https://www.scripps.edu/faculty/torkamani/",
     "scholar_url": null
    },
    "members": [],
-   "department": "Integrative Structural and Computational Biology; Scripps Research Translational Institute (Genome Informatics)",
+   "department": "Integrative Structural and Computational Biology; Scripps Research Translational Institute",
    "location": "La Jolla, California, USA",
-   "current_institution": "Scripps Research",
+   "current_institution": "Scripps Research (The Scripps Research Institute)",
    "members_page": null
   },
   {
@@ -27721,55 +27699,51 @@
    "department_hint": "Integrative Structural and Computational Biology",
    "id": "scripps-ken",
    "url": "https://kenrna.com/index.html",
-   "focus": "The lab combines computational and experimental methods to study RNA structure-function relationships, both in vitro and in cells, with a focus on viral RNAs and antiviral drug development. One project builds quantitative models of how the HIV 5' leader RNA interacts with the Gag polyprotein during genome packaging. Another develops small-molecule strategies that target rare, non-functional RNA conformations, using mutational methods and NMR. The lab also develops computational tools for small-molecule docking, RNA structure prediction and molecular dynamics.",
+   "focus": "The lab combines computational and experimental methods to study how RNA structure relates to function, both in vitro and in cells. Current work centres on viral RNAs and antiviral drug development. This includes modelling how the HIV 5' leader genomic RNA interacts with the Gag polyprotein during genome packaging. It also includes using NMR and mutational methods to find and drug rare, non-functional RNA conformations. The group builds computational tools for small-molecule docking (AutoDock), RNA structure prediction and molecular dynamics. It works with Calibr to find RNA-binding compounds.",
    "topics": [
-    "RNA structure",
-    "HIV genome packaging",
-    "RNA-targeting small molecules",
+    "RNA structural dynamics",
+    "HIV RNA",
+    "antiviral drug discovery",
     "NMR",
-    "molecular docking / RNA structure predic",
-    "molecular dynamics"
+    "molecular docking / MD",
+    "SHAPE-MaP"
    ],
    "fit": {
     "score": 1,
-    "reason": "The lab works on viral RNA structural biophysics and drug docking, so it has almost no overlap with cancer genomics, tumour sequencing, structural variants or single-cell and spatial omics. Only the general computational-methods interest connects them."
+    "reason": "The lab studies viral RNA structure and drug targeting. It has essentially no overlap with cancer genomics, tumour sequencing, structural variants or single-cell omics. The only link is a shared interest in computational methods. A US visa would also be needed."
    },
    "flags": [
-    "The PI is still at Scripps Research. The faculty page lists her as an assistant professor, and no move was found.",
-    "The team page has no last-updated date, so how current it is can't be confirmed.",
-    "Only Catherine Li's start year (2023) is listed. The other members' years are not given.",
-    "Three students are co-advised: Jessica Vance and William Guo with Jamie Williamson, and Sara Vardabasso with Ian MacRae.",
-    "The lab works on RNA structural biology and has no cancer genomics focus."
+    "PI is still at Scripps Research, so no move was found. She joined in late 2023 as a Scripps Research Fellow and is now listed as Assistant Professor.",
+    "The Scripps faculty page lists no members. The roster comes from the lab site's Team page.",
+    "The Team page gives no year for any member.",
+    "Emails are as published on the lab Team page, which is not an official Scripps domain page. All are @scripps.edu addresses.",
+    "The listed ORCID for Catherine Li appears to be a typo."
    ],
    "sources": [
     {
-     "title": "Scripps faculty page (Ken)",
+     "title": "Scripps Research faculty profile: Megan Ken",
      "url": "https://www.scripps.edu/faculty/ken/"
     },
     {
-     "title": "Scripps faculty profile, Megan Ken",
-     "url": "https://www.scripps.edu/faculty/members/ken/"
-    },
-    {
-     "title": "Ken Lab home page",
+     "title": "Ken Lab website",
      "url": "https://kenrna.com/index.html"
     },
     {
-     "title": "Ken Lab team page",
+     "title": "Ken Lab Team page",
      "url": "https://kenrna.com/Team_Page.html"
     },
     {
      "title": "Scripps news: Jardine, Ran, Ken join faculty",
-     "url": "https://www.scripps.edu/news-and-events/press-room/2023/20230113-jardine-ran-ken-faculty.html"
+     "url": "https://www.scripps.edu/news-events/news/20230113-jardine-ran-ken-faculty/"
     }
    ],
    "broken_links": [],
-   "refreshed_at": "2026-12-08T02:11:54+00:00",
+   "refreshed_at": "2026-12-17T13:17:28+00:00",
    "error": null,
    "pi_profile": {
     "name": "Megan Ken",
     "title": "Assistant Professor (MD, PhD)",
-    "profile_url": "https://www.scripps.edu/faculty/members/ken/",
+    "profile_url": "https://www.scripps.edu/faculty/ken/",
     "scholar_url": null
    },
    "members": [
@@ -27777,68 +27751,68 @@
      "name": "Deng Li",
      "role": "Postdoc",
      "year": null,
-     "focus": "RNA dynamics and its interactions with proteins and small molecules, for RNA-based therapeutics",
+     "focus": "RNA dynamics and interactions with proteins and small molecules (computational, NMR, cryo-EM)",
      "email": null,
-     "profile_url": "https://orcid.org/0009-0002-3030-8009"
+     "profile_url": "https://www.linkedin.com/in/deng-li-589068127/"
     },
     {
      "name": "Jeet Chakraborty",
      "role": "Postdoc",
      "year": null,
-     "focus": "HIV capsid RNA interactions in genome packaging and early infection; RNA regulation in viral replication",
+     "focus": "HIV capsid RNA interactions in genome packaging and early infection; SHAPE-MaP probing",
      "email": null,
-     "profile_url": "https://orcid.org/0000-0003-4405-242X"
+     "profile_url": "https://www.linkedin.com/in/jeet-chakraborty-6b386b121/"
     },
     {
      "name": "Suraj Ugrani",
      "role": "Postdoc",
      "year": null,
-     "focus": "Molecular docking to RNA targets, RNA therapeutics discovery, RNA structure prediction",
+     "focus": "Molecular docking for RNA targets; RNA therapeutics; RNA structure prediction",
      "email": null,
-     "profile_url": "https://orcid.org/0000-0002-4377-8168"
+     "profile_url": "https://www.linkedin.com/in/surajugrani/"
     },
     {
      "name": "Catherine Li",
      "role": "PhD student",
-     "year": "Matriculated 2023",
-     "focus": "RNA structural dynamics of HIV using biologically relevant models (Kellogg Graduate Fellow)",
+     "year": null,
+     "focus": "RNA structural dynamics of HIV in biologically relevant models (Kellogg Graduate Fellow)",
      "email": null,
-     "profile_url": "https://orcid.org/0000-0001-9357-2902"
+     "profile_url": "https://www.linkedin.com/in/catherine-li-b3a6ba227/"
     },
     {
      "name": "Jessica Vance",
      "role": "PhD student",
      "year": null,
-     "focus": "Rare RNA conformational changes by NMR; HIV genome folding pathway (ChemBio T32 fellow, co-advised by Jamie Williamson)",
+     "focus": "Rare RNA conformational changes by NMR; HIV genome folding pathway (ChemBio T32 fellow; co-advised by Jamie Williamson)",
      "email": null,
-     "profile_url": "https://orcid.org/0009-0002-6300-9646"
+     "profile_url": "https://www.linkedin.com/in/jessica-vance-574419219/"
     },
     {
      "name": "Lui Suzuki-Williams",
      "role": "PhD student",
      "year": null,
-     "focus": "Structural and biophysical study of HIV pathogenesis and RNA dynamics (UCSD MSTP MD/PhD student)",
+     "focus": "HIV pathogenesis, RNA dynamics and human health (UCSD MD/PhD, MSTP)",
      "email": null,
-     "profile_url": "https://orcid.org/0009-0003-3100-9091"
+     "profile_url": "https://www.linkedin.com/in/lui-suzuki-williams-6a23a3166/"
     },
     {
      "name": "Sara Vardabasso",
      "role": "PhD student",
      "year": null,
-     "focus": "NMR of miRNA and target structure, and how they affect AGO cleavage, to inform siRNA design (Skaggs Graduate Fellow, co-advised by Ian MacRae)",
+     "focus": "miRNA and target structure in AGO cleavage; NMR; siRNA design (Skaggs Graduate Fellow; co-advised by Ian MacRae)",
      "email": null,
-     "profile_url": "https://orcid.org/0009-0008-1007-7737"
+     "profile_url": "https://www.linkedin.com/in/sara-vardabasso-750323247/"
     },
     {
      "name": "William Guo",
      "role": "PhD student",
      "year": null,
-     "focus": "Nucleic acids and tools for studying them (A*STAR Graduate Fellow, co-advised by Jamie Williamson)",
+     "focus": "Nucleic acids and tools to study them (A*STAR Graduate Fellow; co-advised by Jamie Williamson)",
      "email": null,
-     "profile_url": "https://orcid.org/0009-0005-1885-5757"
+     "profile_url": "https://www.linkedin.com/in/william-guo-9b622b25a/"
     }
    ],
-   "department": "Integrative Structural and Computational Biology; joint appointment in Immunology and Microbiology; Skaggs Graduate School",
+   "department": "Integrative Structural and Computational Biology (primary); joint appointment in Immunology and Microbiology",
    "location": "La Jolla, California, USA",
    "current_institution": "Scripps Research",
    "members_page": "https://kenrna.com/Team_Page.html"
@@ -27854,28 +27828,29 @@
    "department_hint": "Integrative Structural and Computational Biology",
    "id": "scripps-sanner",
    "url": "https://sannerlab.github.io",
-   "focus": "The lab builds computational methods that predict how biological molecules bind each other, and releases them as open-source software. The current focus is peptide docking with AutoDock CrankPep (ADCP), which folds and docks flexible peptides to protein targets. The lab is combining physics-based docking with AI structure predictors such as AlphaFold. It is also developing peptide-specific scoring functions, peptide cyclization modes, and methods for peptide-peptide interactions. Earlier tools include AutoDock4, AutoDockFR, MSMS and the MGLTools suite, and newer browser-based tools include ADapt and WEWoS.",
+   "focus": "The lab develops computational methods for predicting, analyzing, visualizing and optimizing molecular interactions, and releases them as open-source software. The current emphasis is peptide docking, including folding a flexible peptide while docking it (AutoDock CrankPep). The lab also combines physics-based and AI-based structure modeling. Its tools include AutoDock4, AutoDockFR, F2Dock, MSMS and MGLTools.",
    "topics": [
+    "molecular docking",
     "peptide docking",
-    "AutoDock",
-    "structure-based drug design",
-    "AlphaFold / AI structure prediction",
-    "molecular visualization software"
+    "protein-ligand interactions",
+    "structure modeling (physics and AI)",
+    "scientific software development",
+    "molecular visualization"
    ],
    "fit": {
     "score": 1,
-    "reason": "The lab works on structure-based docking and molecular modelling software. It has no cancer genomics, sequencing, structural variant, single-cell or spatial omics work, so the overlap is limited to general computational method development."
+    "reason": "The lab works on structure-based docking and molecular modeling software, so it has almost no overlap with cancer genomics, structural variants, tumour sequencing or single-cell/spatial omics. The only link is a general interest in computational methods."
    },
    "flags": [
-    "The members page lists no current PhD students.",
-    "The members page shows no last-updated date.",
-    "The postdocs' individual research focus, year and email are not published.",
-    "The PI's email, sanner@scripps.edu, is listed on the lab page.",
-    "The PI is still at Scripps Research and no move was found. I checked this only against the faculty page and the lab site."
+    "The PI is still at Scripps Research, and no move was found.",
+    "The lab page lists no PhD students. It lists only two postdocs, and the page has no update date.",
+    "Only the PI's email (sanner@scripps.edu) is published. It is not a member email, so it is not listed above.",
+    "Member research focus is not stated, and the profile links are LinkedIn pages, not official pages.",
+    "The Scripps faculty page links to the lab site, but the lab site has no separate people page beyond lab.html."
    ],
    "sources": [
     {
-     "title": "Scripps Research faculty page: Michel Sanner",
+     "title": "Scripps Research faculty page, Michel Sanner",
      "url": "https://www.scripps.edu/faculty/sanner/"
     },
     {
@@ -27883,25 +27858,25 @@
      "url": "https://sannerlab.github.io"
     },
     {
-     "title": "Sanner Lab members page",
+     "title": "Sanner Lab members",
      "url": "https://sannerlab.github.io/lab.html"
     }
    ],
    "broken_links": [],
-   "refreshed_at": "2026-12-08T02:12:10+00:00",
+   "refreshed_at": "2026-12-17T13:17:17+00:00",
    "error": null,
    "pi_profile": {
     "name": "Michel Sanner",
     "title": "Professor of Molecular Biology",
     "profile_url": "https://www.scripps.edu/faculty/sanner/",
-    "scholar_url": null
+    "scholar_url": "https://scholar.google.com/citations?user=lGVSqeYAAAAJ"
    },
    "members": [
     {
      "name": "Jiahui Wang",
      "role": "Postdoc",
      "year": null,
-     "focus": null,
+     "focus": "Not stated on the lab page",
      "email": null,
      "profile_url": "https://www.linkedin.com/in/jiahui-wang-54219b327/"
     },
@@ -27909,12 +27884,12 @@
      "name": "Kandarp Sojitra",
      "role": "Postdoc",
      "year": null,
-     "focus": null,
+     "focus": "Not stated on the lab page",
      "email": null,
      "profile_url": "https://www.linkedin.com/in/kandarp-a-sojitra-63938963/"
     }
    ],
-   "department": "Department of Integrative Structural and Computational Biology",
+   "department": "Integrative Structural and Computational Biology",
    "location": "La Jolla, California, USA",
    "current_institution": "Scripps Research",
    "members_page": "https://sannerlab.github.io/lab.html"
@@ -34453,57 +34428,65 @@
    "department_hint": "Division of Molecular Pathology",
    "id": "icr-sadanandam",
    "url": "https://www.icr.ac.uk/research-and-discoveries/icr-divisions/cancer-biology/systems-and-precision-cancer-medicine-team",
-   "focus": "The group develops methods to classify patients with pancreatic, colorectal, breast and other cancers into clinically relevant molecular subgroups. It uses computational and systems biology on tumour genomic and transcriptomic data to build and validate subtype classifiers, such as the consensus molecular subtypes of colorectal cancer. These subtypes are linked to biomarkers, drug response and drug-combination opportunities, including in preclinical models and with immunotherapy. Collaborators include RCSI (Annette Byrne), VHIO (Rodrigo Dienstmann) and ICR clinicians. Details come from search snippets, not from the lab pages themselves.",
+   "focus": "The group works on molecular subtyping of colorectal and pancreatic cancers. It builds on the consensus molecular subtypes of colorectal cancer, developed with the Colorectal Cancer Subtyping Consortium, to predict which patients respond to which therapies. It uses systems biology, multi-omics integration and AI/computational approaches to study intra-tumour heterogeneity and drug resistance, including in preclinical models. It also works on translational projects in triple-negative breast cancer and on immunotherapy combinations with radiotherapy. Sadanandam is a principal investigator in the COLOSSUS consortium, where he leads the systems biology, AI and multi-omics work. This summary rests on search-result snippets, not on the group page itself.",
    "topics": [
-    "cancer subtyping",
-    "colorectal cancer",
+    "colorectal cancer subtyping",
     "pancreatic cancer",
     "systems biology",
-    "precision oncology",
-    "transcriptomics"
+    "multi-omics integration",
+    "AI / machine learning",
+    "tumour heterogeneity"
    ],
    "fit": {
     "score": 3,
-    "reason": "The group's computational work on tumour transcriptome-based subtyping and precision oncology overlaps with the student's cancer genomics and ML interests, but I found no evidence of a focus on whole-genome or structural-variant analysis or on single-cell and spatial omics, and a UK role would need "
+    "reason": "Transcriptome-based subtyping, computational and ML methods, and heterogeneity work overlap with the student's interests, but I found no evidence of structural-variant or whole-genome focus. The single-cell and spatial overlap is unconfirmed, and a UK role would likely need a visa."
    },
    "flags": [
-    "ICR pages returned HTTP 403, so the member roster could not be read and no postdocs or PhD students are listed; check the ICR team page directly",
-    "Two names (Eduard Iustin Ghemes, Dr Ashwin Nandakumar) appeared in a snippet as honorary appointments only and were not verified as postdocs or students",
-    "PI is still listed at ICR; no move found. A Champalimaud 'Cancer Systems Oncology' page also lists a 'Sadanandam Lab' with the PI as Affiliated Scientist, which may be a secondary affiliation",
-    "The group's most recent publication is listed as 12/2025, per a search snippet",
-    "UK role would require a visa for a Canadian-based student"
+    "ICR pages returned HTTP 403 to my fetches, so I could not open the people or members page. No postdocs or PhD students are listed because none could be verified.",
+    "A search snippet for the group's ICR page showed an empty 'Researchers in this group' section, which may be a rendering issue and not an empty team.",
+    "A Champalimaud Foundation page (Botton-Champalimaud Pancreatic Cancer Centre) also lists Sadanandam as Group Leader, with Hari Ps as Consultant Bioinformatician. That may be an older or parallel affiliation. The ICR remains his current listed institution, but I could not confirm the date of any move",
+    "Google Scholar URL not verified.",
+    "UK role: a visa may be needed for a Canadian-based student."
    ],
    "sources": [
     {
-     "title": "Professor Anguraj Sadanandam (ICR)",
-     "url": "https://www.icr.ac.uk/our-research/researchers-and-teams/dr-anguraj-sadanandam"
-    },
-    {
-     "title": "Systems and Precision Cancer Medicine Team (ICR)",
+     "title": "Systems and Precision Cancer Medicine Group (ICR)",
      "url": "https://www.icr.ac.uk/research-and-discoveries/icr-divisions/cancer-biology/systems-and-precision-cancer-medicine-team"
     },
     {
-     "title": "ICR research overview, Sadanandam",
-     "url": "https://www.icr.ac.uk/our-research/researchers-and-teams/dr-anguraj-sadanandam/research-overview"
+     "title": "ICR Division of Molecular Pathology group page (older URL)",
+     "url": "https://icr.ac.uk/our-research/research-divisions/division-of-molecular-pathology/systems-and-precision-cancer-medicine-team"
     },
     {
-     "title": "Cancer Systems Oncology (Champalimaud)",
-     "url": "https://www.fchampalimaud.org/research/groups/cancer-systems-oncology"
+     "title": "ICR PI profile (from discovery)",
+     "url": "https://www.icr.ac.uk/our-research/researchers-and-teams/dr-anguraj-sadanandam"
+    },
+    {
+     "title": "ICR: new way to determine which patients respond best to bowel cancer treatment",
+     "url": "https://www.icr.ac.uk/research-and-discoveries/icr-divisions/cancer-biology/systems-and-precision-cancer-medicine-team/scientists-develop-new-way-to-determine-which-patients-will-respond-best-to-bowel-cancer-treatment"
+    },
+    {
+     "title": "COLOSSUS project",
+     "url": "https://colossusproject.eu/?p=2409"
+    },
+    {
+     "title": "Champalimaud Foundation research groups",
+     "url": "https://fchampalimaud.org/pt-pt/node/5147"
     }
    ],
    "broken_links": [],
-   "refreshed_at": "2026-12-08T02:12:51+00:00",
+   "refreshed_at": "2026-12-17T13:18:19+00:00",
    "error": null,
    "pi_profile": {
     "name": "Anguraj Sadanandam",
-    "title": "Professor / Team Leader (Group Leader since 2013, tenured 2018)",
+    "title": "Professor and Group Leader",
     "profile_url": "https://www.icr.ac.uk/our-research/researchers-and-teams/dr-anguraj-sadanandam",
     "scholar_url": null
    },
    "members": [],
-   "department": "Division of Molecular Pathology (ICR; the group page also sits under the Cancer Biology divisions path)",
-   "location": "London, United Kingdom",
-   "current_institution": "The Institute of Cancer Research, London",
+   "department": "Division of Molecular Pathology (older URL); newer ICR site paths place the group under Cancer Biology",
+   "location": "Sutton, London, United Kingdom",
+   "current_institution": "The Institute of Cancer Research (ICR), London",
    "members_page": null
   },
   {
@@ -34517,53 +34500,53 @@
    "department_hint": "Division of Cancer Biology",
    "id": "icr-bakal",
    "url": "https://www.icr.ac.uk/our-research/research-divisions/division-of-cancer-biology/dynamical-cell-systems",
-   "focus": "The group uses genomic approaches and computational modelling to understand how biochemical signalling networks are rewired during cancer development. A major theme is how cancer cells adopt different shapes during metastasis. Examples are melanoma cells switching between amoeboid and mesenchymal states, studied by high-content single-cell imaging and unsupervised shape analysis. Other themes are the control of reactive oxygen species and systems biology of the unfolded protein response, and the networks regulating cell division, including mathematical modelling of the cell cycle. Methods include imaging-based screens (RNAi and CRISPR), 3D cell-shape quantification and super-resolution microscopy.",
+   "focus": "The group uses genomic approaches and computational modelling to understand how biochemical signalling networks are rewired during cancer development. One theme is how cancer cells adopt different shapes during metastasis, and which genes drive this. A second theme is the control of reactive oxygen species and the systems biology of the unfolded protein response. A third is the networks that regulate cell division, including mathematical models of the cell cycle. This summary comes from search-result snippets only, because the ICR pages returned 403 errors.",
    "topics": [
-    "cell shape and morphology",
-    "melanoma metastasis",
-    "high-content imaging",
-    "systems biology / modelling",
-    "cell cycle",
-    "unfolded protein response"
+    "cell morphology and shape",
+    "metastasis",
+    "signalling networks",
+    "systems biology",
+    "computational modelling",
+    "cell cycle"
    ],
    "fit": {
     "score": 2,
-    "reason": "The group does computational single-cell phenotyping in cancer, which overlaps loosely with the student's single-cell and ML interests. It is imaging- and systems-biology-focused, not sequencing, structural variant or somatic mutation analysis, and the role would need a UK visa."
+    "reason": "The group is computational and systems-oriented, but it centres on cell shape, signalling and imaging. It doesn't focus on tumour WGS, structural variants or somatic mutation analysis, and the student would need a UK visa."
    },
    "flags": [
-    "ICR pages returned HTTP 403, so the people list was not verified and members is left empty. The group page has a 'Researchers in this group' section to check manually.",
-    "The PI is still listed at ICR in current search results. No move was found. The group page shows a most recent publication from 12/2025.",
-    "Ian Jones (PhD student) and Lucas Dent appear in older ICR image credits and are not confirmed as current members.",
-    "Scholar URL not verified."
+    "Every ICR page returned 403, so the people page could not be opened and no current postdocs or PhD students are verified.",
+    "The PI is still at the ICR according to search results. I found no sign of a move, but I couldn't confirm this on the live pages.",
+    "ICR pages give different titles for the PI (Reader of Cell Form, Professor of Cancer Morphodynamics), so the current title is unconfirmed.",
+    "Names from search results (Matt De Vries, Patricia Pascual Vargas and others) come from old or third-party pages. I excluded them because their current status is unverified."
    ],
    "sources": [
     {
-     "title": "Dynamical Cell Systems Group (ICR)",
+     "title": "Dynamical Cell Systems - ICR",
      "url": "https://www.icr.ac.uk/our-research/research-divisions/division-of-cancer-biology/dynamical-cell-systems"
     },
     {
-     "title": "Professor Chris Bakal (ICR)",
-     "url": "https://www.icr.ac.uk/our-research/researchers-and-teams/professor-chris-bakal"
+     "title": "Professor Chris Bakal - ICR",
+     "url": "https://www.icr.ac.uk/our-research/researchers-and-groups/professor-chris-bakal"
     },
     {
-     "title": "Research projects (ICR)",
+     "title": "Research projects - Dr Chris Bakal",
      "url": "https://www.icr.ac.uk/our-research/researchers-and-teams/dr-chris-bakal/research-projects"
     }
    ],
    "broken_links": [],
-   "refreshed_at": "2026-12-08T02:12:17+00:00",
+   "refreshed_at": "2026-12-17T13:17:41+00:00",
    "error": null,
    "pi_profile": {
     "name": "Chris Bakal",
-    "title": "Professor; Group Leader, Dynamical Cell Systems Group",
-    "profile_url": "https://www.icr.ac.uk/our-research/researchers-and-teams/professor-chris-bakal",
+    "title": "Professor of Cancer Morphodynamics; Group Leader, Division of Cancer Biology",
+    "profile_url": "https://www.icr.ac.uk/our-research/researchers-and-groups/professor-chris-bakal",
     "scholar_url": null
    },
    "members": [],
    "department": "Division of Cancer Biology",
    "location": "London (Chelsea), UK",
-   "current_institution": "The Institute of Cancer Research (ICR)",
-   "members_page": "https://www.icr.ac.uk/our-research/research-divisions/division-of-cancer-biology/dynamical-cell-systems"
+   "current_institution": "The Institute of Cancer Research",
+   "members_page": null
   },
   {
    "name": "Translational Genetics Group",
@@ -34576,45 +34559,46 @@
    "department_hint": "Division of Genetics and Epidemiology",
    "id": "icr-turnbull",
    "url": "https://www.icr.ac.uk/research-and-discoveries/icr-divisions/genetics-and-epidemiology/translational-genetics",
-   "focus": "The group works on inherited cancer predisposition. It optimises next-generation sequencing technologies and analyses to identify new cancer predisposition genes. A large part of its work is translational: it runs NHS genetic testing programmes, including the NHS Jewish BRCA Testing Programme (JBRCA), the Retrospective Genetic Testing Programme and BRCA-Direct. It also leads the CRUK-funded CanGene-CanVar programme, which includes CanVar-UK, a variant database and web application. The team supports CanVIG-UK, which works on interpreting variants in cancer susceptibility genes. Its methods are germline sequencing, variant classification, and population-scale genetic testing and health-service implementation. It does not appear to focus on tumour or somatic analysis. This summary comes from search-result snippets, because the ICR pages returned 403 errors.",
+   "focus": "The group works on inherited cancer predisposition. It optimises next-generation sequencing technologies and the analysis of the resulting data to identify new cancer predisposition genes. It also does statistical, population-level and public-health analyses of genetic cancer susceptibility. Applied programmes include variant interpretation for cancer susceptibility genes (CanGene-CanVar, CanVIG-UK), the BRCA-DIRECT study, and NHS population testing such as the Jewish BRCA testing programme and the Retrospective Genetic Testing Programme. The work centres on germline genetics and clinical implementation, not tumour somatic genomics.",
    "topics": [
     "cancer predisposition genetics",
     "germline variant interpretation",
-    "BRCA population testing",
-    "NHS genomic medicine",
-    "CanVIG-UK / CanVar-UK"
+    "BRCA testing",
+    "population genomic testing",
+    "next-generation sequencing",
+    "clinical implementation"
    ],
    "fit": {
     "score": 2,
-    "reason": "The group's work is germline predisposition genetics and clinical variant interpretation. It has only limited overlap with the student's interests in tumour WGS/transcriptome, somatic structural variants, ML methods and single-cell/spatial omics, and a UK role would likely need a visa."
+    "reason": "The group shares a general cancer genomics and sequencing-analysis interest with the student. Its focus is germline predisposition and clinical implementation, so it has little on tumour WGS/transcriptome, structural variants, single-cell or spatial omics, or ML methods. UK roles would also need a v"
    },
    "flags": [
-    "ICR web pages returned HTTP 403 to the fetch tool, so the PI's institution and the members page could not be opened directly. The PI is still listed at the ICR in search results, with no sign of a move.",
-    "No postdocs or PhD students could be verified. The staff seen in search results are administrators, programme managers, bioinformaticians and data managers (for example Subin Choi, Zeid Kuzbari, Sarah Lane, Bethany Torr and others), and these are not included.",
-    "Search snippets mention Sophie Allen as a data manager who is possibly a part-time PhD student. This is unconfirmed, so she is not listed.",
-    "Alice Garrett is a clinical genetics trainee working on variant interpretation. Her PhD status is unclear and her profile may be out of date, so she is not listed.",
-    "Check the ICR 'Find a researcher' pages or contact the group directly for current postdocs and students."
+    "ICR pages returned HTTP 403 to my fetch tool, so I could not open the people page. Search-result snippets are the only source for what follows.",
+    "The members list is empty because no current postdoc or PhD student could be verified. Search snippets mention Alice Garrett (Clinical Research Fellow/PhD student, though a later profile says her PhD is completed) and Sophie Allen (Data Manager and part-time PhD student). Both are unconfirmed and ma",
+    "Zeid Kuzbari (bioinformatician) and Beth Torr (programme manager) hold completed PhDs and are staff, so I did not list them.",
+    "The PI's institution (ICR) is consistent with the search results. I found no sign of a move, but I could not open her profile to confirm.",
+    "I did not find a Google Scholar URL."
    ],
    "sources": [
     {
-     "title": "Professor Clare Turnbull (ICR)",
-     "url": "https://icr.ac.uk/our-research/researchers-and-teams/professor-clare-turnbull"
-    },
-    {
      "title": "Translational Genetics Group (ICR)",
      "url": "https://www.icr.ac.uk/research-and-discoveries/icr-divisions/genetics-and-epidemiology/translational-genetics"
+    },
+    {
+     "title": "Professor Clare Turnbull (ICR)",
+     "url": "https://icr.ac.uk/our-research/researchers-and-teams/professor-clare-turnbull"
     },
     {
      "title": "Research overview (ICR)",
      "url": "https://www.icr.ac.uk/our-research/researchers-and-teams/professor-clare-turnbull/research-overview"
     },
     {
-     "title": "Dr Alice Garrett (ICR)",
-     "url": "https://www.icr.ac.uk/research-and-discoveries/find-a-researcher/detail/alice-garrett"
+     "title": "ICR researchers and groups",
+     "url": "https://icr.ac.uk/our-research/researchers-and-groups"
     }
    ],
    "broken_links": [],
-   "refreshed_at": "2026-12-08T02:13:10+00:00",
+   "refreshed_at": "2026-12-17T13:18:22+00:00",
    "error": null,
    "pi_profile": {
     "name": "Clare Turnbull",
@@ -34625,8 +34609,8 @@
    "members": [],
    "department": "Division of Genetics and Epidemiology",
    "location": "London (Sutton), United Kingdom",
-   "current_institution": "The Institute of Cancer Research (ICR), London",
-   "members_page": "https://www.icr.ac.uk/research-and-discoveries/icr-divisions/genetics-and-epidemiology/translational-genetics"
+   "current_institution": "The Institute of Cancer Research, London",
+   "members_page": null
   },
   {
    "name": "Computational Pathology and Integrative Genomics Group (interim lead)",
@@ -34639,66 +34623,58 @@
    "department_hint": "Division of Molecular Pathology",
    "id": "icr-shipley",
    "url": "https://icr.ac.uk/our-research/research-divisions/division-of-molecular-pathology/computational-pathology-and-integrative-genomics",
-   "focus": "The group develops computational approaches that combine statistical modelling with automated image analysis of tumour pathology slides. It links histology images to sequencing data, to study tumour composition and the tumour microenvironment. One published example used an AI model to grade growth patterns in lung adenocarcinoma, and it added prognostic value in early-stage disease. The group was founded and led by Yinyin Yuan from 2012 to 2022. Janet Shipley is now interim lead. Shipley's own work is on molecular markers and treatment of high-risk sarcomas. I could not open the group's research overview page, so this summary comes from search-result snippets.",
+   "focus": "The group builds computational models of tumour sections from histology images using automated image analysis and statistical modelling. It combines pathology images with molecular data from next-generation sequencing. Published work includes an AI model that grades and predicts patient outcomes in lung cancer. The group was founded by Yinyin Yuan, who has since moved to MD Anderson. Shipley's own sarcoma molecular pathology work aims to improve treatment for sarcomas with poor outcomes.",
    "topics": [
     "computational pathology",
-    "digital pathology / AI",
+    "digital histology AI",
     "integrative genomics",
     "tumour microenvironment",
-    "lung cancer",
-    "sarcoma"
+    "sarcoma",
+    "lung cancer"
    ],
    "fit": {
     "score": 3,
-    "reason": "The group does machine learning and integration of imaging with genomics in cancer, which overlaps with the student's interest in ML for genomics and spatial or tumour-microenvironment analysis. It is mainly image-based, with little evidence of structural-variant or whole-genome sequencing work. The"
+    "reason": "The group combines image analysis, machine learning and sequencing data in cancer, which overlaps with the student's computational and genomics-method interests. Its emphasis is histology rather than whole-genome/structural-variant analysis or single-cell work. A UK visa would also be needed."
    },
    "flags": [
-    "The ICR website returned HTTP 403 for every fetch, so I could not open the people/members page. The members list is empty because I could not verify any current postdocs or PhD students. Do not treat this as meaning the group has none.",
-    "The group's previous leader, Yinyin Yuan, left the ICR. She is now at MD Anderson Cancer Center, and the ICR page says Janet Shipley is interim lead (2022 onward per a search snippet). The group's future direction is uncertain.",
-    "Janet Shipley is still at the ICR (London). No move found. I did not find her Google Scholar profile.",
-    "Antonio Romo-Morales is a PhD student in Shipley's Sarcoma Molecular Pathology Team, not confirmed to be in this group, so I left them out of the members list.",
-    "The alumni Xiaoxi Pan and Alexandria Lau appear on Yuan's MD Anderson lab page, not at the ICR. Yuan's MD Anderson lab may be a better networking target for computational pathology."
+    "Could not verify the member list: ICR pages returned 403 to the fetch tool, so no postdocs or PhD students are listed. Check the group page manually.",
+    "Leadership change: the group was previously led by Yinyin Yuan, who is now at MD Anderson Cancer Center. Shipley is the interim lead, so the group's future direction is uncertain.",
+    "Xiaoxi Pan (former postdoctoral fellow) and Simon Castillo (postdoctoral fellow 2020-2023) appear only as past members in search snippets. They are not confirmed as current members.",
+    "Shipley's profile and Google Scholar URLs were not seen, so both are null.",
+    "Shipley's current institution was confirmed only via search snippets, which show her at the ICR. This was not checked on her ICR profile page."
    ],
    "sources": [
     {
-     "title": "Computational Pathology and Integrative Genomics Group (ICR, discovery URL)",
+     "title": "Computational Pathology and Integrative Genomics Group (ICR)",
      "url": "https://icr.ac.uk/our-research/research-divisions/division-of-molecular-pathology/computational-pathology-and-integrative-genomics"
     },
     {
-     "title": "Computational Pathology and Integrative Genomics Group (ICR, alternate URL)",
+     "title": "Computational Pathology and Integrative Genomics Group (ICR, current URL)",
      "url": "https://www.icr.ac.uk/research-and-discoveries/icr-divisions/cancer-biology/computational-pathology-and-integrative-genomics"
     },
     {
-     "title": "Computational Pathology and Integrative Genomics Group: AI model predicts outcomes in lung cancer",
-     "url": "https://www.icr.ac.uk/research-and-discoveries/icr-divisions/cancer-biology/computational-pathology-and-integrative-genomics/new-ai-model-effectively-predicts-patient-outcomes-in-a-common-type-of-lung-cancer"
+     "title": "Research overview (ICR)",
+     "url": "https://ICR.ac.uk/our-research/research-divisions/division-of-molecular-pathology/computational-pathology-and-integrative-genomics/research-overview"
     },
     {
-     "title": "Sarcoma Molecular Pathology Team (ICR)",
-     "url": "https://www.icr.ac.uk/research-and-discoveries/icr-divisions/cancer-biology/sarcoma-molecular-pathology"
-    },
-    {
-     "title": "Professor Janet Shipley research overview (ICR)",
-     "url": "https://www.icr.ac.uk/our-research/researchers-and-teams/professor-janet-shipley/research-overview"
-    },
-    {
-     "title": "Yuan Laboratory members (MD Anderson)",
+     "title": "Yuan Laboratory Lab Members (MD Anderson)",
      "url": "https://www.mdanderson.org/research/departments-labs-institutes/labs/yuan-laboratory/lab-members.html"
     }
    ],
    "broken_links": [],
-   "refreshed_at": "2026-12-08T02:13:26+00:00",
+   "refreshed_at": "2026-12-17T13:18:43+00:00",
    "error": null,
    "pi_profile": {
-    "name": "Janet Shipley",
-    "title": "Professor; Head of the Division of Molecular Pathology and leader of the Sarcoma Molecular Pathology Team (interim lead of this group)",
-    "profile_url": "https://www.icr.ac.uk/our-research/researchers-and-teams/professor-janet-shipley/research-overview",
+    "name": "Janet Shipley (interim group leader)",
+    "title": "Professor; Group Leader, Sarcoma Molecular Pathology, and interim lead of Computational Pathology and Integrative Genomics",
+    "profile_url": null,
     "scholar_url": null
    },
    "members": [],
-   "department": "Division of Molecular Pathology (also listed under the Division of Cancer Biology); Centre for Evolution and Cancer; Centre for Molecular Pathology",
+   "department": "Division of Molecular Pathology (now listed under Division of Cancer Biology); Centre for Evolution and Cancer",
    "location": "London, UK",
    "current_institution": "The Institute of Cancer Research",
-   "members_page": "https://icr.ac.uk/our-research/research-divisions/division-of-molecular-pathology/computational-pathology-and-integrative-genomics"
+   "members_page": null
   },
   {
    "name": "Integrative Cancer Epidemiology Group",
@@ -34710,84 +34686,54 @@
    "group": null,
    "department_hint": "Division of Genetics and Epidemiology",
    "id": "icr-garcia-closas",
-   "url": "https://www.icr.ac.uk/research-and-discoveries/icr-divisions/genetics-and-epidemiology/integrative-cancer-epidemiology",
-   "focus": "The group does large-scale molecular and genetic epidemiology of cancer, with a focus on breast cancer. It co-leads The Generations Study, a UK cohort of about 110,000 women, with Prof. Amy Berrington. Work covers breast cancer risk prediction models and their performance, tissue-based biomarkers in benign breast biopsies, late effects of breast cancer treatment, and risk factors such as hormones, weight and physical activity. The group is also part of the CRUK-funded Cancer Data Driven Detection (CD3) programme and a UK AI data project on individual cancer risk. Its methods are population-cohort analysis, statistical and risk modelling, and data science.",
+   "url": "https://icr.ac.uk/research-and-discoveries/icr-divisions/genetics-and-epidemiology/integrative-cancer-epidemiology",
+   "focus": "The group uses epidemiological methods to understand carcinogenic processes and improve risk assessment for precision cancer prevention. Much of the work centres on breast cancer, including the Breast Cancer Now Generations Study cohort. Topics include breast cancer risk prediction models and how well they perform, lifestyle and hormonal risk factors, and tissue-based biomarkers in benign breast biopsies. A current job advert for a Research Training Fellow in cancer data science and epidemiology asks for machine learning and biostatistics skills. This summary comes from search-result snippets, not from the group's own page.",
    "topics": [
     "cancer epidemiology",
     "breast cancer risk prediction",
     "Generations Study cohort",
     "tissue biomarkers",
-    "polygenic risk / genetics",
-    "data science"
+    "precision prevention"
    ],
    "fit": {
     "score": 2,
-    "reason": "The group is mainly population epidemiology and risk modelling, so it overlaps only slightly with the student's tumour WGS, structural variant, and single-cell/spatial interests. The computational and statistical-modelling side is the one real point of contact, and a UK role may need a visa."
+    "reason": "The group is mainly population epidemiology and risk prediction. Its overlap with tumour WGS, structural variants, and single-cell or spatial omics looks limited, and only the machine learning and data science side is relevant."
    },
    "flags": [
-    "ICR pages returned 403 to my fetch tool, so the member list comes only from search-result summaries and is unverified and possibly incomplete.",
-    "No postdocs could be confirmed. Dr Daniel Adams (Epidemiology Research Fellow), Dr Nathalie Kliemann and Reuben Frost (Research Associate) appear on ICR pages, but their roles were not confirmed as postdoc.",
-    "Zoey Richards is listed as a research associate on older pages and as a PhD student on newer ones.",
-    "A DCEG (NCI) page titled 'garcia-closas departure' dated 2023 appears in search results, which matches an earlier move from the NCI to the ICR. No move away from the ICR was found.",
-    "Google Scholar URL not verified."
+    "The ICR lab and profile pages returned HTTP 403, so the full members list was not verified and `members` is empty.",
+    "A search snippet mentions an unnamed PhD student, 'Irina', who joined the Generations Study team in 2024 to study tissue biomarkers in benign breast biopsies. I did not confirm a full name or profile, so I left her out of `members`.",
+    "A snippet mentions another researcher doing a PhD with Prof. Berrington on late effects of breast cancer treatment. I did not confirm that this person belongs to this group.",
+    "The PI returned to the ICR in 2023 (per search snippets). The snippets showed no later move, but I could not open the profile to confirm.",
+    "A jobs.ac.uk listing for a Research Training Fellow in Cancer Data Science and Epidemiology under this PI exists. I did not see its date or closing date."
    ],
    "sources": [
     {
-     "title": "Integrative Cancer Epidemiology (ICR)",
-     "url": "https://www.icr.ac.uk/research-and-discoveries/icr-divisions/genetics-and-epidemiology/integrative-cancer-epidemiology"
+     "title": "Integrative Cancer Epidemiology Group (ICR)",
+     "url": "https://icr.ac.uk/research-and-discoveries/icr-divisions/genetics-and-epidemiology/integrative-cancer-epidemiology"
     },
     {
-     "title": "Professor Montserrat Garcia-Closas (ICR)",
+     "title": "Professor Montserrat Garcia-Closas (ICR profile)",
      "url": "https://icr.ac.uk/our-research/researchers-and-teams/professor-montserrat-garcia-closas"
     },
     {
-     "title": "The Generations Study (ICR)",
-     "url": "https://www.icr.ac.uk/research-and-discoveries/other-strategic-partner-centres/the-generations-study"
-    },
-    {
-     "title": "Garcia-Closas departure (NCI DCEG)",
-     "url": "https://dceg.cancer.gov/news-events/news/2023/garcia-closas-departure"
+     "title": "Research Training Fellow in Cancer Data Science and Epidemiology (jobs.ac.uk)",
+     "url": "https://www.jobs.ac.uk/job/DTA530/research-training-fellow-in-cancer-data-science-and-epidemiology"
     }
    ],
    "broken_links": [],
-   "refreshed_at": "2026-12-08T02:12:44+00:00",
+   "refreshed_at": "2026-12-17T13:17:55+00:00",
    "error": null,
    "pi_profile": {
     "name": "Montserrat Garcia-Closas",
-    "title": "Professor of Population Health / Head of the Integrative Cancer Epidemiology Group (exact title not verified)",
+    "title": "Professor of Epidemiology and Group Leader",
     "profile_url": "https://icr.ac.uk/our-research/researchers-and-teams/professor-montserrat-garcia-closas",
     "scholar_url": null
    },
-   "members": [
-    {
-     "name": "Imogen Sawyer",
-     "role": "PhD student",
-     "year": null,
-     "focus": "Late effects of breast cancer treatment (supervised by Prof. Berrington)",
-     "email": null,
-     "profile_url": null
-    },
-    {
-     "name": "Irina Zhang",
-     "role": "PhD student",
-     "year": null,
-     "focus": "Tissue-based biomarkers on benign breast biopsies and their association with future breast cancer",
-     "email": null,
-     "profile_url": null
-    },
-    {
-     "name": "Zoey Richards",
-     "role": "PhD student",
-     "year": null,
-     "focus": "Cancer Data Driven Detection (CD3) project; older pages list this person as a research associate, so the role needs checking",
-     "email": null,
-     "profile_url": null
-    }
-   ],
-   "department": "Division of Genetics and Epidemiology; co-leads The Generations Study",
-   "location": "London, United Kingdom",
-   "current_institution": "The Institute of Cancer Research, London (listed on ICR pages; current status not verified on a fetched page)",
-   "members_page": "https://www.icr.ac.uk/research-and-discoveries/icr-divisions/genetics-and-epidemiology/integrative-cancer-epidemiology"
+   "members": [],
+   "department": "Division of Genetics and Epidemiology; co-leads the Cancer Epidemiology and Prevention Unit (joint ICR and Imperial College London)",
+   "location": "London / Sutton, UK",
+   "current_institution": "The Institute of Cancer Research",
+   "members_page": "https://icr.ac.uk/research-and-discoveries/icr-divisions/genetics-and-epidemiology/integrative-cancer-epidemiology"
   },
   {
    "name": "Houlston Group (Cancer Genomics)",
@@ -34800,25 +34746,25 @@
    "department_hint": "Division of Genetics and Epidemiology",
    "id": "icr-houlston",
    "url": "https://icr.ac.uk/our-research/researchers-and-groups/professor-richard-houlston/research-overview",
-   "focus": "The group uses genetic approaches to understand susceptibility to human cancers and how they develop. Its work includes large-scale genome-wide association studies and next-generation sequencing to map variants that affect cancer predisposition. A former group PhD student reports postdoctoral work on inherited predisposition to multiple myeloma. The detailed methods and current projects could not be checked because the official pages were inaccessible.",
+   "focus": "The group uses genetic approaches to understand inherited susceptibility to cancer and the pathogenesis of human malignancies. Its work includes large-scale genome-wide association and sequencing studies to identify cancer-predisposition variants. The cancers studied include colorectal cancer and multiple myeloma. For colorectal cancer the group uses statistical methods to study how genetic and environmental factors affect incidence. For myeloma, one project looked at the role of the non-coding genome in disease evolution. Houlston also leads the Pan-Cancer and Molecular Oncology community at Genomics England, which works on genomic variation across more than 200 cancer types. I could not open the group's detailed pages, so the specific methods are only partly confirmed.",
    "topics": [
     "cancer predisposition genetics",
     "GWAS",
-    "next-generation sequencing",
-    "inherited cancer risk",
+    "colorectal cancer",
     "multiple myeloma",
-    "cancer genomics"
+    "non-coding genome",
+    "pan-cancer genomics"
    ],
    "fit": {
     "score": 3,
-    "reason": "The group does cancer genomics and sequencing-based variant analysis, which overlaps with the student's interests. It focuses on germline predisposition and GWAS rather than tumour WGS, structural variants, ML or single-cell/spatial omics, and a UK role may need a visa."
+    "reason": "The group does cancer genomics and statistical genetics, and Genomics England gives it access to tumour genome data. It focuses mainly on germline risk and GWAS rather than structural variants, single-cell or spatial omics, or machine learning, and a UK role would likely need a visa."
    },
    "flags": [
-    "ICR pages returned HTTP 403, so the members list could not be verified and is left empty rather than guessed.",
-    "The PI is still listed at the ICR (search snippets only); no move was found.",
-    "A search snippet mentions Houlston is set to lead the Pan-Cancer and Molecular Oncology community at Genomics England. That is a secondary role, not a move.",
-    "A snippet says Houlston's page links to a personal group website, houlston.group. I didn't open it and didn't check whether it has a members list.",
-    "A search snippet listed Dr Jacob Househam as a Data Scientist in Cancer Genomics. This is unverified, and he is staff rather than a postdoc or PhD student, so I left him out of the members list."
+    "I could not open the ICR lab, group and profile pages (HTTP 403), so I did not verify the current member list.",
+    "Search snippets named Jayaram Vijayakrishnan (molecular geneticist), Amit Sud (Academic Clinical Lecturer, so staff or faculty), Jacob Househam (Data Scientist, so staff) and Richard Culliford (role unknown). I did not list any of them as postdocs or PhD students. One former PhD student turned postd",
+    "Search snippets show Houlston is still at the ICR as Head of the Division of Genetics and Epidemiology, with no sign of a move. I could not check the profile page directly to confirm.",
+    "The group page lists 'PhD study opportunities in this group'. Check it directly for current openings.",
+    "The group may also have a separate website (houlston.group). This came from a search snippet and I did not verify it."
    ],
    "sources": [
     {
@@ -34826,32 +34772,36 @@
      "url": "https://www.icr.ac.uk/research-and-discoveries/icr-divisions/genetics-and-epidemiology/cancer-genomics"
     },
     {
-     "title": "Professor Richard Houlston (ICR)",
-     "url": "https://icr.ac.uk/our-research/researchers-and-teams/professor-richard-houlston"
+     "title": "Houlston research overview (ICR)",
+     "url": "https://icr.ac.uk/our-research/researchers-and-groups/professor-richard-houlston/research-overview"
     },
     {
-     "title": "Research overview (ICR)",
-     "url": "https://icr.ac.uk/our-research/researchers-and-groups/professor-richard-houlston/research-overview"
+     "title": "Richard Houlston (ICR)",
+     "url": "https://icr.ac.uk/our-research/researchers-and-teams/richard-houlston"
     },
     {
      "title": "Professor Richard Houlston (Genomics England)",
      "url": "https://www.genomicsengland.co.uk/about-us/governance/profile/professor-richard-houlston"
+    },
+    {
+     "title": "Division of Genetics and Epidemiology (ICR)",
+     "url": "https://icr.ac.uk/research-and-discoveries/icr-divisions/genetics-and-epidemiology"
     }
    ],
    "broken_links": [],
-   "refreshed_at": "2026-12-08T02:13:56+00:00",
+   "refreshed_at": "2026-12-17T13:19:08+00:00",
    "error": null,
    "pi_profile": {
     "name": "Richard Houlston",
-    "title": "Professor of Cancer Genomics; Head of the Division of Genetics and Epidemiology",
-    "profile_url": "https://icr.ac.uk/our-research/researchers-and-teams/professor-richard-houlston",
+    "title": "Professor of Molecular and Population Genetics; Head of the Division of Genetics and Epidemiology; FRS",
+    "profile_url": "https://icr.ac.uk/our-research/researchers-and-teams/richard-houlston",
     "scholar_url": null
    },
    "members": [],
-   "department": "Division of Genetics and Epidemiology; Cancer Genomics Group",
-   "location": "Sutton, London, UK",
+   "department": "Division of Genetics and Epidemiology (Cancer Genomics Group)",
+   "location": "Sutton, London, United Kingdom",
    "current_institution": "The Institute of Cancer Research, London",
-   "members_page": "https://icr.ac.uk/our-research/researchers-and-groups/professor-richard-houlston/research-overview"
+   "members_page": "https://www.icr.ac.uk/research-and-discoveries/icr-divisions/genetics-and-epidemiology/cancer-genomics"
   },
   {
    "name": "Genomics and Evolutionary Dynamics Lab",
@@ -34864,50 +34814,50 @@
    "department_hint": "Centre for Evolution and Cancer / Division of Molecular Pathology",
    "id": "icr-graham",
    "url": "https://www.icr.ac.uk/research-and-discoveries/icr-divisions/cancer-biology/genomics-and-evolutionary-dynamics",
-   "focus": "The group applies artificial intelligence and the principles of evolution to improve cancer prevention, diagnosis and treatment. It studies how tumours and pre-malignant tissues evolve, using genomic data and computational and mathematical modelling. One advertised PhD project uses cell-free DNA to non-invasively monitor and predict cancer evolutionary dynamics. Related work covers lineage tracing in human tissues and paediatric tumour evolution. I could not open the group page, so this summary comes from search snippets and ICR PhD proposal documents.",
+   "focus": "The group combines evolutionary theory, mathematical and computational modelling, and AI with genomic data. Its aim is to improve cancer prevention, early detection and treatment. Its published work includes predicting how colorectal (bowel) cancers evolve and escape therapy, and analysing multi-omic, longitudinal colorectal datasets. It also covers tumour phylogenetics and clonal dynamics, and an algorithm to identify patients likely to respond to immunotherapy. I could not open the lab pages, so this summary comes from search-result snippets and news headlines and is less specific than it should be.",
    "topics": [
     "cancer evolution",
-    "cell-free DNA / liquid biopsy",
-    "computational genomics",
+    "tumour phylogenetics",
+    "colorectal cancer",
     "mathematical modelling",
-    "lineage tracing",
+    "cancer genomics",
     "early detection"
    ],
    "fit": {
     "score": 4,
-    "reason": "Strong overlap with cancer genomics, somatic mutation analysis and computational or ML methods. Single-cell and spatial work and structural variants are less clearly central. A UK visa may also be needed."
+    "reason": "Strong overlap with cancer genomics, somatic mutation analysis and computational/ML methods; there is less emphasis on structural variants and single-cell or spatial data, and the student would need a UK visa."
    },
    "flags": [
-    "ICR pages returned HTTP 403, so the people list could not be read and no current postdocs or PhD students were verified.",
-    "Search snippets mention Chloe Colson as a Postdoctoral Training Fellow. I did not verify this on the page, so I left it out of members.",
-    "PI confirmed at ICR through search snippets and an ICR news item. I found no sign of a move, but I could not read the profile page.",
-    "A PhD proposal describes the team as about 15 people; its date is unknown.",
-    "Check the members page manually. Trevor Graham's older lab site (sites.google.com/site/nottrevorgraham/lab-members) may be outdated."
+    "The roster is INCOMPLETE. The ICR group and profile pages returned HTTP 403, so I never saw the full members list.",
+    "No PhD students could be verified. Search snippets showed none, but that does not mean there are none.",
+    "Other people appeared in snippets but are not confirmed as postdocs or PhD students: Annie Baker (Senior Staff Scientist, staff, excluded), Konstantin Braeutigam (role unknown), Claire Lynn (bioinformatician, staff, excluded), and honorary appointments Giulio Caravagna, George Cresswell and Eszter L",
+    "I found no sign that the PI has moved. He is still listed at the ICR as Centre Director.",
+    "ICR pages have moved URLs: the group is now under 'icr-divisions/cancer-biology', and the 'division-of-molecular-pathology' URL appears to be an older path."
    ],
    "sources": [
     {
-     "title": "Genomics and Evolutionary Dynamics - ICR",
+     "title": "Genomics and Evolutionary Dynamics Group (ICR)",
      "url": "https://www.icr.ac.uk/research-and-discoveries/icr-divisions/cancer-biology/genomics-and-evolutionary-dynamics"
     },
     {
-     "title": "Centre for Evolution and Cancer - Team Leaders",
+     "title": "Genomics and Evolutionary Dynamics (ICR, older path)",
+     "url": "https://www.icr.ac.uk/our-research/research-divisions/division-of-molecular-pathology/genomics-and-evolutionary-dynamics"
+    },
+    {
+     "title": "Professor Trevor Graham (ICR profile)",
+     "url": "https://icr.ac.uk/our-research/researchers-and-teams/professor-trevor-graham"
+    },
+    {
+     "title": "Centre for Evolution and Cancer (ICR)",
+     "url": "https://www.icr.ac.uk/our-research/our-research-centres/centre-for-evolution-and-cancer"
+    },
+    {
+     "title": "Centre for Evolution and Cancer: Team Leaders",
      "url": "https://www.icr.ac.uk/our-research/centres-and-collaborations/centres-at-the-icr/centre-for-evolution-and-cancer/team-leaders"
-    },
-    {
-     "title": "PhD Project Proposal (cfDNA), Graham",
-     "url": "https://www.icr.ac.uk/docs/default-source/studying-and-training/phds-for-science-graduates/graham_cfdna_proposal.pdf?sfvrsn=2ffe94ef_1"
-    },
-    {
-     "title": "Postdoctoral Training Fellows - Genomics and Evolutionary Dynamics",
-     "url": "https://www.nature.com/naturecareers/job/postdoctoral-training-fellows-genomics-and-evolutionary-dynamics-institute-of-cancer-research-icr-754866"
-    },
-    {
-     "title": "Professors Kristian Helin and Trevor Graham elected as Fellows of the Academy of Medical Sciences",
-     "url": "https://www.icr.ac.uk/news-archive/professors-kristian-helin-and-trevor-graham-elected-as-fellows-of-the-academy-of-medical-sciences"
     }
    ],
    "broken_links": [],
-   "refreshed_at": "2026-12-08T02:12:48+00:00",
+   "refreshed_at": "2026-12-17T13:18:14+00:00",
    "error": null,
    "pi_profile": {
     "name": "Trevor Graham",
@@ -34915,10 +34865,19 @@
     "profile_url": "https://icr.ac.uk/our-research/researchers-and-teams/professor-trevor-graham",
     "scholar_url": null
    },
-   "members": [],
-   "department": "Division of Molecular Pathology / Centre for Evolution and Cancer",
-   "location": "Sutton (London), United Kingdom",
-   "current_institution": "The Institute of Cancer Research, London",
+   "members": [
+    {
+     "name": "Chloé Colson",
+     "role": "Postdoc",
+     "year": null,
+     "focus": "Listed as Postdoctoral Training Fellow in the group; specific project not verified (co-authored a review with Graham).",
+     "email": null,
+     "profile_url": null
+    }
+   ],
+   "department": "Centre for Evolution and Cancer; Division of Molecular Pathology (the ICR now files the group under its Cancer Biology division)",
+   "location": "London (Sutton), United Kingdom",
+   "current_institution": "The Institute of Cancer Research (ICR), London",
    "members_page": "https://www.icr.ac.uk/research-and-discoveries/icr-divisions/cancer-biology/genomics-and-evolutionary-dynamics"
   },
   {
@@ -41819,24 +41778,25 @@
    "department_hint": "Generative Genomics",
    "id": "sanger-lehner",
    "url": "https://www.sanger.ac.uk/group/lehner-group/",
-   "focus": "The group is building foundations for generative biology. It combines large-scale genomics experiments, biophysics, mechanistic modelling and AI. The aim is to map how DNA sequence changes alter protein and RNA activity, stability, binding, splicing and evolution. These maps are intended to support prediction and engineering of biological molecules and, ultimately, of genotype-to-phenotype relationships.",
+   "focus": "The group builds reference atlases and predictive models of how DNA sequence changes affect proteins and RNAs. It combines genomics, biophysics, mechanistic modelling and AI. Its main experimental approach is large-scale deep mutational scanning. Topics include protein stability, allostery, binding affinity, amyloid aggregation, RNA splicing and stop codons, and protein evolution and engineering.",
    "topics": [
-    "generative biology",
     "deep mutational scanning",
-    "variant effect prediction",
-    "protein and RNA biophysics",
+    "protein stability and allostery",
+    "genotype-to-phenotype prediction",
     "machine learning",
-    "genotype-phenotype maps"
+    "RNA splicing",
+    "protein engineering"
    ],
    "fit": {
     "score": 2,
-    "reason": "The lab has strong computational and ML methods for genomics, but its focus is variant effects on protein and RNA function, not cancer genomics, tumour sequencing, structural variants or single-cell/spatial omics. The UK location may also require a visa."
+    "reason": "The group's machine learning for genomics overlaps with the student's computational-methods interest, but its work is on variant effects on proteins and RNA. It does not cover cancer genomics, tumour sequencing, structural variants or single-cell/spatial omics, and a UK role may need a visa."
    },
    "flags": [
-    "No PI move found: Lehner is Head of Generative Genomics at Sanger and, per his Feb 2026 CV, also holds a Senior Group Leader / Associate ICREA Professor post at CRG Barcelona (dual affiliation).",
-    "Member research focuses and Google Scholar URL were not verified; the group page did not list them, so I did not open the individual profile pages.",
-    "No emails are published on the group page.",
-    "The group page also lists Amit Sud (Research Fellow) and three Advanced Research Assistants. I excluded them as staff."
+    "PI has not moved. He is Head of Generative Genomics at Sanger, and his Feb 2026 CV also lists a Senior Group Leader post at CRG Barcelona.",
+    "The group page links to a Lehner Lab at CRG (Systems and Synthetic Biology), so there may be a second affiliated group in Barcelona.",
+    "The page also lists Simon d'Oelsnitz as Group Leader and Amit Sud as Research Fellow. Both are excluded from the postdoc/PhD list. Staff (advanced research assistants) are also excluded.",
+    "Individual profile pages were not opened, so member focus areas and PhD years are unverified. No emails are published on the group page.",
+    "The PI's Google Scholar URL was not verified, so it is null."
    ],
    "sources": [
     {
@@ -41853,12 +41813,12 @@
     }
    ],
    "broken_links": [],
-   "refreshed_at": "2026-12-08T13:22:41+00:00",
+   "refreshed_at": "2026-12-17T13:21:20+00:00",
    "error": null,
    "pi_profile": {
     "name": "Ben Lehner",
-    "title": "Professor; Head of Generative Genomics, Wellcome Sanger Institute (also Senior Group Leader and Associate ICREA Professor at CRG Barcelona per CV)",
-    "profile_url": "https://www.sanger.ac.uk/person/lehner-ben/",
+    "title": "Professor; Head of Generative Genomics, Wellcome Sanger Institute (also Senior Group Leader at CRG Barcelona per his CV)",
+    "profile_url": "https://www.sanger.ac.uk/group/lehner-group/",
     "scholar_url": null
    },
    "members": [
@@ -41866,7 +41826,7 @@
      "name": "Alief Moulana",
      "role": "Postdoc",
      "year": null,
-     "focus": "Not stated on the page",
+     "focus": "Not stated on the page; focus not verified",
      "email": null,
      "profile_url": "https://www.sanger.ac.uk/person/moulana-alief/"
     },
@@ -41874,7 +41834,7 @@
      "name": "Anna Arutyunyan",
      "role": "Postdoc",
      "year": null,
-     "focus": "Not stated on the page",
+     "focus": "Not stated on the page; focus not verified",
      "email": null,
      "profile_url": "https://www.sanger.ac.uk/person/arutyunyan-anna/"
     },
@@ -41882,7 +41842,7 @@
      "name": "Ceejay Lee",
      "role": "Postdoc",
      "year": null,
-     "focus": "Not stated on the page",
+     "focus": "Not stated on the page; focus not verified",
      "email": null,
      "profile_url": "https://www.sanger.ac.uk/person/lee-ceejay/"
     },
@@ -41890,7 +41850,7 @@
      "name": "Emma Garcia",
      "role": "Postdoc",
      "year": null,
-     "focus": "Not stated on the page",
+     "focus": "Not stated on the page; focus not verified",
      "email": null,
      "profile_url": "https://www.sanger.ac.uk/person/garcia-emma/"
     },
@@ -41898,7 +41858,7 @@
      "name": "Leon JW Tang",
      "role": "Postdoc",
      "year": null,
-     "focus": "Not stated on the page",
+     "focus": "Not stated on the page; focus not verified",
      "email": null,
      "profile_url": "https://www.sanger.ac.uk/person/tang-leon/"
     },
@@ -41906,7 +41866,7 @@
      "name": "Mohsin M. Naqvi",
      "role": "Postdoc",
      "year": null,
-     "focus": "Not stated on the page",
+     "focus": "Not stated on the page; focus not verified",
      "email": null,
      "profile_url": "https://www.sanger.ac.uk/person/m-naqvi-mohsin/"
     },
@@ -41914,7 +41874,7 @@
      "name": "Samuel Berry",
      "role": "Postdoc",
      "year": null,
-     "focus": "Not stated on the page",
+     "focus": "Not stated on the page; focus not verified",
      "email": null,
      "profile_url": "https://www.sanger.ac.uk/person/berry-samuel/"
     },
@@ -41922,7 +41882,7 @@
      "name": "Xinhao Hou",
      "role": "Postdoc",
      "year": null,
-     "focus": "Not stated on the page",
+     "focus": "Not stated on the page; focus not verified",
      "email": null,
      "profile_url": "https://www.sanger.ac.uk/person/hou-xinhao/"
     },
@@ -41930,7 +41890,7 @@
      "name": "Oliver Smith",
      "role": "PhD student",
      "year": null,
-     "focus": "Not stated on the page",
+     "focus": "Not stated on the page; focus not verified",
      "email": null,
      "profile_url": "https://www.sanger.ac.uk/person/smith-oliver/"
     },
@@ -41938,13 +41898,13 @@
      "name": "Xiaotian Liao",
      "role": "PhD student",
      "year": null,
-     "focus": "Not stated on the page",
+     "focus": "Not stated on the page; focus not verified",
      "email": null,
      "profile_url": "https://www.sanger.ac.uk/person/liao-xiaotian/"
     }
    ],
-   "department": "Generative Genomics programme",
-   "location": "Hinxton (Cambridge), UK",
+   "department": "Generative Genomics Programme",
+   "location": "Hinxton, Cambridge, UK",
    "current_institution": "Wellcome Sanger Institute",
    "members_page": "https://www.sanger.ac.uk/group/lehner-group/"
   },
@@ -41959,46 +41919,43 @@
    "department_hint": "Human Genetics",
    "id": "sanger-anderson",
    "url": "https://www.sanger.ac.uk/group/anderson-group/",
-   "focus": "The group studies the genetics of inflammatory bowel disease (Crohn's disease and ulcerative colitis). They ask why the disease develops, why its course varies between patients, and why treatments work for some people and not others. Their methods are statistical genetics, single-cell genomics and computational approaches. The work is germline and immune-focused, not cancer-focused.",
+   "focus": "The group studies why inflammatory bowel disease (Crohn's disease and ulcerative colitis) develops, why it varies between people, and why treatments help some patients but not others. It combines large-scale human genetic studies with molecular measurements from patient samples. The group's Sanger profile says it was established in 2009 to investigate the genetic basis of immune-mediated disease, particularly IBD. The work is germline and statistical genetics of a complex disease, not cancer.",
    "topics": [
     "inflammatory bowel disease",
     "statistical genetics",
-    "single-cell genomics",
-    "GWAS / complex disease",
-    "immunogenomics"
+    "GWAS",
+    "Crohn's disease",
+    "ulcerative colitis",
+    "immune-mediated disease"
    ],
    "fit": {
     "score": 2,
-    "reason": "The group uses computational genomics and single-cell methods, which overlap with the student's interests, but it works on germline IBD genetics and not on cancer, tumour sequencing or somatic variants. A UK visa would also be needed."
+    "reason": "The group does computational and statistical human genomics, which fits the student's interest in computational methods. It works on germline genetics of IBD, not cancer genomics, tumour sequencing, structural variants or single-cell/spatial cancer omics, and a UK visa would likely be needed."
    },
    "flags": [
-    "The PI is still at the Wellcome Sanger Institute, so there is no move.",
-    "A search result listed Tobi Alegbe as an Anderson Group PhD student in the Sanger directory. The group page did not list them, so I left them out of the members list. Check whether they are current.",
-    "The group page gives no individual research focus for any member, and no emails.",
-    "The PI's title is inconsistent across sources (Head of Healthcare Genomics, Interim Head of Human Genetics).",
-    "I did not verify a Google Scholar URL."
+    "PI is still at the Wellcome Sanger Institute; no move found.",
+    "Individual member research focuses are not given on the group page, and no emails are published there.",
+    "I did not open the individual profile pages, so each member's focus is unverified.",
+    "Alumni listed on the page and excluded: Tobi Alegbe, Elizabeth Goode, Julie Matte, Loukas Moutsianas, Velislava Petrova, Eva Serra, Michal Szpak, Leland Taylor.",
+    "I did not find the PI's Google Scholar URL, so it is null."
    ],
    "sources": [
     {
-     "title": "Anderson Group",
+     "title": "Anderson Group, Wellcome Sanger Institute",
      "url": "https://www.sanger.ac.uk/group/anderson-group/"
     },
     {
-     "title": "Dr Carl Anderson",
-     "url": "https://sanger.ac.uk/person/anderson-carl"
-    },
-    {
-     "title": "MPhil and PhD student supervisors",
-     "url": "https://sanger.ac.uk/about/study/mphil-and-phd-student-supervisors"
+     "title": "Dr Carl Anderson, Sanger profile",
+     "url": "https://www.sanger.ac.uk/person/anderson-carl/"
     }
    ],
    "broken_links": [],
-   "refreshed_at": "2026-12-08T02:13:30+00:00",
+   "refreshed_at": "2026-12-17T13:18:41+00:00",
    "error": null,
    "pi_profile": {
     "name": "Carl Anderson",
-    "title": "Senior Group Leader; Head of Healthcare Genomics (the Sanger staff page may also list Interim Head of Human Genetics)",
-    "profile_url": "https://sanger.ac.uk/person/anderson-carl",
+    "title": "Head of Healthcare Genomics and Senior Group Leader",
+    "profile_url": "https://www.sanger.ac.uk/person/anderson-carl/",
     "scholar_url": null
    },
    "members": [
@@ -42006,7 +41963,7 @@
      "name": "Bradley Harris",
      "role": "Postdoc",
      "year": null,
-     "focus": "Senior postdoctoral fellow; focus not stated on the page",
+     "focus": "Not listed on the page (listed as Senior Postdoctoral Fellow)",
      "email": null,
      "profile_url": "https://www.sanger.ac.uk/person/harris-bradley/"
     },
@@ -42014,7 +41971,7 @@
      "name": "Isaac Garcia-Salinas",
      "role": "Postdoc",
      "year": null,
-     "focus": "Not stated on the page",
+     "focus": "Not listed on the page",
      "email": null,
      "profile_url": "https://www.sanger.ac.uk/person/garcia-salinas-isaac/"
     },
@@ -42022,7 +41979,7 @@
      "name": "Qian Zhang",
      "role": "Postdoc",
      "year": null,
-     "focus": "Not stated on the page",
+     "focus": "Not listed on the page",
      "email": null,
      "profile_url": "https://www.sanger.ac.uk/person/zhang-qian/"
     },
@@ -42030,7 +41987,7 @@
      "name": "Saniya Khullar",
      "role": "Postdoc",
      "year": null,
-     "focus": "Not stated on the page",
+     "focus": "Not listed on the page",
      "email": null,
      "profile_url": "https://www.sanger.ac.uk/person/khullar-saniya/"
     },
@@ -42038,7 +41995,7 @@
      "name": "Tom Snelling",
      "role": "Postdoc",
      "year": null,
-     "focus": "Not stated on the page",
+     "focus": "Not listed on the page",
      "email": null,
      "profile_url": "https://www.sanger.ac.uk/person/snelling-tom/"
     },
@@ -42046,7 +42003,7 @@
      "name": "Lucia Ramirez Navarro",
      "role": "PhD student",
      "year": null,
-     "focus": "Not stated on the page",
+     "focus": "Not listed on the page",
      "email": null,
      "profile_url": "https://www.sanger.ac.uk/person/ramirez-navarro-lucia/"
     },
@@ -42054,12 +42011,12 @@
      "name": "Omar El Garwany",
      "role": "PhD student",
      "year": null,
-     "focus": "Not stated on the page",
+     "focus": "Not listed on the page",
      "email": null,
      "profile_url": "https://www.sanger.ac.uk/person/el-garwany-omar/"
     }
    ],
-   "department": "Human Genetics programme",
+   "department": "Human Genetics / Healthcare Genomics",
    "location": "Hinxton, Cambridge, UK",
    "current_institution": "Wellcome Sanger Institute",
    "members_page": "https://www.sanger.ac.uk/group/anderson-group/"
@@ -42075,63 +42032,54 @@
    "department_hint": "Associate Faculty",
    "id": "sanger-buckee",
    "url": "https://www.sanger.ac.uk/external_person/buckee-caroline/",
-   "focus": "The lab combines mathematical models, pathogen genomic and experimental data, and large-scale mobile phone and satellite data. It uses them to study how infectious diseases spread and how to control them. A major focus is Plasmodium falciparum malaria, including within-host processes and population-level transmission. Related work covers human mobility and labour migration in epidemics, importation of drug-resistant parasites, dengue and other vector-borne diseases, and climate and heat effects on health. The group also supports national malaria control programmes.",
+   "focus": "The lab combines mathematical models, pathogen genomics, experimental data and large-scale human mobility data (mobile phones, satellites) to study how infectious diseases spread. Its main focus is malaria (Plasmodium falciparum), covering both within-host processes and population-level transmission. It studies how travel and migration spread infections and drug-resistant parasites, and how vector control affects transmission. The group also works on predicting and containing the spatial spread of emerging epidemics. It supports National Malaria Control Programs in the Global South, studies the effect of gold-mining on malaria in the Amazon, and works on climate and heat impacts on health, including in India.",
    "topics": [
     "malaria epidemiology",
-    "infectious disease modelling",
     "human mobility data",
     "pathogen genomics",
-    "vector-borne disease",
+    "mathematical modelling",
+    "infectious disease spread",
     "climate and health"
    ],
    "fit": {
-    "score": 1,
-    "reason": "The lab does infectious-disease epidemiology and modelling, with little overlap with cancer genomics, structural variants, or single-cell and spatial omics. The only link is a minor pathogen-genomics component."
+    "score": 2,
+    "reason": "The lab has some pathogen-genomics and modelling overlap, but it is infectious-disease and population epidemiology. It has no cancer genomics, structural variant or somatic mutation work, and no single-cell or spatial omics."
    },
    "flags": [
-    "The PI's primary affiliation is Harvard T.H. Chan School of Public Health, not Sanger. Sanger lists her only as external Associate Faculty, so this is a dual affiliation rather than a move.",
-    "Her Harvard title is Professor of Epidemiology. The Sanger page says Associate Professor, so the Sanger page is likely outdated.",
-    "No dedicated Buckee lab website or roster was found. Only the shared CCDD postdoc page was used, and it names one Buckee postdoc, Robert Meade.",
-    "No current PhD students could be verified. Doctoral students may exist but are not listed on the pages I checked.",
-    "Google Scholar URL not verified."
+    "Sanger lists Buckee only as Associate Faculty. Her primary appointment is Harvard T.H. Chan School of Public Health, so this is not a move but a dual affiliation.",
+    "No standalone lab website was found. Neither the Sanger page nor the Harvard profile links one.",
+    "Current postdocs and PhD students could not be verified. The CCDD people page (ccdd.hsph.harvard.edu/people) redirects to https://hsph.harvard.edu/research/communicable-disease-ccdd/people, which returned 404. Check the CCDD directory manually.",
+    "No Google Scholar URL was seen.",
+    "The student may need a US visa for a Harvard role."
    ],
    "sources": [
     {
-     "title": "Sanger profile - Caroline Buckee",
+     "title": "Dr Caroline Buckee - Wellcome Sanger Institute",
      "url": "https://www.sanger.ac.uk/external_person/buckee-caroline/"
     },
     {
-     "title": "Harvard Chan profile - Caroline Buckee",
-     "url": "https://www.hsph.harvard.edu/profile/caroline-buckee/"
+     "title": "Caroline Buckee - Harvard Chan profile",
+     "url": "https://hsph.harvard.edu/profile/caroline-buckee"
     },
     {
-     "title": "CCDD Postdocs and Researchers",
-     "url": "https://hsph.harvard.edu/research/communicable-disease-ccdd/postdocs-and-researchers"
+     "title": "CCDD people (redirects; target returned 404)",
+     "url": "https://ccdd.hsph.harvard.edu/people"
     }
    ],
    "broken_links": [],
-   "refreshed_at": "2026-12-08T02:14:11+00:00",
+   "refreshed_at": "2026-12-17T13:19:21+00:00",
    "error": null,
    "pi_profile": {
     "name": "Caroline Buckee",
-    "title": "Professor of Epidemiology, Harvard T.H. Chan School of Public Health; Associate Director, Center for Communicable Disease Dynamics (CCDD); Associate Faculty, Wellcome Sanger Institute",
-    "profile_url": "https://www.hsph.harvard.edu/profile/caroline-buckee/",
+    "title": "Professor of Epidemiology (Harvard Chan profile); listed as Associate Professor on the Sanger page; Associate Director of the Center for Communicable Disease Dynamics",
+    "profile_url": "https://hsph.harvard.edu/profile/caroline-buckee",
     "scholar_url": null
    },
-   "members": [
-    {
-     "name": "Robert Meade",
-     "role": "Postdoc",
-     "year": null,
-     "focus": "Physiological and epidemiological effects of hot weather",
-     "email": null,
-     "profile_url": null
-    }
-   ],
-   "department": "Department of Epidemiology; Center for Communicable Disease Dynamics (Harvard). Parasites and Microbes Programme (Sanger, associate)",
+   "members": [],
+   "department": "Department of Epidemiology; Center for Communicable Disease Dynamics (CCDD); Sanger Parasites and Microbes programme (associate)",
    "location": "Boston, Massachusetts, USA",
-   "current_institution": "Harvard T.H. Chan School of Public Health (Sanger Institute is a secondary Associate Faculty affiliation)",
-   "members_page": "https://hsph.harvard.edu/research/communicable-disease-ccdd/postdocs-and-researchers"
+   "current_institution": "Harvard T.H. Chan School of Public Health (primary); Associate Faculty at the Wellcome Sanger Institute",
+   "members_page": null
   },
   {
    "name": "Colijn Group",
@@ -42143,128 +42091,184 @@
    "group": null,
    "department_hint": "Associate Faculty",
    "id": "sanger-colijn",
-   "url": "https://carolinecolijn.ca",
-   "focus": "The group develops mathematical and statistical tools that link pathogen sequence data to the ecology and evolution of infections. Its work covers phylogenetic tree analysis and comparison, and genomic inference of transmission. It also covers how co-infection, competition and selection drive antimicrobial resistance. The group does infectious-disease modelling for public health, including COVID-19 modelling for Canadian agencies. Methods include dynamical systems models, statistical phylogenetics, Bayesian and Monte Carlo computation, and machine learning on bacterial genomes. The work is on pathogens, not cancer.",
+   "url": "https://www.sfu.ca/magpie.html",
+   "focus": "The group builds mathematical and statistical tools that connect pathogen sequence data to the ecology and evolution of infections. Core topics are phylogenetics (comparing phylogenetic trees, tree space, and time-tree distributions and inference in BEAST2) and phylodynamics. The group also works on inferring transmission from genomic data, mainly for TB, pneumococcus and HIV. Other work covers antimicrobial resistance (co-infection, competition and selection), genomic surveillance pipelines, and epidemiological modelling, including COVID-19 forecasting for public health bodies. Some members work on wildlife and insect systems, such as bark beetles and host-symbiont evolution.",
    "topics": [
     "phylogenetics",
+    "phylodynamics",
     "pathogen genomics",
+    "transmission inference",
     "antimicrobial resistance",
-    "transmission modelling",
-    "infectious disease epidemiology",
-    "mathematical biology"
+    "infectious disease modelling"
    ],
    "fit": {
     "score": 2,
-    "reason": "The group shares the student's interest in computational and statistical genomics methods, but it works on pathogen evolution and epidemiology, not cancer, tumour sequencing, structural variants or single-cell/spatial omics."
+    "reason": "The group does computational and statistical genomics, but it focuses on pathogen phylogenetics and epidemiology. It does not cover cancer genomics, tumour WGS/transcriptome work, somatic structural variants, or single-cell and spatial omics. The overlap is limited to general computational methods f"
    },
    "flags": [
-    "The PI's primary affiliation is Simon Fraser University (Canada). The Sanger listing is only an Associate Faculty affiliation, so the group is not based at Sanger.",
-    "Because the group is in Canada, no UK or US visa issue applies to the student.",
-    "The team page gives no research focus or emails for members. Focus is only given where an older snapshot showed it (Berling, Doig).",
-    "The team page also lists Javad Valizadeh as an MSc student. I excluded him because he is neither a postdoc nor a PhD student.",
-    "The older SFU MAGPIE pages (sfu.ca/magpie/people...) returned 404, so carolinecolijn.ca/team is the live roster."
+    "The PI's primary appointment is at SFU in Canada. The Sanger listing is an Associate Faculty (external) affiliation, so the lab is not based at the Sanger. I saw no sign that she moved.",
+    "The members page does not say which members are current, and it gives no dates or years except for Renny Doig. Check it before contacting anyone.",
+    "No member emails are published. The page lists only the PI's email, ccolijn@sfu.ca.",
+    "Amin Afshari's PhD placement is uncertain because of the page layout.",
+    "Several other SFU MAGPIE URLs returned 'Page Not Found' in search results, so parts of the site may be outdated."
    ],
    "sources": [
     {
-     "title": "Prof Caroline Colijn (Sanger external person page)",
+     "title": "Sanger: Prof Caroline Colijn",
      "url": "https://www.sanger.ac.uk/external_person/colijn-caroline/"
     },
     {
-     "title": "SFU Mathematics faculty profile: Caroline Colijn",
-     "url": "https://www.sfu.ca/math/department/faculty/colijn--caroline.html"
+     "title": "SFU Mathematics: Caroline Colijn",
+     "url": "https://www.sfu.ca/math/people/faculty/ccolijn.html"
     },
     {
-     "title": "About MAGPIE (SFU Math)",
-     "url": "https://www.sfu.ca/math/research/magpie.html"
+     "title": "MAGPIE home",
+     "url": "https://www.sfu.ca/magpie.html"
     },
     {
-     "title": "Caroline Colijn website",
-     "url": "https://carolinecolijn.ca"
+     "title": "MAGPIE people",
+     "url": "https://www.sfu.ca/magpie/people.html"
     },
     {
-     "title": "Colijn group team page",
-     "url": "https://carolinecolijn.ca/team"
+     "title": "MAGPIE: Our Group",
+     "url": "https://www.sfu.ca/magpie/people/our-group.html"
     }
    ],
    "broken_links": [],
-   "refreshed_at": "2026-12-08T02:14:57+00:00",
+   "refreshed_at": "2026-12-17T13:20:17+00:00",
    "error": null,
    "pi_profile": {
     "name": "Caroline Colijn",
-    "title": "Professor and Canada 150 Research Chair, Department of Mathematics, Simon Fraser University; Associate Faculty, Wellcome Sanger Institute",
-    "profile_url": "https://www.sfu.ca/math/department/faculty/colijn--caroline.html",
-    "scholar_url": "https://scholar.google.ca/citations?user=49Jo0L4AAAAJ&hl=en&oi=ao"
+    "title": "Professor and Canada 150 Research Chair in Mathematics for Evolution, Infection and Public Health (SFU); Associate Faculty, Wellcome Sanger Institute",
+    "profile_url": "https://www.sfu.ca/math/people/faculty/ccolijn.html",
+    "scholar_url": null
    },
    "members": [
     {
      "name": "Alex Beams",
      "role": "Postdoc",
      "year": null,
-     "focus": "Not stated on the team page; personal site is linked",
+     "focus": "Dynamical systems models and statistical phylogenetics for TB and respiratory viruses",
      "email": null,
-     "profile_url": "https://carolinecolijn.ca/authors/alex/"
+     "profile_url": "https://www.sfu.ca/~abeams/"
     },
     {
-     "name": "Brad Jones",
+     "name": "Aniket Mane",
      "role": "Postdoc",
      "year": null,
-     "focus": "Not stated on the team page",
+     "focus": "Discrete mathematics and combinatorial optimization for bioinformatics problems",
      "email": null,
-     "profile_url": "https://carolinecolijn.ca/authors/brad/"
+     "profile_url": "https://scholar.google.com/citations?user=n0K0iy8AAAAJ&hl=en&oi=ao"
+    },
+    {
+     "name": "Bradley Jones",
+     "role": "Postdoc",
+     "year": null,
+     "focus": "Pathogen dynamics and evolution using phylogenetic trees, including HIV proviral integration dates and TB outbreaks",
+     "email": null,
+     "profile_url": "https://scholar.google.com/citations?user=rtp2ymcAAAAJ&hl=en&oi=ao"
     },
     {
      "name": "Lars Berling",
      "role": "Postdoc",
      "year": null,
-     "focus": "Dynamical systems models and statistical phylogenetics using genomic data (from an older SFU page snapshot in search results; the current profile page is empty)",
+     "focus": "Phylogenetics: distributions of phylogenetic time trees and improved tree inference (BEAST2)",
      "email": null,
-     "profile_url": "https://carolinecolijn.ca/authors/lars/"
+     "profile_url": "https://lars-b.github.io/"
+    },
+    {
+     "name": "Laurinne Balstad",
+     "role": "Postdoc",
+     "year": null,
+     "focus": "Theoretical ecology: how management actions shape eco-evolutionary outcomes in wildlife host-pathogen systems",
+     "email": null,
+     "profile_url": "https://lauriebalstad.github.io/"
     },
     {
      "name": "Renny Doig",
      "role": "Postdoc",
-     "year": null,
-     "focus": "Monte Carlo methods for Bayesian computation (PhD in Statistics, SFU; from an older SFU page snapshot in search results)",
+     "year": "Joined 2025",
+     "focus": "Statistical methods for pathogen genomic surveillance, especially lightweight tools for surveillance pipelines",
      "email": null,
-     "profile_url": "https://carolinecolijn.ca/authors/renny/"
+     "profile_url": "https://scholar.google.com/citations?user=Yy2zOtwAAAAJ&hl=en"
     },
     {
      "name": "Tanu Saroha",
      "role": "Postdoc",
      "year": null,
-     "focus": "Not stated on the team page",
+     "focus": "Pathogen transmission using genomics, focusing on S. pneumoniae and M. tuberculosis",
      "email": null,
-     "profile_url": "https://carolinecolijn.ca/authors/tanu/"
+     "profile_url": "https://scholar.google.com/citations?hl=en&user=er39uckAAAAJ&view_op=list_works&sortby=pubdate"
+    },
+    {
+     "name": "Amin Afshari",
+     "role": "PhD student",
+     "year": null,
+     "focus": "No description on the page. The name appears under the PhD heading, but the placement is unclear.",
+     "email": null,
+     "profile_url": null
+    },
+    {
+     "name": "Javad Meghrazi",
+     "role": "PhD student",
+     "year": null,
+     "focus": "Evolution of association and dependence between species, especially hosts and symbionts",
+     "email": null,
+     "profile_url": null
     },
     {
      "name": "Jennifer McNichol",
      "role": "PhD student",
      "year": null,
-     "focus": "Not stated on the profile page; personal site and GitHub are linked",
+     "focus": "Statistical methods for inferring pathogen transmission from genomic data (Applied Mathematics)",
      "email": null,
-     "profile_url": "https://carolinecolijn.ca/authors/jen/"
+     "profile_url": null
+    },
+    {
+     "name": "Mahdi Salehzadeh",
+     "role": "PhD student",
+     "year": null,
+     "focus": "Epidemiology and evolution of bark beetle infestations, including within-host dynamics and local adaptation",
+     "email": null,
+     "profile_url": null
+    },
+    {
+     "name": "Mina Moeini",
+     "role": "PhD student",
+     "year": null,
+     "focus": "Operations research for healthcare equity (Mathematics)",
+     "email": null,
+     "profile_url": null
     },
     {
      "name": "Shab Molan",
      "role": "PhD student",
      "year": null,
-     "focus": "Not stated on the profile page",
+     "focus": "Phylodynamics and reconstruction of transmission networks from genomic data; evaluating interventions",
      "email": null,
-     "profile_url": "https://carolinecolijn.ca/authors/shab/"
+     "profile_url": null
+    },
+    {
+     "name": "Simon Gamboa Levi",
+     "role": "PhD student",
+     "year": null,
+     "focus": "Macrogenetics and the effects of agricultural intensification on insect genetic diversity (Biological Sciences)",
+     "email": null,
+     "profile_url": null
     },
     {
      "name": "Yexuan Song",
      "role": "PhD student",
      "year": null,
-     "focus": "Not stated on the profile page",
+     "focus": "Ancestral state reconstruction in phylogenetics; infectious disease models linked to coalescent theory",
      "email": null,
-     "profile_url": "https://carolinecolijn.ca/authors/yexuan/"
+     "profile_url": null
     }
    ],
-   "department": "Department of Mathematics, Faculty of Science (SFU); Associate Faculty in the Parasites and Microbes programme, Wellcome Sanger Institute",
-   "location": "Burnaby / Vancouver, British Columbia, Canada",
-   "current_institution": "Simon Fraser University (Sanger affiliation is Associate Faculty only)",
-   "members_page": "https://carolinecolijn.ca/team"
+   "department": "Department of Mathematics, Faculty of Science (SFU); Parasites and Microbes programme (Sanger, associate)",
+   "location": "Burnaby, British Columbia, Canada",
+   "current_institution": "Simon Fraser University (primary); Associate Faculty at the Wellcome Sanger Institute",
+   "members_page": "https://www.sfu.ca/magpie/people/our-group.html"
   },
   {
    "name": "Fraser Group",
@@ -42277,58 +42281,61 @@
    "department_hint": "Associate Faculty",
    "id": "sanger-fraser",
    "url": "https://www.bdi.ox.ac.uk/research/fraser-pathogen-dynamics-group",
-   "focus": "The group studies the population dynamics and epidemiology of pathogens and applies the results to public health. Its main methods are mathematical modelling, phylogenetics and pathogen genomics. Topics include HIV virulence, genomics and treatment, pneumococcal genomics, antibiotic resistance, and outbreak response. The group also works on digital contact tracing and was part of the COG-UK consortium.",
+   "focus": "The group studies the population dynamics and epidemiology of pathogens and applies the results to public health. Its main methods are mathematical and agent-based epidemic modelling and pathogen genomics, including phylogenetics. Topics include HIV transmission, virulence, genomics and treatment as prevention (PANGEA-HIV, BEEHIVE), pneumococcal genomics and antibiotic resistance. The group also works on outbreak response and pandemic preparedness, such as the PRESTO vaccine-trial design project, and on digital contact tracing and OpenABM-Covid-19 from the COVID-19 pandemic. It is an infectious-disease epidemiology group and does not work on cancer.",
    "topics": [
-    "pathogen genomics",
-    "infectious disease epidemiology",
-    "phylogenetics",
-    "mathematical modelling",
-    "HIV",
-    "antimicrobial resistance"
+    "pathogen epidemiology",
+    "epidemic modelling",
+    "HIV phylogenetics and genomics",
+    "antimicrobial resistance",
+    "pandemic preparedness",
+    "contact tracing"
    ],
    "fit": {
     "score": 1,
-    "reason": "The group works on pathogen epidemiology and phylodynamics, with no stated work on cancer genomics, structural variants, somatic mutations or single-cell/spatial omics, so it overlaps only through general computational genomics."
+    "reason": "The group works on infectious-disease modelling and pathogen genomics, so it has almost no overlap with cancer genomics, structural variants, tumour sequencing or single-cell and spatial omics. The only shared ground is general computational genomics."
    },
    "flags": [
-    "The Sanger page lists the PI as Associate Faculty only. His primary base is Oxford (Big Data Institute / Pandemic Sciences Institute), so the Sanger listing is not his main institution. He moved to Oxford in 2016, per search results, so this is not a recent move.",
-    "The Oxford group and people pages (bdi.ox.ac.uk, ndm.ox.ac.uk, psi.ox.ac.uk) returned HTTP 403, so I could not open a member roster. A search snippet said the group had about five postdocs and five PhD students, but that page is dated. I did not list any names.",
-    "The Sanger page gives no lab website, so the BDI group page is the best match and I haven't confirmed its content.",
-    "I did not find a Google Scholar URL.",
-    "The Cambridge 'Pathogen Dynamics Group' (Henrik Salje) is a different group."
+    "The listed Sanger institution is only an Associate Faculty affiliation. The PI's primary base is the University of Oxford (Big Data Institute / Pandemic Sciences Institute), where they have been since 2016.",
+    "The Oxford group, profile and people pages (bdi.ox.ac.uk, psi.ox.ac.uk, ndm.ox.ac.uk) returned HTTP 403, so I could not read them. I could not verify the member roster, so the members list is empty. A search snippet said the group had about five postdocs and five PhD students, and a later version of",
+    "I did not find a Google Scholar URL, so scholar_url is null.",
+    "The Sanger page links to the Parasites and Microbes programme and gives no lab website."
    ],
    "sources": [
     {
-     "title": "Sanger Institute: Prof Christophe Fraser",
+     "title": "Sanger Institute – Prof Christophe Fraser",
      "url": "https://www.sanger.ac.uk/external_person/fraser-christophe/"
     },
     {
-     "title": "Fraser Pathogen Dynamics Group (BDI)",
-     "url": "https://www.bdi.ox.ac.uk/research/fraser-pathogen-dynamics-group"
-    },
-    {
-     "title": "Christophe Fraser (Pandemic Sciences Institute)",
+     "title": "Pandemic Sciences Institute – Christophe Fraser",
      "url": "https://www.psi.ox.ac.uk/our-team/christophe-fraser-3"
     },
     {
-     "title": "Christophe Fraser (NDM)",
+     "title": "BDI – Fraser Pathogen Dynamics Group",
+     "url": "https://www.bdi.ox.ac.uk/research/fraser-pathogen-dynamics-group"
+    },
+    {
+     "title": "NDM Oxford – Christophe Fraser",
      "url": "https://www.ndm.ox.ac.uk/team/christophe-fraser"
+    },
+    {
+     "title": "Balliol College – Professor Christophe Fraser",
+     "url": "https://www.balliol.ox.ac.uk/professor-christophe-fraser"
     }
    ],
    "broken_links": [],
-   "refreshed_at": "2026-12-08T02:14:56+00:00",
+   "refreshed_at": "2026-12-17T13:19:55+00:00",
    "error": null,
    "pi_profile": {
     "name": "Christophe Fraser",
-    "title": "Professor, Nuffield Department of Medicine; Senior Group Leader in Pathogen Dynamics",
+    "title": "Professor, Nuffield Department of Medicine; Senior Group Leader in Pathogen Dynamics; Associate Faculty at the Wellcome Sanger Institute",
     "profile_url": "https://www.psi.ox.ac.uk/our-team/christophe-fraser-3",
     "scholar_url": null
    },
    "members": [],
-   "department": "Big Data Institute; Nuffield Department of Medicine; Pandemic Sciences Institute",
+   "department": "Nuffield Department of Medicine; Big Data Institute; Pandemic Sciences Institute (leads the Epidemiology, Data and Analytics theme)",
    "location": "Oxford, United Kingdom",
-   "current_institution": "University of Oxford (Big Data Institute / Pandemic Sciences Institute); Associate Faculty at the Wellcome Sanger Institute",
-   "members_page": null
+   "current_institution": "University of Oxford (Big Data Institute / Pandemic Sciences Institute). Associate Faculty at the Wellcome Sanger Institute.",
+   "members_page": "https://www.bdi.ox.ac.uk/research/fraser-pathogen-dynamics-group"
   },
   {
    "name": "Davenport Group",
@@ -42341,42 +42348,46 @@
    "department_hint": null,
    "id": "sanger-davenport",
    "url": "https://www.sanger.ac.uk/group/davenport-group/",
-   "focus": "The group integrates functional genomics with clinical data to understand how genetic differences explain why patients respond differently to treatment. Its main disease areas are sepsis, systemic lupus erythematosus (SLE) and other autoimmune or inflammatory conditions. Methods include analysing gene expression and regulatory DNA variants in patient cohorts. This is human immunogenetics and statistical genomics, not cancer genomics.",
+   "focus": "The group combines functional genomics with clinical data to study how genetics causes differences between patients in treatment response. It uses gene expression data to find subgroup-specific signatures. It also maps in vivo expression quantitative trait locus (eQTL) interactions, where a genetic effect changes under an environmental factor such as a drug. The aim is to identify context-specific regulators and pathways that explain disease and drug mechanisms. Disease areas include sepsis and autoimmune disease such as SLE.",
    "topics": [
-    "functional genomics",
+    "eQTL / gene-environment interactions",
+    "pharmacogenomics",
     "sepsis",
     "autoimmune disease / SLE",
-    "regulatory variants",
-    "patient stratification",
-    "treatment response"
+    "functional genomics",
+    "clinical transcriptomics"
    ],
    "fit": {
     "score": 2,
-    "reason": "There is some overlap in computational genomics and transcriptomic analysis, but the group works on sepsis and autoimmunity rather than cancer, structural variants, somatic mutation or single-cell/spatial omics, and it lists no current trainees."
+    "reason": "The group uses statistical genomics and transcriptomics, which is relevant to computational methods, but it works on immune disease and treatment response rather than cancer, structural variants, somatic mutation or single-cell/spatial cancer omics. A UK visa may also be needed."
    },
    "flags": [
-    "No move found: Emma Davenport is still listed as a Group Leader at the Wellcome Sanger Institute (faculty since October 2018).",
-    "The group page lists no current postdocs or PhD students. Its current team is Katie Burnham (Senior Staff Scientist) and Catherine Sutherland (Computational Senior Staff Scientist), who are staff and so excluded.",
-    "Sophie Hoffman and Alex Tokolyi appear only as previous PhD students.",
-    "The PI is listed as an MPhil/PhD supervisor at Sanger, so ask directly about openings.",
-    "The group also has an external site, davenportlab.com. I did not open it, so it may list people the Sanger page does not."
+    "The Sanger group page lists no current postdocs or PhD students. It lists only staff: Dr Katie Burnham (Senior Staff Scientist) and Catherine Sutherland (Computational Senior Staff Scientist). Alex Tokolyi (PhD student) is listed as a previous core team member.",
+    "The PI is still at the Wellcome Sanger Institute, so no move was found. She joined in 2018 from Harvard Medical School / Brigham and Women's Hospital / Broad Institute.",
+    "The PI's profile page lists a separate lab site, https://davenportlab.com/. I did not open it, so it may name students or postdocs the Sanger page omits.",
+    "The PI is listed as a possible supervisor for Sanger MPhil/PhD students, so students may be recruited through the Sanger PhD programme.",
+    "No Google Scholar profile was found on official pages."
    ],
    "sources": [
     {
-     "title": "Davenport Group - Wellcome Sanger Institute",
+     "title": "Davenport Group - Sanger",
      "url": "https://www.sanger.ac.uk/group/davenport-group/"
     },
     {
-     "title": "Dr Emma Davenport",
+     "title": "Dr Emma Davenport - Sanger",
      "url": "https://www.sanger.ac.uk/person/davenport-emma/"
     },
     {
      "title": "Emma Davenport and Hilary Martin to lead research groups in the Human Genetics Programme",
-     "url": "https://www.sanger.ac.uk/news_item/emma-davenport-and-hilary-martin-lead-research-groups-human-genetics-programme"
+     "url": "https://www.sanger.ac.uk/news/view/emma-davenport-and-hilary-martin-lead-research-groups-human-genetics-programme"
+    },
+    {
+     "title": "Sanger MPhil and PhD student supervisors",
+     "url": "https://sanger.ac.uk/about/study/mphil-and-phd-student-supervisors"
     }
    ],
    "broken_links": [],
-   "refreshed_at": "2026-12-08T02:14:12+00:00",
+   "refreshed_at": "2026-12-17T13:19:29+00:00",
    "error": null,
    "pi_profile": {
     "name": "Emma Davenport",
@@ -42385,7 +42396,7 @@
     "scholar_url": null
    },
    "members": [],
-   "department": "Healthcare Genomics programme (partners: Genomics Advances in Sepsis (GAinS), Open Targets, BioAID)",
+   "department": "Healthcare Genomics programme (the group page also lists Human Genetics / Functional Genomics for PhD supervision)",
    "location": "Hinxton, Cambridgeshire, UK",
    "current_institution": "Wellcome Sanger Institute",
    "members_page": "https://www.sanger.ac.uk/group/davenport-group/"
@@ -42577,24 +42588,25 @@
    "department_hint": null,
    "id": "sanger-lee-six",
    "url": "https://www.sanger.ac.uk/group/lee-six-group/",
-   "focus": "The group studies how cells in the body evolve through natural selection and how this process can lead to diseases such as cancer. It combines mutation detection and spatial transcriptomics in human tissues. It also builds quantitative models of how mutant cells compete with their neighbours and tests hypotheses in vitro. A particular interest is the earliest stages of paediatric disease, including childhood cancer. The long-term goal is treatments that favour healthy cells over those on a path to disease.",
+   "focus": "The group studies how cells in the body evolve by natural selection and how this drives diseases such as cancer. It asks how somatic mutations, cell state and the surrounding tissue environment decide whether a mutant cell outcompetes its healthy neighbours. A second theme is the earliest stages of paediatric diseases, including childhood cancer, where developmental timing matters. A third theme is developing treatments that favour healthy cells over disease-promoting ones. A search-result summary says the methods include spatial DNA and RNA sequencing in native tissue. The PI's earlier work used laser-capture microdissection with whole-genome sequencing of normal colon crypts and blood.",
    "topics": [
     "somatic evolution",
-    "somatic mutations in normal tissue",
-    "spatial transcriptomics",
+    "clonal selection",
+    "somatic mutation in normal tissue",
     "paediatric cancer origins",
-    "clonal competition modelling"
+    "spatial DNA/RNA sequencing",
+    "cancer genomics"
    ],
    "fit": {
-    "score": 3,
-    "reason": "The group overlaps with the student's interests in somatic mutation analysis, spatial omics and computational modelling, but it focuses on normal-tissue clonal evolution and the origins of paediatric disease, not on tumour WGS or transcriptome sequencing or on structural variants. The group is new a"
+    "score": 4,
+    "reason": "The group closely matches the student's interests in somatic mutation analysis, cancer genomics and spatial omics. The score stops at 4 because the group is new, has no listed trainees, and has a UK visa requirement and a different emphasis (normal-tissue evolution rather than tumour WGS and transcr"
    },
    "flags": [
-    "The group page lists no postdocs or PhD students. It describes the group as 'a growing laboratory', so the members list is empty.",
-    "A search snippet says the PI's Sanger profile gives a start date of August 2026. The group is therefore very new, and I did not verify this on the profile page itself.",
-    "The PI also works clinically as a paediatric pathology registrar at Addenbrooke's Hospital (from a search snippet, not verified on an official page).",
-    "The PI was previously a postdoc in Sam Behjati's lab at Sanger.",
-    "No move was found. The PI is still at the Wellcome Sanger Institute."
+    "The group page lists no postdocs or PhD students. It says the group is growing and invites expressions of interest, including from people with independent fellowships.",
+    "A search-result summary says the PI's Sanger page lists the Group Leader start as August 2026. I did not confirm this on the page itself, so treat the group as newly established.",
+    "The PI has no institution move. He is still at the Sanger Institute, where he previously did his PhD and then postdoc work with Sam Behjati.",
+    "The group page lists hl11@sanger.ac.uk for recruitment enquiries. It is a group contact, not a member email, so I did not enter it under any member.",
+    "The student would likely need a UK visa."
    ],
    "sources": [
     {
@@ -42602,21 +42614,25 @@
      "url": "https://www.sanger.ac.uk/group/lee-six-group/"
     },
     {
-     "title": "Henry Lee-Six profile - Sanger",
+     "title": "Henry Lee-Six - Sanger profile",
      "url": "https://www.sanger.ac.uk/person/lee-six-henry/"
+    },
+    {
+     "title": "Uncovering the pathway to colon cancer",
+     "url": "https://www.sanger.ac.uk/news_item/uncovering-the-pathway-to-colon-cancer/"
     }
    ],
    "broken_links": [],
-   "refreshed_at": "2026-12-08T13:21:54+00:00",
+   "refreshed_at": "2026-12-17T13:20:32+00:00",
    "error": null,
    "pi_profile": {
     "name": "Henry Lee-Six",
-    "title": "Group Leader, Cellular Genomics Programme",
+    "title": "Group Leader",
     "profile_url": "https://www.sanger.ac.uk/person/lee-six-henry/",
     "scholar_url": null
    },
    "members": [],
-   "department": "Cellular Genomics Programme",
+   "department": "Wellcome Sanger Institute (the page does not name a programme)",
    "location": "Hinxton, Cambridgeshire, UK",
    "current_institution": "Wellcome Sanger Institute",
    "members_page": "https://www.sanger.ac.uk/group/lee-six-group/"
@@ -42838,25 +42854,25 @@
    "department_hint": null,
    "id": "sanger-meier",
    "url": "https://www.sanger.ac.uk/group/meier-group/",
-   "focus": "The group studies speciation and evolutionary genomics. It asks why some taxa rapidly generate new species while others stay species-poor. A central theme is the role of interbreeding (hybridisation and introgression) and chromosomal rearrangements in rapid speciation and adaptation. Study systems include Heliconius and ithomiine butterflies, spiders, beetles, wall lizards and Lake Victoria cichlids. Current projects cover chromosome fissions and fusions, sex chromosome evolution, admixture, and contributions to Darwin Tree of Life, Project Psyche and LepEU. The work uses comparative genome assemblies, population genomics and fieldwork.",
+   "focus": "The group studies the genomics of rapid speciation and adaptation. It compares fast- and slow-speciating lineages in butterflies (Heliconius and ithomiini), spiders, beetles, lizards and other animals and plants. Its main themes are hybridisation and introgression, chromosomal rearrangements such as sex chromosome–autosome fusions, and the genetic basis of traits. The group uses reference genome assembly (including through the Darwin Tree of Life Project), comparative and population genomics, and fieldwork. The PI's earlier work on Lake Victoria cichlids is also part of the group's profile.",
    "topics": [
-    "speciation genomics",
-    "hybridisation and introgression",
-    "chromosome evolution",
-    "Lepidoptera genomics",
-    "adaptive radiation",
-    "Darwin Tree of Life"
+    "evolutionary genomics",
+    "speciation and hybridisation",
+    "chromosomal rearrangements",
+    "reference genomes",
+    "Lepidoptera",
+    "comparative genomics"
    ],
    "fit": {
-    "score": 1,
-    "reason": "The group does evolutionary and population genomics in non-model organisms (chromosomal rearrangements are the only loose link to structural variants). It has no cancer, tumour sequencing, somatic mutation, single-cell or spatial omics work, and no ML focus."
+    "score": 2,
+    "reason": "The group does comparative and structural-variant (chromosomal rearrangement) genomics, which loosely overlaps the student's SV and genomics-methods interests. It does no cancer, tumour sequencing, or single-cell/spatial work, and a UK role would likely need a visa."
    },
    "flags": [
-    "PI's current institution is confirmed as the Wellcome Sanger Institute on the group page. No move was found. Cambridge University pages (Zoology, St John's College) also list her, which is consistent with a Cambridge affiliation.",
-    "Excluded as non-PhD/postdoc: Shakirah Namuli (MPhil student) and Fernando Seixas (Senior Bioinformatician).",
-    "Alumni, not listed as members: Anna Orteu (postdoc), Jonah Walker (PhD, peacock spiders) and Eva van der Heijden (PhD, colour pattern genetics).",
-    "Only the PI's email (joana.meier@sanger.ac.uk) is published. No other member emails were found.",
-    "Member years are not stated. Individual profile pages were not opened, so Groudko's and Vlegels's focus is unknown."
+    "No move found: the PI is still listed at the Wellcome Sanger Institute. The PI also holds a Branco Weiss fellowship linked to Cambridge Zoology, per the search results.",
+    "Google Scholar URL not verified.",
+    "Excluded from the member list: Shakirah Namuli (MPhil student), Fernando Seixas (Senior Bioinformatician), and former members Anna Orteu, Jonah Walker and Eva van der Heijden.",
+    "No member emails are published on the page. The only contact listed is a group enquiries address, joana.meier@sanger.ac.uk.",
+    "Members' years of study are not listed."
    ],
    "sources": [
     {
@@ -42864,25 +42880,21 @@
      "url": "https://www.sanger.ac.uk/group/meier-group/"
     },
     {
-     "title": "Dr Joana Isabel Meier - Sanger",
-     "url": "https://sanger.ac.uk/person/meier-joana"
-    },
-    {
-     "title": "Joana Meier - Department of Zoology, Cambridge",
+     "title": "Joana Meier - Cambridge Zoology",
      "url": "https://www.zoo.cam.ac.uk/people/joana-meier"
     },
     {
-     "title": "Butterflies, peacock spiders and rapid speciation (Sanger blog)",
+     "title": "Butterflies, peacock spiders and rapid speciation - Sanger blog",
      "url": "https://sangerinstitute.blog/2022/09/07/butterflies-peacock-spiders-and-rapid-speciation/"
     }
    ],
    "broken_links": [],
-   "refreshed_at": "2026-12-08T13:22:17+00:00",
+   "refreshed_at": "2026-12-17T13:20:53+00:00",
    "error": null,
    "pi_profile": {
     "name": "Joana Isabel Meier",
-    "title": "Royal Society University Research Fellow and Group Leader",
-    "profile_url": "https://sanger.ac.uk/person/meier-joana",
+    "title": "Group Leader and Royal Society University Research Fellow (Professor per the group page)",
+    "profile_url": "https://www.sanger.ac.uk/person/meier-joana/",
     "scholar_url": null
    },
    "members": [
@@ -42906,7 +42918,7 @@
      "name": "Marco Meyer",
      "role": "Postdoc",
      "year": null,
-     "focus": "Spider genome contributions to Darwin Tree of Life",
+     "focus": "Spider reference genomes for the Darwin Tree of Life Project",
      "email": null,
      "profile_url": "https://www.sanger.ac.uk/person/meyer-marco/"
     },
@@ -42914,7 +42926,7 @@
      "name": "Nicol Rueda",
      "role": "Postdoc",
      "year": null,
-     "focus": "Evolutionary forces behind chromosome fissions and sex chromosome fusions in Heliconius",
+     "focus": "Sex chromosome–autosome fusions in Heliconius butterflies",
      "email": null,
      "profile_url": "https://www.sanger.ac.uk/person/rueda-nicol/"
     },
@@ -42938,7 +42950,7 @@
      "name": "Arif Maulana",
      "role": "PhD student",
      "year": null,
-     "focus": "Beetle chromosomal evolution; wall lizard admixture in Switzerland",
+     "focus": "Beetle chromosomal evolution; Swiss wall lizard range expansion",
      "email": null,
      "profile_url": "https://www.sanger.ac.uk/person/maulana-arif/"
     },
@@ -42951,8 +42963,8 @@
      "profile_url": "https://www.sanger.ac.uk/person/vlegels-dennis/"
     }
    ],
-   "department": "Tree of Life Programme",
-   "location": "Hinxton, Cambridge, UK",
+   "department": "Tree of Life programme",
+   "location": "Hinxton, Cambridgeshire, UK",
    "current_institution": "Wellcome Sanger Institute",
    "members_page": "https://www.sanger.ac.uk/group/meier-group/"
   },
@@ -42967,55 +42979,59 @@
    "department_hint": "Associate Faculty",
    "id": "sanger-corander",
    "url": "https://www.med.uio.no/imb/english/?vrtx=unit-view&areacode=511503",
-   "focus": "I could not find a written group description on the official pages I opened, so this summary is partly based on the listed members' tags and on what I know of the group's work. The group works on probabilistic and statistical inference methods for bacterial population genomics. Listed topics include microbial genomics, antimicrobial resistance, vaccine design and vaccine impact, and epidemiology. Its methods are Bayesian and statistical modelling, plus bioinformatics tools for large collections of bacterial genomes. It does not work on cancer.",
+   "focus": "The group works on microbial evolution and transmission modelling, using statistical machine learning and inference algorithms. Its main applications are population genomics and large-scale genomic surveillance of bacterial pathogens. Its published tools include BAPS, hierBAPS, fastbaps, SEER and pyseer, which cover population structure and bacterial GWAS. It also coordinates development of ELFI, a likelihood-free inference package. Group researchers work on antimicrobial resistance, vaccine impact and metagenomic or strain-level bioinformatics. Cancer genomics is not a documented focus.",
    "topics": [
     "bacterial population genomics",
+    "statistical machine learning",
     "antimicrobial resistance",
-    "Bayesian inference",
-    "microbial epidemiology",
-    "vaccine impact",
-    "biostatistics"
+    "genomic surveillance",
+    "likelihood-free inference",
+    "GWAS"
    ],
    "fit": {
     "score": 2,
-    "reason": "The group shares the student's interest in computational and statistical genomics methods, but its work is on bacterial genomics and epidemiology, with no cancer, structural-variant or single-cell/spatial focus. It would also mean a move abroad (Norway or the UK), which may need a visa."
+    "reason": "The group's computational and ML genomics methods overlap loosely with the student's methods interest, but its work is on microbial pathogens. It has no cancer, structural-variant or single-cell/spatial focus, and the student would face a move to Norway."
    },
    "flags": [
-    "The Sanger page lists Corander only as external Associate Faculty. His primary affiliation is the University of Oslo, so the Sanger listing is not his home institution.",
-    "The Oslo unit page lists 6 staff, all labelled 'Professor' or 'Researcher'. None is labelled postdoc or PhD student, so I could not verify any current postdocs or PhD students. 'members' is therefore empty.",
-    "The 'Researcher' staff are Jessica Kate Calland, Rebecca Ashley Gladstone, Tommi Mäklin, Anna Kaarina Pöntinen and Harry Thorpe. Some may be postdocs, but the page does not say. I did not list them as postdocs.",
-    "I excluded the Helsinki 'Data Science and Evolution' group. It is a paleo/data-science group whose leader the page does not name. Nothing links it to Corander.",
-    "The PI's Google Scholar URL was not verified, so it is null."
+    "The Sanger page lists Corander as Associate Faculty. His primary affiliation is the University of Oslo, so the Sanger listing is not his main institution.",
+    "The UiO unit page lists 6 staff, all titled 'Researcher': Calland, Corander, Gladstone, Mäklin, Pöntinen and Thorpe. It does not identify any as postdoc or PhD student, so the members list is left empty.",
+    "Rebecca Gladstone, Tommi Mäklin, Anna Pöntinen and Harry Thorpe are likely senior researchers or postdocs, but this is unverified and they are not listed as members.",
+    "Public emails on the UiO page follow the pattern firstname.lastname@medisin.uio.no. For example, jukka.corander@medisin.uio.no is the PI's published address.",
+    "No Google Scholar URL was seen, so scholar_url is null."
    ],
    "sources": [
     {
-     "title": "Sanger: Jukka Corander (external person)",
+     "title": "Sanger: Jukka Corander",
      "url": "https://www.sanger.ac.uk/external_person/corander-jukka/"
     },
     {
-     "title": "University of Oslo IMB: Probabilistic inference laboratory (STAT-PIL) unit page",
+     "title": "UiO IMB Corander group unit page",
      "url": "https://www.med.uio.no/imb/english/?vrtx=unit-view&areacode=511503"
     },
     {
-     "title": "University of Oslo: Jukka Corander profile",
+     "title": "UiO profile: Jukka Corander",
      "url": "https://www.med.uio.no/imb/english/people/aca/jukkac/index.html"
     },
     {
-     "title": "University of Helsinki Data Science and Evolution group (checked and excluded)",
-     "url": "https://www.helsinki.fi/en/researchgroups/data-science-and-evolution/people"
+     "title": "UiO profile: Rebecca Gladstone",
+     "url": "https://www.med.uio.no/imb/english/people/aca/rebeccgl/index.html"
+    },
+    {
+     "title": "UiO profile: Tommi Mäklin",
+     "url": "https://www.med.uio.no/imb/english/people/aca/tommiem/index.html"
     }
    ],
    "broken_links": [],
-   "refreshed_at": "2026-12-08T02:14:28+00:00",
+   "refreshed_at": "2026-12-17T13:19:35+00:00",
    "error": null,
    "pi_profile": {
     "name": "Jukka Corander",
-    "title": "Professor of Biostatistics; Associate Faculty, Wellcome Sanger Institute",
+    "title": "Professor, Institute of Basic Medical Sciences (also Associate Faculty, Wellcome Sanger Institute)",
     "profile_url": "https://www.med.uio.no/imb/english/people/aca/jukkac/index.html",
     "scholar_url": null
    },
    "members": [],
-   "department": "Department of Biostatistics, Institute of Basic Medical Sciences, Faculty of Medicine, University of Oslo",
+   "department": "Institute of Basic Medical Sciences, Faculty of Medicine (biostatistics)",
    "location": "Oslo, Norway",
    "current_institution": "University of Oslo (primary); Associate Faculty at the Wellcome Sanger Institute",
    "members_page": "https://www.med.uio.no/imb/english/?vrtx=unit-view&areacode=511503"
@@ -43178,25 +43194,25 @@
    "department_hint": null,
    "id": "sanger-jaron",
    "url": "https://www.sanger.ac.uk/group/jaron-group/",
-   "focus": "The group studies the evolution of unusual reproductive mechanisms. It looks at how changes in DNA sequence and chromosome structure drive this evolution. The approach is comparative genomics: genomes of species with non-standard reproduction are compared with those of species that reproduce in common ways. Current projects cover germline-restricted chromosomes in flies, sex chromosome evolution in globular springtails, and the population genomics and chromosome evolution of Diptera (hoverflies), springtails and holocentric plants. Much of the work uses biodiversity reference genomes, such as those from the Darwin Tree of Life project.",
+   "focus": "The group studies how evolution is shaped by DNA sequence and chromosome structure. It compares genomes of species with non-standard reproductive modes, such as asexual reproduction and parent-biased inheritance including Y chromosomes, with genomes of species that use common modes. Other work covers X chromosome evolution in globular springtails and mapping genome diversity across UK species through the Darwin Tree of Life project. The group is also building a community database of reproductive metadata. The methods are comparative genomics and evolutionary genomics, and the work is about evolution, not cancer.",
    "topics": [
     "evolutionary genomics",
-    "germline-restricted chromosomes",
+    "reproductive modes",
     "sex chromosome evolution",
-    "comparative and population genomics",
-    "reference genomes",
-    "non-model invertebrates"
+    "comparative genomics",
+    "Darwin Tree of Life",
+    "chromosome structure"
    ],
    "fit": {
-    "score": 1,
-    "reason": "The lab does evolutionary and comparative genomics of non-model invertebrates. It has no cancer, tumour sequencing, somatic mutation or single-cell/spatial omics work. The only overlap is generic genome analysis and chromosome structure, and a UK visa would likely be needed."
+    "score": 2,
+    "reason": "The lab shares a computational genomics and chromosome-structure angle with the student's interests, but it does no cancer, somatic mutation, tumour sequencing or single-cell/spatial work, and the role would need a UK visa."
    },
    "flags": [
-    "No PI move was found. The lab page lists Sanger as his institution, but I did not check other sources.",
-    "The lab page gives two PI email spellings: kamil.jaron@sanger.ac.uk and jamil.karon@sanger.ac.uk. The second looks like a typo, so I left PI email out.",
-    "No Google Scholar URL was found, so scholar_url is null.",
-    "PhD students are registered with the University of Cambridge. No start years are listed.",
-    "Member emails come from the individual Sanger profile pages, where they were behind obfuscated mailto links."
+    "The PI is still at the Wellcome Sanger Institute, so no move was found.",
+    "The Sanger Institute is a charity-funded independent research institute.",
+    "Member focus areas and years are not given on the group page. I did not open the individual profile pages.",
+    "The PI's profile says the group is recruiting, and the group page asks applicants to email the PI with a CV (kamil.jaron@sanger.ac.uk).",
+    "The group page lists a second contact, jamil.karon@sanger.ac.uk, for the reproductive-metadata database. This looks like a misspelling, so verify it before use."
    ],
    "sources": [
     {
@@ -43204,28 +43220,12 @@
      "url": "https://www.sanger.ac.uk/group/jaron-group/"
     },
     {
-     "title": "Aleksandra Bliznina",
-     "url": "https://www.sanger.ac.uk/person/bliznina-aleksandra/"
-    },
-    {
-     "title": "Sam Ebdon",
-     "url": "https://www.sanger.ac.uk/person/ebdon-sam/"
-    },
-    {
-     "title": "Julia Gries",
-     "url": "https://www.sanger.ac.uk/person/gries-julia/"
-    },
-    {
-     "title": "James McCulloch",
-     "url": "https://www.sanger.ac.uk/person/mcculloch-james/"
-    },
-    {
-     "title": "Jessica A Thomas Thorpe",
-     "url": "https://www.sanger.ac.uk/person/thomas-thorpe-jessica/"
+     "title": "Kamil Jaron - Sanger profile",
+     "url": "https://www.sanger.ac.uk/person/jaron-kamil/"
     }
    ],
    "broken_links": [],
-   "refreshed_at": "2026-12-08T13:21:43+00:00",
+   "refreshed_at": "2026-12-17T13:20:31+00:00",
    "error": null,
    "pi_profile": {
     "name": "Kamil S Jaron",
@@ -43235,18 +43235,18 @@
    },
    "members": [
     {
-     "name": "Aleksandra Bliznina",
+     "name": "Dr Aleksandra Bliznina",
      "role": "Postdoc",
      "year": null,
-     "focus": "Evolution and diversity of germline-restricted chromosomes (GRCs) in flies",
+     "focus": "Postdoctoral Fellow in the group. The page gives no research focus.",
      "email": null,
      "profile_url": "https://www.sanger.ac.uk/person/bliznina-aleksandra/"
     },
     {
-     "name": "Jessica A Thomas Thorpe",
+     "name": "Dr Jessica A Thomas Thorpe",
      "role": "Postdoc",
      "year": null,
-     "focus": "Genomics and phylogenomics of Isopoda (woodlice and relatives), including the origins of terrestrialisation. Janet Thornton Fellow, listed on her profile under the Blaxter Group and also on the Jaron Group core team page.",
+     "focus": "Janet Thornton Postdoctoral Fellow. The page gives no research focus.",
      "email": null,
      "profile_url": "https://www.sanger.ac.uk/person/thomas-thorpe-jessica/"
     },
@@ -43254,7 +43254,7 @@
      "name": "Sam Ebdon",
      "role": "Postdoc",
      "year": null,
-     "focus": "How natural selection shapes the sex chromosomes of globular springtails (Symphypleona)",
+     "focus": "Postdoctoral Fellow in the group. The page gives no research focus.",
      "email": null,
      "profile_url": "https://www.sanger.ac.uk/person/ebdon-sam/"
     },
@@ -43262,7 +43262,7 @@
      "name": "James McCulloch",
      "role": "PhD student",
      "year": null,
-     "focus": "Springtail population genomics and cryptic species, and chromosome evolution in holocentric sedges and related Poales",
+     "focus": "PhD student in the group. The page gives no research focus.",
      "email": null,
      "profile_url": "https://www.sanger.ac.uk/person/mcculloch-james/"
     },
@@ -43270,12 +43270,12 @@
      "name": "Julia Gries",
      "role": "PhD student",
      "year": null,
-     "focus": "Comparative and population genomics of Diptera, especially hoverflies (Syrphidae)",
+     "focus": "PhD student in the group. The page gives no research focus.",
      "email": null,
      "profile_url": "https://www.sanger.ac.uk/person/gries-julia/"
     }
    ],
-   "department": "Tree of Life programme",
+   "department": "Tree of Life Programme",
    "location": "Hinxton, Cambridgeshire, UK",
    "current_institution": "Wellcome Sanger Institute",
    "members_page": "https://www.sanger.ac.uk/group/jaron-group/"
@@ -43291,25 +43291,25 @@
    "department_hint": "Tree of Life",
    "id": "sanger-blaxter",
    "url": "https://www.sanger.ac.uk/group/blaxter-group/",
-   "focus": "The group studies how genomic novelty evolves and how opportunity and constraint shape present-day biodiversity. Its work includes genome assemblies across the tree of life, including the Darwin Tree of Life project for species of Britain and Ireland. Research topics include horizontal gene transfer and introgression, symbioses, chromosome structure evolution, and the genomics of meiofauna (tardigrades, nematodes) and extremophiles. The group also develops software for genome assembly, validation and analysis.",
+   "focus": "The group studies how genomic novelty evolves and how opportunity and constraint shape present-day biodiversity. It builds high-quality reference genome assemblies across the tree of life. Most of these are animals, with some plants, fungi, protists and bacterial symbionts. Topics include phylogenetics, horizontal gene transfer and introgression, symbiosis, chromosome structure evolution, and the genomics of meiofauna (tardigrades, nematodes) and extremophiles. The group also develops genome assembly and analysis software.",
    "topics": [
     "evolutionary genomics",
     "genome assembly",
-    "biodiversity genomics",
     "chromosome evolution",
     "horizontal gene transfer",
+    "symbiosis",
     "meiofauna / nematodes"
    ],
    "fit": {
-    "score": 2,
-    "reason": "The group offers strong genome assembly and bioinformatics tooling, which touches on the student's computational genomics and structural-variant interests, but it does no cancer, tumour sequencing, or single-cell/spatial omics work, and a UK role would need a visa."
+    "score": 1,
+    "reason": "The group does non-cancer evolutionary and biodiversity genomics. Its only overlap with the student's interests is general genome assembly and analysis methods. It has no cancer, somatic mutation, single-cell or spatial work, and it currently lists no PhD students."
    },
    "flags": [
-    "PI is still at the Wellcome Sanger Institute (he moved there from the University of Edinburgh earlier). A July 2026 Sanger blog post still describes him as head of the programme. No move found.",
-    "The group page lists NO current PhD students. Amjad Khalaf (PhD Student) is under 'Previous core team members'.",
-    "The group page has a core team of 9 people, and 6 of them are postdocs: Erna King, Julien Martinez (Senior Postdoctoral Fellow), Merce Montoliu Nerin, Lewis Stevens, Charlotte Wright, plus Jessica A Thomas Thorpe (Janet Thornton Postdoctoral Fellow). Maggie N Georgieva (Janet Thornton Fellow) may al",
-    "The page lists no email addresses.",
-    "Richard Challis (Senior Bioinformatician) and Witold Morek (Advanced Research Assistant) are staff, not postdocs."
+    "The PI is still at the Wellcome Sanger Institute. No move was found. The Sanger pages list the PI as Head of the Tree of Life Programme.",
+    "The group page lists NO current PhD students. Amjad Khalaf (PhD student) is listed under previous members.",
+    "The postdocs listed on the page are Maggie Georgieva (Janet Thornton Fellow), Erna King, Julien Martinez (Senior Postdoc), Merce Montoliu Nerin, Lewis Stevens, Jessica Thomas Thorpe (Janet Thornton Postdoc) and Charlotte Wright. I left them out of 'members' because the page gives no individual resea",
+    "Staff not included: Richard Challis (Senior Bioinformatician) and Witold Morek (Advanced Research Assistant).",
+    "I could not verify the PI's Google Scholar URL."
    ],
    "sources": [
     {
@@ -43317,26 +43317,26 @@
      "url": "https://www.sanger.ac.uk/group/blaxter-group/"
     },
     {
-     "title": "Professor Mark Blaxter - Sanger profile",
+     "title": "Professor Mark Blaxter",
      "url": "https://sanger.ac.uk/person/blaxter-mark"
     },
     {
-     "title": "Mark Blaxter on building the Tree of Life programme (Sanger blog, 2026)",
-     "url": "https://sangerinstitute.blog/2026/07/28/i-stand-on-the-shoulders-of-giants-mark-blaxter-on-being-a-bookworm-building-a-programme-from-scratch-and-his-love-of-small-wiggly-creatures/"
+     "title": "MPhil and PhD student supervisors",
+     "url": "https://www.sanger.ac.uk/about/study/mphil-and-phd-student-supervisors/"
     }
    ],
    "broken_links": [],
-   "refreshed_at": "2026-12-08T02:13:10+00:00",
+   "refreshed_at": "2026-12-17T13:18:32+00:00",
    "error": null,
    "pi_profile": {
     "name": "Mark Blaxter",
-    "title": "Professor; Head/Programme Lead of the Tree of Life Programme and Senior Group Leader",
+    "title": "Professor; Head of the Tree of Life Programme and Senior Group Leader",
     "profile_url": "https://sanger.ac.uk/person/blaxter-mark",
     "scholar_url": null
    },
    "members": [],
-   "department": "Tree of Life Programme",
-   "location": "Hinxton (Cambridge), United Kingdom",
+   "department": "Tree of Life Programme (Evolutionary Genomics)",
+   "location": "Hinxton, Cambridgeshire, UK",
    "current_institution": "Wellcome Sanger Institute",
    "members_page": "https://www.sanger.ac.uk/group/blaxter-group/"
   },
@@ -43351,34 +43351,50 @@
    "department_hint": null,
    "id": "sanger-garnett",
    "url": "https://www.sanger.ac.uk/group/garnett-group/",
-   "focus": "The group studies the genomics of cancer drug sensitivity. It runs high-throughput drug screens in cancer cell cultures to find genetic features that predict response. It uses genome-wide CRISPR-Cas9 screens to map synthetic-lethal dependencies and find new oncology drug targets. It also derives and characterises patient-derived cancer organoid models. It uses patient-derived tumour-immune co-cultures to study how tumour and immune cells interact. The group is closely tied to the Cancer Dependency Map and GDSC resources, and its computational work includes bioinformatics and software development.",
+   "focus": "The group runs high-throughput drug screens in cancer cell cultures to find the genetic features that predict drug response (GDSC). It also runs genome-wide CRISPR-Cas9 screens in cancer cell lines to find synthetic-lethal dependencies and new drug targets. Another strand develops and characterises cancer organoid models, including colorectal organoids. A fourth strand uses patient-derived tumour–immune co-cultures to study how tumour and immune cells interact. Computational work includes single-cell analysis and biomarker discovery.",
    "topics": [
-    "cancer pharmacogenomics",
+    "cancer drug sensitivity",
     "CRISPR screens",
     "synthetic lethality",
     "cancer organoids",
     "tumour-immune interactions",
-    "cancer dependency maps"
+    "single-cell genomics"
    ],
    "fit": {
     "score": 3,
-    "reason": "The group's work on cancer genomics, computational prediction of drug response and dependencies partly matches the student's interests, but it is mostly functional screening and wet-lab, with little focus on whole-genome sequencing, structural variants or single-cell/spatial omics. Visa needs for th"
+    "reason": "The group's focus is functional genomics (drug and CRISPR screens, organoids) with some single-cell and computational work, so it overlaps only partly with the student's interest in tumour WGS/transcriptome, structural variants and ML. The bioinformatics side does fit. UK visa needs reduce the fit s"
    },
    "flags": [
-    "No move found: the PI is still listed at the Wellcome Sanger Institute, but the page has no date, so this was not independently verified.",
-    "The members page gives no research focus or email for individual members. I did not open the individual profile pages, so member focus is unverified.",
-    "The page lists Principal Bioinformaticians Howard Lightfoot and Clare Pacini and Principal Software Developer Shriram Bhosle as staff. They are not students or postdocs, but they may be useful contacts for computational work.",
-    "No Google Scholar link was found on the group page.",
-    "A search snippet gave a partial, conflicting roster. The full page fetch is the more complete source."
+    "PI is still at the Wellcome Sanger Institute. No move was found.",
+    "The roster has 3 postdocs and 1 PhD student. The page also lists staff such as Principal Bioinformaticians Howard Lightfoot and Clare Pacini, who are not postdocs or students.",
+    "PhD student year is not listed on the page.",
+    "The page's date of last update is not shown.",
+    "The PI's Google Scholar URL was not verified."
    ],
    "sources": [
     {
      "title": "Garnett Group - Wellcome Sanger Institute",
      "url": "https://www.sanger.ac.uk/group/garnett-group/"
+    },
+    {
+     "title": "Olli Dufva profile",
+     "url": "https://www.sanger.ac.uk/person/dufva-olli/"
+    },
+    {
+     "title": "Prahalad Giridhar profile",
+     "url": "https://www.sanger.ac.uk/person/giridhar-prahalad/"
+    },
+    {
+     "title": "Carmen Herranz-Ors profile",
+     "url": "https://www.sanger.ac.uk/person/herranz-ors-carmen/"
+    },
+    {
+     "title": "Gabriele Picco profile",
+     "url": "https://www.sanger.ac.uk/person/picco-gabriele/"
     }
    ],
    "broken_links": [],
-   "refreshed_at": "2026-12-08T13:22:20+00:00",
+   "refreshed_at": "2026-12-17T13:20:59+00:00",
    "error": null,
    "pi_profile": {
     "name": "Mathew Garnett",
@@ -43391,7 +43407,7 @@
      "name": "Carmen Herranz-Ors",
      "role": "Postdoc",
      "year": null,
-     "focus": "Not described on the group page.",
+     "focus": "High-throughput drug screens on colorectal cancer organoids to find new single and combination therapies and biomarkers of response.",
      "email": null,
      "profile_url": "https://www.sanger.ac.uk/person/herranz-ors-carmen/"
     },
@@ -43399,7 +43415,7 @@
      "name": "Gabriele Picco",
      "role": "Postdoc",
      "year": null,
-     "focus": "Not described on the group page.",
+     "focus": "Uses genome editing and preclinical models to find genetic vulnerabilities in cancer cells and to study tumour–immune interactions.",
      "email": null,
      "profile_url": "https://www.sanger.ac.uk/person/picco-gabriele/"
     },
@@ -43407,7 +43423,7 @@
      "name": "Olli Dufva",
      "role": "Postdoc",
      "year": null,
-     "focus": "Not described on the group page (the group's tumour-immune co-culture work is the likely area, but this is not confirmed).",
+     "focus": "Genomic factors shaping anti-cancer immunity. Improves cellular immunotherapies using single-cell genomics, organoids and genetic engineering. Co-affiliated with the Teichmann Group.",
      "email": null,
      "profile_url": "https://www.sanger.ac.uk/person/dufva-olli/"
     },
@@ -43415,13 +43431,13 @@
      "name": "Prahalad Giridhar",
      "role": "PhD student",
      "year": null,
-     "focus": "Not described on the group page.",
+     "focus": "Quantifies the plastic potential of cells, using single-cell data from colorectal cancer organoids to link chromatin states to transcriptomic plasticity.",
      "email": null,
      "profile_url": "https://www.sanger.ac.uk/person/giridhar-prahalad/"
     }
    ],
-   "department": "Translational Cancer Genomics (Cancer, Ageing and Somatic Mutation programme not verified)",
-   "location": "Hinxton, Cambridgeshire, UK",
+   "department": "Translational Cancer Genomics",
+   "location": "Hinxton, Cambridge, UK",
    "current_institution": "Wellcome Sanger Institute",
    "members_page": "https://www.sanger.ac.uk/group/garnett-group/"
   },
@@ -43436,52 +43452,48 @@
    "department_hint": null,
    "id": "sanger-hurles",
    "url": "https://www.sanger.ac.uk/group/hurles-group/",
-   "focus": "The group studies the genetic causes and biological mechanisms of rare conditions caused by severely impaired development. It uses experimental models, especially cells, alongside large-scale exome and genome sequencing of families and cohorts. It also studies how DNA mutates across generations, including what influences the number and type of germline mutations. The group has a statistical genetics and analysis team that develops variant-calling and association methods, and it has historically contributed to the DDD study and DECIPHER.",
+   "focus": "The group studies the genetic causes and biological mechanisms of rare conditions caused by severely impaired development. It also studies how DNA mutates across generations. Its work draws on large-scale exome and genome sequencing of families with developmental disorders, together with statistical genetics and the DECIPHER data-sharing resource. Its central focus is germline and de novo variation, including structural variants. It does not study cancer.",
    "topics": [
-    "rare developmental disorders",
+    "developmental disorders",
     "de novo mutation",
-    "germline mutation rate",
+    "germline variation",
+    "structural variants",
     "statistical genetics",
-    "structural variation",
-    "functional genomics in cells"
+    "rare disease genomics"
    ],
    "fit": {
     "score": 2,
-    "reason": "The group shares the student's interest in structural variants, mutation analysis and computational genomics, but it works on germline and rare-disease genetics rather than cancer, tumour sequencing or single-cell and spatial omics, and it currently lists no postdocs or PhD students."
+    "reason": "The group shares structural-variant and mutation-analysis methods with the student's interests, but its work is germline and rare-disease genetics with no cancer, tumour, single-cell or spatial focus, and the UK role would need a visa."
    },
    "flags": [
-    "The group page lists no current postdocs or PhD students. The current core team is staff only: Malin Andersson, Petr Danecek, Sebastian Gerety, Joanna Kaplanis and Sarah Lindsay.",
-    "The postdocs and PhD students named on the page are all under 'Previous Core Team' and were excluded as alumni. They are Akawi, Almarri, Chundru, Gardner, Hackinger, Hatzikotoulas, He, Ibarra-Soria, Lord and Short.",
-    "The group has no dedicated people page. People are listed in an 'Our people' section on the group page. I did not open the Sanger staff directory (/people/people-directory/), so students or postdocs could be listed there but not on the group page.",
-    "Hurles is Director of the Sanger Institute, so he has heavy leadership duties. He is also listed as a possible MPhil/PhD supervisor on the Sanger supervisor page.",
-    "No PI move was found; Sanger is still his institution."
+    "Matthew Hurles is Director of the Wellcome Sanger Institute, so his role is institutional leadership as well as running the group. His institution is unchanged.",
+    "The group page lists no current postdocs or PhD students. Its current core team is only staff: a technical specialist, a statistical genetics analyst, and staff scientists (Malin Andersson, Petr Danecek, Sebastian Gerety, Joanna Kaplanis, Sarah Lindsay).",
+    "Postdocs and PhD students on the page (for example Kartik Chundru, Eugene Gardner, Jenny Lord, Mohamed Almarri, Patrick Short) are under 'Previous Core Team Members', so they are alumni and excluded.",
+    "The page may be incomplete, and current trainees might be listed elsewhere. Check the Sanger people directory or contact the group before reaching out.",
+    "I did not find or verify a Google Scholar URL, so it is null."
    ],
    "sources": [
     {
-     "title": "Hurles Group",
+     "title": "Hurles Group - Wellcome Sanger Institute",
      "url": "https://www.sanger.ac.uk/group/hurles-group/"
     },
     {
-     "title": "Professor Matthew Hurles, FMedSci, FRS",
-     "url": "https://sanger.ac.uk/person/hurles-matthew"
-    },
-    {
-     "title": "MPhil and PhD student supervisors",
-     "url": "https://sanger.ac.uk/about/study/mphil-and-phd-student-supervisors"
+     "title": "Matthew Hurles profile - Wellcome Sanger Institute",
+     "url": "https://www.sanger.ac.uk/person/hurles-matthew/"
     }
    ],
    "broken_links": [],
-   "refreshed_at": "2026-12-08T13:21:37+00:00",
+   "refreshed_at": "2026-12-17T13:20:32+00:00",
    "error": null,
    "pi_profile": {
     "name": "Matthew Hurles",
-    "title": "Professor, FMedSci, FRS; Director of the Wellcome Sanger Institute and Senior Group Leader",
-    "profile_url": "https://sanger.ac.uk/person/hurles-matthew",
+    "title": "Director of the Wellcome Sanger Institute and Senior Group Leader; Professor, FMedSci, FRS",
+    "profile_url": "https://www.sanger.ac.uk/person/hurles-matthew/",
     "scholar_url": null
    },
    "members": [],
-   "department": "Human Genetics / Genomic mutation and genetic disease research programme",
-   "location": "Hinxton (Cambridge), United Kingdom",
+   "department": "Human Genetics programme / Hurles Group",
+   "location": "Hinxton, Cambridge, UK",
    "current_institution": "Wellcome Sanger Institute",
    "members_page": "https://www.sanger.ac.uk/group/hurles-group/"
   },
@@ -43854,54 +43866,59 @@
    "group": null,
    "department_hint": null,
    "id": "sanger-croucher",
-   "url": "https://www.sanger.ac.uk/external_person/croucher-nicholas/",
-   "focus": "The group studies how bacterial pathogens evolve and spread in response to treatment, environmental change and host immunity. It works mainly on multi-strain populations of Streptococcus pneumoniae. Topics include antibiotic resistance, virulence and antigen variation. Methods combine laboratory molecular microbiology, bacterial population genomics and computational or mathematical modelling. The work aims to inform vaccines, diagnostics and public health interventions.",
+   "url": "https://profiles.imperial.ac.uk/n.croucher",
+   "focus": "The group studies how multi-strain bacterial populations evolve and spread, mainly Streptococcus pneumoniae. It examines how antibiotic resistance, virulence and antigen variation arise and move between strains, including through horizontal gene transfer. Methods combine laboratory microbiology, bacterial population genomic analysis and computational modelling. The aim is to inform vaccines, diagnostics and public health interventions. A recent job listing also involved global genomic epidemiology of Group B streptococcus.",
    "topics": [
-    "bacterial genomics",
-    "pneumococcus",
+    "bacterial population genomics",
+    "Streptococcus pneumoniae",
     "antimicrobial resistance",
-    "evolutionary epidemiology",
-    "population genomics",
-    "mathematical modelling"
+    "horizontal gene transfer",
+    "evolutionary modelling",
+    "vaccine impact"
    ],
    "fit": {
-    "score": 2,
-    "reason": "The group does computational genomics and modelling, which loosely matches the student's methods interests. It focuses on bacterial pathogen evolution, not cancer, tumour sequencing, structural or somatic variants, or single-cell and spatial omics."
+    "score": 1,
+    "reason": "The work is bacterial pathogen genomics and evolution, so it has almost no overlap with cancer genomics, structural variants or single-cell/spatial omics. Only the general computational genomics methods are shared."
    },
    "flags": [
-    "The PI's current institution is unresolved. The Sanger 'external_person' page lists him as Group Leader in Parasites and Microbes. The Imperial profile still lists him as Associate Professor in the School of Public Health and does not mention Sanger. The 'external_person' URL pattern may mean an ext",
-    "No lab website was found. Neither the Sanger nor the Imperial profile links to one.",
-    "No official people page with postdocs or PhD students was verified. The MRC Centre team page (t4awstest.cc.ic.ac.uk/mrc-global-infectious-disease-analysis/about-us/people/team-dr-nicholas-croucher) returned 403. A search snippet named Josh D'Aeth (Research Postgraduate) and Tamsin Dewé (role unknown",
-    "The Google Scholar URL was not verified. Both profiles give ORCID 0000-0001-6303-8768 instead."
+    "Listed Sanger affiliation looks outdated: the Sanger page is an external_person page, and his current post is at Imperial College London (confirm).",
+    "Members page returned HTTP 403 (main Imperial site and test-server copy), so no postdocs or PhD students could be verified.",
+    "Search snippets suggested the team page lists research postgraduates, research associates and a research software engineer, but no names were seen.",
+    "A postdoc job listing on the Gates-funded JUNO2 project (Group B streptococcus) may be out of date.",
+    "UK role: the student would likely need a visa."
    ],
    "sources": [
     {
-     "title": "Sanger profile: Croucher Nicholas",
+     "title": "Sanger external person page",
      "url": "https://www.sanger.ac.uk/external_person/croucher-nicholas/"
     },
     {
-     "title": "Imperial College profile: Dr Nicholas Croucher",
+     "title": "Imperial College profile",
      "url": "https://profiles.imperial.ac.uk/n.croucher"
     },
     {
-     "title": "Imperial people page: n.croucher",
+     "title": "Imperial people page",
      "url": "https://www.imperial.ac.uk/people/n.croucher"
+    },
+    {
+     "title": "Imperial MRC GIDA team page (not accessible)",
+     "url": "https://t4awstest.cc.ic.ac.uk/mrc-global-infectious-disease-analysis/about-us/people/team-dr-nicholas-croucher"
     }
    ],
    "broken_links": [],
-   "refreshed_at": "2026-12-08T02:14:45+00:00",
+   "refreshed_at": "2026-12-17T13:19:52+00:00",
    "error": null,
    "pi_profile": {
     "name": "Nicholas Croucher",
-    "title": "Associate Professor in Bacterial Genomics (Imperial profile). The Sanger page lists 'Group Leader'.",
+    "title": "Associate Professor in Bacterial Genomics",
     "profile_url": "https://profiles.imperial.ac.uk/n.croucher",
     "scholar_url": null
    },
    "members": [],
-   "department": "School of Public Health, Faculty of Medicine, and the MRC Centre for Global Infectious Disease Analysis (Imperial). The Sanger page lists the Parasites and Microbes programme.",
-   "location": "London, UK (Imperial). Hinxton, Cambridgeshire, UK if the Sanger listing is current.",
-   "current_institution": "Imperial College London (per the Imperial profile). Unresolved: the Sanger page may indicate a move or affiliation there.",
-   "members_page": null
+   "department": "School of Public Health, Faculty of Medicine; MRC Centre for Global Infectious Disease Analysis (Bacterial Evolutionary Epidemiology group)",
+   "location": "London, United Kingdom",
+   "current_institution": "Imperial College London",
+   "members_page": "https://t4awstest.cc.ic.ac.uk/mrc-global-infectious-disease-analysis/about-us/people/team-dr-nicholas-croucher"
   },
   {
    "name": "Thomson Group",
@@ -44134,30 +44151,34 @@
    "department_hint": null,
    "id": "sanger-bayraktar",
    "url": "https://www.sanger.ac.uk/group/bayraktar-group/",
-   "focus": "The group uses large-scale spatial transcriptomics, imaging and functional screens to study the diversity of human brain cells. One strand maps human tissues at single-cell resolution with automated histology and imaging pipelines. A second maps neuronal and glial subtypes in the developing and adult human cerebral cortex, including pathways involved in neurodevelopmental disorders such as autism. A third runs large-scale screens of astrocyte function in synapse development. Newer work includes optical pooled screens and spatial/single-nucleus studies of neurodegeneration, and the group is linked to the GBM-space glioblastoma spatial atlas.",
+   "focus": "The group explores the cellular diversity of the human brain using large-scale spatial transcriptomics, imaging and functional screens. They aim to build single-cell 3D maps of human organs and to study the specialised functions of brain cell types. They study neural cell diversity in the cerebral cortex, including glial cells. They also study neurodevelopmental disorders such as autism spectrum disorder, and neurodegenerative disease using single-nucleus and spatial genomics. The group helped set up in situ sequencing and spatial platforms at Sanger.",
    "topics": [
     "spatial transcriptomics",
-    "human brain cell atlas",
-    "astrocytes and synapses",
+    "human brain cell types",
+    "single-cell / single-nucleus genomics",
+    "glia",
     "neurodevelopmental disorders",
-    "optical pooled screens",
-    "glioblastoma spatial atlas"
+    "functional screens"
    ],
    "fit": {
     "score": 2,
-    "reason": "The group's spatial and single-cell omics and computational mapping methods overlap with the student's interests, but the focus is neuroscience, with no tumour WGS or structural variant work. The only cancer link is the GBM-space glioblastoma collaboration, and a UK role may need a visa."
+    "reason": "The group's single-cell and spatial omics methods overlap with the student's interest in single-cell and spatial omics, but the work is on brain and neurodevelopment, not cancer genomics, structural variants or somatic mutation, and a UK role may need a visa."
    },
    "flags": [
-    "No current postdocs are listed on the group page. Former postdocs Yeliz Demirci, Ben Woodhams and Qianqian Zhang appear under previous team members. One search snippet showed Zhang in the core team, but the fetched page lists them as previous.",
-    "The group page links an old UCSF profile for the PI (profiles.ucsf.edu/omer.bayraktar). Sanger is the current listed institution and no move was found.",
-    "Staff such as Jimmy Lee (Senior Data Scientist), Tong Li (Senior Software Developer) and Fani Memi are excluded as staff, not students or postdocs. They may still be useful computational contacts.",
-    "Emails for Gould and Perez came from the mailto links on their Sanger profile pages.",
-    "The page does not give student years except for Kwa."
+    "No current postdocs are listed on the group page. Past postdocs are listed under previous team members.",
+    "The PI's institution is confirmed as Wellcome Sanger Institute, and I found no move. The group page also links to a UCSF profile for the PI, which is probably a past or affiliate link. I did not check it.",
+    "Jing Eugene Kwa's profile says they started in 2019, so they may be near the end of their PhD, even though the group page still lists them as current.",
+    "The PI's Google Scholar URL was not verified, so it is null.",
+    "The lab has many staff scientists and other staff, but they were excluded as not postdocs or PhD students. Mathieu Perez is listed as an MD-PhD candidate on the group page but was not verified as a PhD student, so he is excluded."
    ],
    "sources": [
     {
      "title": "Bayraktar Group - Wellcome Sanger Institute",
      "url": "https://www.sanger.ac.uk/group/bayraktar-group/"
+    },
+    {
+     "title": "Dr Omer Bayraktar",
+     "url": "https://www.sanger.ac.uk/person/bayraktar-omer/"
     },
     {
      "title": "Oliver Gould profile",
@@ -44168,51 +44189,39 @@
      "url": "https://www.sanger.ac.uk/external_person/kwa-jing-eugene/"
     },
     {
-     "title": "Mathieu Perez profile",
-     "url": "https://www.sanger.ac.uk/person/perez-mathieu/"
-    },
-    {
-     "title": "Google Scholar - Omer Bayraktar",
-     "url": "https://scholar.google.com/citations?user=FXGhG_kAAAAJ&hl=en"
+     "title": "High Throughput Spatial Genomics",
+     "url": "https://sanger.ac.uk/group/high-throughput-spatial-genomics"
     }
    ],
    "broken_links": [],
-   "refreshed_at": "2026-12-08T02:13:56+00:00",
+   "refreshed_at": "2026-12-17T13:19:11+00:00",
    "error": null,
    "pi_profile": {
     "name": "Omer Bayraktar",
-    "title": "Group Leader, Cellular Genomics programme",
+    "title": "Group Leader (Cellular Genomics programme)",
     "profile_url": "https://www.sanger.ac.uk/person/bayraktar-omer/",
-    "scholar_url": "https://scholar.google.com/citations?user=FXGhG_kAAAAJ&hl=en"
+    "scholar_url": null
    },
    "members": [
     {
      "name": "Jing Eugene Kwa",
      "role": "PhD student",
-     "year": "Began PhD at Sanger in 2019, so likely a",
-     "focus": "Single-nucleus transcriptomics and spatial genomics of neurodegenerative disease, especially vulnerable cortical cell populations, their circuits and cell-cell interactions.",
+     "year": "Started 2019 per profile (so likely late",
+     "focus": "Neurodegenerative disease using single-nucleus transcriptomics and spatial genomics. Interests include selectively vulnerable cortical cell populations, their circuits, and disease-specific cell-cell interactions.",
      "email": null,
      "profile_url": "https://www.sanger.ac.uk/external_person/kwa-jing-eugene/"
-    },
-    {
-     "name": "Mathieu Perez",
-     "role": "PhD student",
-     "year": null,
-     "focus": "MD-PhD candidate. Uses biophysical measurements, genetic perturbation, high-throughput imaging and single-cell/spatial omics to build optical pooled screens for selectively vulnerable neuronal subpopulations in neurodegeneration.",
-     "email": null,
-     "profile_url": "https://www.sanger.ac.uk/person/perez-mathieu/"
     },
     {
      "name": "Oliver Gould",
      "role": "PhD student",
      "year": null,
-     "focus": "PhD student in the Bayraktar Group; the profile page does not describe a specific project.",
+     "focus": "Cellular Genomics programme PhD student in the Bayraktar Group. The page gives no specific project.",
      "email": null,
      "profile_url": "https://www.sanger.ac.uk/person/gould-oliver/"
     }
    ],
-   "department": "Cellular Genomics programme",
-   "location": "Hinxton, Cambridge, UK",
+   "department": "Cellular Genomics programme; also leads the Sanger/EBI High-Throughput Spatial Genomics initiative",
+   "location": "Hinxton, Cambridgeshire, UK",
    "current_institution": "Wellcome Sanger Institute",
    "members_page": "https://www.sanger.ac.uk/group/bayraktar-group/"
   },
@@ -44227,25 +44236,25 @@
    "department_hint": null,
    "id": "sanger-jones",
    "url": "https://www.sanger.ac.uk/group/jones-group/",
-   "focus": "The group studies how mutations change normal cell behaviour during ageing and the earliest stages of cancer. Most of the work is on normal human skin epidermis and the oesophageal lining. It has three main areas. The first is the mutations that accumulate in normal tissues. The second is the competitive fitness of mutant cells, which decides which clones expand. The third is the earliest stages of tumour development. Methods listed on the page are deep sequencing of normal tissue and clonal analysis. I did not verify specific methods beyond that.",
+   "focus": "The group studies how somatic mutations change normal cell behaviour during ageing and in the earliest stages of cancer. Most of the work is on normal skin epidermis and the oesophageal lining. It looks at how mutations in normal tissue vary with age and lifestyle, and how mutant clones compete and expand. It also asks how tumours first emerge and how mutant cells might be targeted or removed. The methods are deep targeted sequencing of normal human tissue, 3D culture, gene editing, live imaging, single-cell analysis and quantitative modelling.",
    "topics": [
     "somatic mutation in normal tissue",
-    "clonal competition",
-    "pre-cancer / early tumourigenesis",
-    "skin epidermis",
-    "oesophagus",
-    "ageing"
+    "clonal evolution",
+    "pre-cancer",
+    "oesophagus and skin epithelium",
+    "ageing",
+    "quantitative modelling"
    ],
    "fit": {
     "score": 3,
-    "reason": "The group's work on somatic mutation and clonal selection overlaps with the student's somatic mutation and cancer genomics interests. It centres on normal tissue and experimental biology, with little visible focus on structural variants, ML methods, or single-cell and spatial cancer omics, and no cu"
+    "reason": "Somatic mutation analysis and sequencing of early cancer overlap with the student's interests, but the focus is normal-tissue clonal dynamics rather than tumour WGS, structural variants or ML methods, and no current trainees are listed."
    },
    "flags": [
-    "No current postdocs or PhD students are listed on the group page. It lists only Phil Jones, Joanna Fowler (Staff Scientist) and Dr Roshan Sood (Principal Bioinformatician). The staff are excluded as non-trainees.",
-    "Dr Ujjwal Banerjee (Postdoctoral Fellow) is listed under previous core team members, so is an alumnus.",
-    "The Sanger PhD supervisor list says Phil Jones will consider applications from prospective PhD students.",
-    "The page gives no email addresses.",
-    "No move was found. The PI is still at the Sanger Institute with a joint Cambridge appointment."
+    "The Sanger group page lists no current postdocs or PhD students. It lists only Joanna Fowler (Staff Scientist) and Roshan Sood (Principal Bioinformatician), who are staff and are excluded. The page does not say when it was last updated.",
+    "The PI has not moved. They remain at Sanger and also hold a Cambridge professorship and a consultant role at Addenbrooke's Hospital.",
+    "No Google Scholar URL was verified.",
+    "Staff and trainees may be listed elsewhere, such as the Cambridge Stem Cell Institute or the Sanger people directory. I did not check these.",
+    "The student would likely need a UK visa, and a placement would probably go through a Sanger or Cambridge program."
    ],
    "sources": [
     {
@@ -44253,27 +44262,27 @@
      "url": "https://www.sanger.ac.uk/group/jones-group/"
     },
     {
-     "title": "MPhil and PhD student supervisors, Sanger",
-     "url": "https://www.sanger.ac.uk/about/study/mphil-and-phd-student-supervisors/"
+     "title": "Dr Phil Jones, Cambridge Stem Cell Institute",
+     "url": "https://www.stemcells.cam.ac.uk/node/238"
     },
     {
-     "title": "Somatic Genomics programme, Sanger",
-     "url": "https://www.sanger.ac.uk/programme/somatic-genomics/"
+     "title": "Mutant cells colonise our tissues over our lifetime, Sanger news",
+     "url": "https://www.sanger.ac.uk/news/view/mutant-cells-colonise-our-tissues-over-our-lifetime"
     }
    ],
    "broken_links": [],
-   "refreshed_at": "2026-12-08T02:15:13+00:00",
+   "refreshed_at": "2026-12-17T13:20:12+00:00",
    "error": null,
    "pi_profile": {
     "name": "Phil H Jones",
-    "title": "Senior Group Leader, Wellcome Sanger Institute; Professor of Cancer Development, University of Cambridge (joint appointment, Department of Oncology)",
+    "title": "Senior Group Leader, Wellcome Sanger Institute; Professor of Cancer Development, University of Cambridge",
     "profile_url": "https://www.sanger.ac.uk/person/jones-phil-201912/",
     "scholar_url": null
    },
    "members": [],
-   "department": "Somatic Genomics programme (pre-cancer research); Department of Oncology, University of Cambridge",
-   "location": "Hinxton, Cambridge, UK",
-   "current_institution": "Wellcome Sanger Institute (joint appointment with the University of Cambridge)",
+   "department": "Somatic Genomics programme (Sanger); Cambridge Stem Cell Institute / University of Cambridge",
+   "location": "Hinxton / Cambridge, UK",
+   "current_institution": "Wellcome Sanger Institute (with a University of Cambridge professorship)",
    "members_page": "https://www.sanger.ac.uk/group/jones-group/"
   },
   {
@@ -44424,46 +44433,46 @@
    "department_hint": "Associate Faculty",
    "id": "sanger-durbin",
    "url": "https://www.sanger.ac.uk/group/durbin-group/",
-   "focus": "The group develops computational, statistical and mathematical methods to analyse whole-genome sequence data for genetics and evolution. Its main areas are human population history (modern and ancient genomes, inferring bottlenecks and admixture), adaptive speciation in Lake Malawi cichlid fishes, and long-read vertebrate reference genomes. The reference-genome work is done through the Vertebrate Genomes Project and Darwin Tree of Life. The group also builds software and data structures for large genomic datasets, including the vg graph-genome and pangenome tools.",
+   "focus": "The group develops computational, statistical and modelling methods for genetics and genomics. Current work covers high-quality reference genome assembly (Darwin Tree of Life, Vertebrate Genomes Project), including long-read genomes for fish and amphibians. Other projects are the evolution of Antarctic notothenioid fish, adaptive speciation and introgression in Lake Malawi cichlids, and human population history inferred from modern and ancient DNA. They also build data structures and software for large-scale genomic data, such as Burrows-Wheeler Transform methods and the vg variation-graph package for graph-based pangenome references.",
    "topics": [
-    "pangenome / graph genomes",
-    "long-read genome assembly",
+    "reference genome assembly",
+    "pangenome / variation graphs",
     "population genomics",
     "ancient DNA",
-    "cichlid evolution",
-    "computational methods"
+    "cichlid and fish evolution",
+    "genomic software"
    ],
    "fit": {
     "score": 2,
-    "reason": "The group's strengths in genome assembly, graph pangenomes and variant-calling methods are loosely relevant to structural-variant methods. It does no cancer, tumour, single-cell or spatial work, and it would mean a UK move that may need a visa."
+    "reason": "The group has strong computational genomics methods, including graph genomes and assembly with relevance to structural variants, but its work is evolutionary and population genomics with no focus on cancer, somatic mutation, single-cell or spatial omics."
    },
    "flags": [
-    "The PI's main appointment is at the University of Cambridge (Al Kindi Professor of Genetics since 2017). The Sanger Institute role is Associate Faculty only, so the 'independent research institute' listing is secondary.",
-    "The Sanger group page is outdated. It names project people (Bista, Heaton, Linderoth, Denise, Martiniano, Klarqvist, Dawson) without roles, and it appears to be a legacy roster.",
-    "The current roster comes from the Cambridge Genetics members page. It lists 'Postgraduate Student' without confirming PhD status, and gives no years or research focus.",
-    "The profile URLs on the Cambridge members page were given as relative links. I inferred the full URLs from the site's other links and did not open each one.",
-    "No individual emails are published. The PI's email is given as 'rd109 at cam.ac.uk' on the group page. Dr Yucheng Wang (Assistant Research Professor) was excluded because that is not a postdoc role."
+    "The Sanger page lists Durbin only as Associate Faculty. He has been Al Kindi Professor of Genetics at Cambridge since 2017, so his primary base is Cambridge, not Sanger.",
+    "The Sanger group page has no current postdoc or student roster. It names a few people in project text (e.g. Iliana Bista, Haynes Heaton, Tyler Linderoth, Hubert Denise) without roles. I used the Cambridge Department of Genetics members page for the roster.",
+    "The Cambridge page lists 'Postgraduate Student', so I could not confirm that each is a PhD student rather than MPhil. Dates and years are not given.",
+    "Individual research foci are not published, so member focus fields are placeholders.",
+    "The Cambridge page gives Durbin's email as rd109 at cam.ac.uk, and no member emails are published."
    ],
    "sources": [
     {
-     "title": "Durbin Group - Wellcome Sanger Institute",
+     "title": "Durbin Group, Wellcome Sanger Institute",
      "url": "https://www.sanger.ac.uk/group/durbin-group/"
     },
     {
-     "title": "Professor Richard Durbin - Dept of Genetics, Cambridge",
-     "url": "https://www.gen.cam.ac.uk/people/richard-durbin"
-    },
-    {
-     "title": "Durbin group - Dept of Genetics, Cambridge",
+     "title": "Durbin group, Cambridge Department of Genetics",
      "url": "https://www.gen.cam.ac.uk/research-groups/research-groups/durbin"
     },
     {
-     "title": "Durbin group members",
+     "title": "Durbin group members, Cambridge Department of Genetics",
      "url": "https://www.gen.cam.ac.uk/durbin-group-members"
+    },
+    {
+     "title": "Professor Richard Durbin, Cambridge Department of Genetics",
+     "url": "https://www.gen.cam.ac.uk/people/richard-durbin"
     }
    ],
    "broken_links": [],
-   "refreshed_at": "2026-12-08T13:22:02+00:00",
+   "refreshed_at": "2026-12-17T13:21:18+00:00",
    "error": null,
    "pi_profile": {
     "name": "Richard Durbin",
@@ -44476,7 +44485,7 @@
      "name": "Bianca De Sanctis",
      "role": "Postdoc",
      "year": null,
-     "focus": "Not stated on the members page",
+     "focus": "Not listed on the members page",
      "email": null,
      "profile_url": "https://www.gen.cam.ac.uk/staff/bianca-de-sanctis"
     },
@@ -44484,7 +44493,7 @@
      "name": "Chai Hao Chiu",
      "role": "Postdoc",
      "year": null,
-     "focus": "Not stated on the members page",
+     "focus": "Not listed on the members page",
      "email": null,
      "profile_url": "https://www.gen.cam.ac.uk/people/chai-hao-chiu"
     },
@@ -44492,7 +44501,7 @@
      "name": "Chenxi Zhou",
      "role": "Postdoc",
      "year": null,
-     "focus": "Not stated on the members page",
+     "focus": "Not listed on the members page",
      "email": null,
      "profile_url": "https://www.gen.cam.ac.uk/people/chenxi-zhou"
     },
@@ -44500,7 +44509,7 @@
      "name": "Lucas Braga",
      "role": "Postdoc",
      "year": null,
-     "focus": "Not stated on the members page",
+     "focus": "Not listed on the members page",
      "email": null,
      "profile_url": "https://www.gen.cam.ac.uk/staff/lucas-braga"
     },
@@ -44508,7 +44517,7 @@
      "name": "Zhe Xue",
      "role": "Postdoc",
      "year": null,
-     "focus": "Not stated on the members page",
+     "focus": "Not listed on the members page",
      "email": null,
      "profile_url": "https://www.gen.cam.ac.uk/people/zhe-xue"
     },
@@ -44516,7 +44525,7 @@
      "name": "Abdul Khan",
      "role": "PhD student",
      "year": null,
-     "focus": "Not stated on the members page",
+     "focus": "Not listed (listed as Postgraduate Student)",
      "email": null,
      "profile_url": "https://www.gen.cam.ac.uk/people/abdul-khan"
     },
@@ -44524,7 +44533,7 @@
      "name": "Amanda Gardiner",
      "role": "PhD student",
      "year": null,
-     "focus": "Not stated on the members page",
+     "focus": "Not listed (listed as Postgraduate Student)",
      "email": null,
      "profile_url": "https://www.gen.cam.ac.uk/people/amanda-gardiner"
     },
@@ -44532,7 +44541,7 @@
      "name": "Ashwin Sivakumar",
      "role": "PhD student",
      "year": null,
-     "focus": "Not stated on the members page",
+     "focus": "Not listed (listed as Postgraduate Student)",
      "email": null,
      "profile_url": "https://www.gen.cam.ac.uk/people/ashwin-sivakumar"
     },
@@ -44540,7 +44549,7 @@
      "name": "Dana Bao",
      "role": "PhD student",
      "year": null,
-     "focus": "Not stated on the members page",
+     "focus": "Not listed (listed as Postgraduate Student)",
      "email": null,
      "profile_url": "https://www.gen.cam.ac.uk/people/dana-bao"
     },
@@ -44548,7 +44557,7 @@
      "name": "Hari Lakshmidevi",
      "role": "PhD student",
      "year": null,
-     "focus": "Not stated on the members page; also listed as a Research Assistant",
+     "focus": "Not listed (listed as Research Assistant and Postgraduate Student)",
      "email": null,
      "profile_url": "https://www.gen.cam.ac.uk/people/hari-lakshmidevi"
     },
@@ -44556,7 +44565,7 @@
      "name": "Lara Ozkan",
      "role": "PhD student",
      "year": null,
-     "focus": "Not stated on the members page",
+     "focus": "Not listed (listed as Postgraduate Student)",
      "email": null,
      "profile_url": "https://www.gen.cam.ac.uk/people/lara-ozkan"
     },
@@ -44564,7 +44573,7 @@
      "name": "Sing Wei Lim",
      "role": "PhD student",
      "year": null,
-     "focus": "Not stated on the members page",
+     "focus": "Not listed (listed as Postgraduate Student)",
      "email": null,
      "profile_url": "https://www.gen.cam.ac.uk/people/sing-wei-lim"
     },
@@ -44572,7 +44581,7 @@
      "name": "Xiaolan Sun",
      "role": "PhD student",
      "year": null,
-     "focus": "Not stated on the members page",
+     "focus": "Not listed (listed as Postgraduate Student)",
      "email": null,
      "profile_url": "https://www.gen.cam.ac.uk/people/xiaolan-sun"
     },
@@ -44580,12 +44589,12 @@
      "name": "Zihao Huang",
      "role": "PhD student",
      "year": null,
-     "focus": "Not stated on the members page",
+     "focus": "Not listed (listed as Postgraduate Student)",
      "email": null,
      "profile_url": "https://www.gen.cam.ac.uk/people/zihao-huang"
     }
    ],
-   "department": "Department of Genetics, University of Cambridge; Computational Genomics at the Sanger Institute",
+   "department": "Department of Genetics, University of Cambridge; Sanger Institute Associate Faculty (computational genomics)",
    "location": "Cambridge, UK",
    "current_institution": "University of Cambridge (primary); Wellcome Sanger Institute (Associate Faculty)",
    "members_page": "https://www.gen.cam.ac.uk/durbin-group-members"
@@ -44674,24 +44683,25 @@
    "department_hint": null,
    "id": "sanger-behjati",
    "url": "https://www.sanger.ac.uk/group/behjati-group/",
-   "focus": "The group studies cancer genomics and single-cell transcriptomics, mainly in childhood cancers. They work to identify the cell of origin of cancers. They also study how normal human development relates to disease. The group is led by a paediatric clinician-scientist. Their methods combine tumour sequencing with single-cell transcriptomic reference data. The group page gives no further detail on methods.",
+   "focus": "The group studies the origin and identity of cancer cells, mainly in childhood cancers. It combines somatic genomics, bulk and single-cell transcriptomics, and mathematical modelling. Its work falls into three areas: reconstructing a cancer's cell of origin from somatic mutations, matching tumour transcriptomes to normal tissue, and finding clinically relevant features in disease transcriptomes.",
    "topics": [
-    "paediatric cancer genomics",
-    "single-cell transcriptomics",
+    "childhood cancer",
     "cell of origin",
-    "human development and disease",
-    "somatic genomics"
+    "somatic mutations",
+    "single-cell transcriptomics",
+    "tumour transcriptomics",
+    "mathematical modelling"
    ],
    "fit": {
     "score": 4,
-    "reason": "Strong overlap with cancer genomics, tumour sequencing and single-cell/transcriptome analysis, but I could not verify structural-variant or machine-learning work, the focus is on childhood cancers, and a UK visa would likely be needed."
+    "reason": "The group's work on somatic mutations, tumour genomics and transcriptomics, and single-cell methods matches the student's cancer genomics interests. It is a UK lab focused on paediatric cancer, it lists no current PhD students, and its structural-variant and machine-learning content is unconfirmed."
    },
    "flags": [
-    "PI has not moved. They are still at the Wellcome Sanger Institute.",
-    "The group page lists no current PhD students. Thomas RW Oliver is the only PhD student listed, under previous members. Applicants are directed to the Sanger PhD Programme.",
-    "I did not open the individual profile pages, so postdoc research foci are unverified.",
-    "The group page lists no emails.",
-    "Other people on the page are not postdocs or PhD students: Conor Parks (Scientific Manager) and Sarah Farndon (Clinical Masters' student)."
+    "No current PhD students are listed on the group page. Thomas RW Oliver is listed as a previous PhD student.",
+    "The group page does not state individual research focus for members, and no emails are published, so these are left null.",
+    "Staff and others are excluded from the member list: Conor Parks (Scientific Manager) and Sarah Farndon (Clinical Masters' student).",
+    "Previous members include Nathaniel Anderson, Martin Del Castillo Velasco Herrera, Thomas RW Oliver and Tarryn Porter.",
+    "The page was fetched and summarised, not read in full, so the roster could not be checked against a page update date."
    ],
    "sources": [
     {
@@ -44699,20 +44709,16 @@
      "url": "https://www.sanger.ac.uk/group/behjati-group/"
     },
     {
-     "title": "MPhil and PhD student supervisors - Sanger",
-     "url": "https://sanger.ac.uk/about/study/mphil-and-phd-student-supervisors"
-    },
-    {
-     "title": "Professor Sam Behjati FMedSci - Academy of Medical Sciences",
-     "url": "https://acmedsci.ac.uk/fellows-and-community/fellows-directory/sam-behjati"
+     "title": "Sam Behjati - Sanger profile",
+     "url": "https://www.sanger.ac.uk/person/behjati-sam/"
     }
    ],
    "broken_links": [],
-   "refreshed_at": "2026-12-08T02:13:32+00:00",
+   "refreshed_at": "2026-12-17T13:18:49+00:00",
    "error": null,
    "pi_profile": {
     "name": "Sam Behjati",
-    "title": "Group Leader and Wellcome Senior Research Fellow (paediatrician scientist); Professor",
+    "title": "Group Leader and Wellcome Senior Research Fellow; paediatrician scientist",
     "profile_url": "https://www.sanger.ac.uk/person/behjati-sam/",
     "scholar_url": null
    },
@@ -44721,7 +44727,7 @@
      "name": "Anna Wenger",
      "role": "Postdoc",
      "year": null,
-     "focus": "Postdoctoral Fellow in the group; the team page does not state a specific project.",
+     "focus": "Individual focus not stated on the group page; the group works on childhood cancer genomics and transcriptomics.",
      "email": null,
      "profile_url": "https://www.sanger.ac.uk/person/wenger-anna/"
     },
@@ -44729,7 +44735,7 @@
      "name": "Holly J. Whitfield",
      "role": "Postdoc",
      "year": null,
-     "focus": "Postdoctoral Fellow in the group; the team page does not state a specific project.",
+     "focus": "Individual focus not stated on the group page; the group works on childhood cancer genomics and transcriptomics.",
      "email": null,
      "profile_url": "https://www.sanger.ac.uk/person/whitfield-holly/"
     },
@@ -44737,13 +44743,13 @@
      "name": "Natalie Andersson",
      "role": "Postdoc",
      "year": null,
-     "focus": "Postdoctoral Fellow in the group; the team page does not state a specific project.",
+     "focus": "Individual focus not stated on the group page; the group works on childhood cancer genomics and transcriptomics.",
      "email": null,
      "profile_url": "https://www.sanger.ac.uk/person/andersson-natalie/"
     }
    ],
-   "department": "Cellular Genomics and Somatic Genomics programmes",
-   "location": "Hinxton, Cambridgeshire, UK",
+   "department": "Cellular Genetics and Cancer programmes",
+   "location": "Hinxton, Cambridge, UK",
    "current_institution": "Wellcome Sanger Institute",
    "members_page": "https://www.sanger.ac.uk/group/behjati-group/"
   },
@@ -44758,42 +44764,38 @@
    "department_hint": null,
    "id": "sanger-lawley",
    "url": "https://www.sanger.ac.uk/group/lawley-lab/",
-   "focus": "The lab studies how gut bacteria and viruses interact with their human hosts in health and disease. This includes microbiome assembly and how it supports child growth, development, and immune, metabolic and cognitive maturation. It looks at both Westernised and low- and middle-income country populations. Other topics are colonisation resistance against pathogens, symbiosis, and the virome and resistome. The work relies on large-scale culturing of gut isolates and genome sequencing and analysis of microbial communities. The PI is also co-founder and CSO of Microbiotica.",
+   "focus": "The lab studies how microbes on mucosal surfaces (gut, nasopharynx, urogenital tract) interact with their human host in health and disease. A major theme is early-life host-microbiota interactions. These include microbiome assembly, pathogen colonisation resistance, and links to immune, metabolic and cognitive development. The lab also studies the virome and resistome, with a focus on infants in Westernised countries and in low- and middle-income countries. The aim is to treat diseases linked to imbalanced microbial communities.",
    "topics": [
     "gut microbiome",
-    "host-microbe interactions",
-    "virome",
-    "resistome",
-    "pathogen colonisation resistance",
-    "child development"
+    "early-life microbiota",
+    "colonisation resistance",
+    "virome and resistome",
+    "microbial genomics",
+    "infant health in LMICs"
    ],
    "fit": {
     "score": 1,
-    "reason": "The lab works on microbiome and host-microbe genomics, with no focus on cancer genomics, structural variants, or single-cell and spatial omics. The only overlap is general computational genomics. The student would also likely need a UK visa."
+    "reason": "The lab works on microbiome and host-microbe genomics, with no cancer genomics, structural variant or somatic mutation, or single-cell/spatial cancer focus. The only overlap is generic computational genomics, and the UK location would probably need a visa."
    },
    "flags": [
-    "I did not find a PI move. The Sanger profile still lists Lawley as Group Leader there.",
-    "I did not open the individual profile pages, so member research focuses and emails are unverified.",
-    "Andre Mu's ESPOD Research Fellow title may not count as a postdoc.",
-    "I did not find a Google Scholar URL.",
-    "Yan Shao (Senior Staff Scientist), Mark Stares (Technical Specialist) and Xiaoman Wang (Staff Scientist) are staff and are excluded."
+    "PI is still at the Wellcome Sanger Institute. No move was found. The PI is also co-founder and CSO of Microbiotica.",
+    "The lab has no separate people page. Members come from the 'Core team' section of the main lab page.",
+    "Member research focuses and emails are not published on the lab page. I did not open the individual profile pages.",
+    "Andre Mu is a Research Fellow (ESPOD), not a postdoc by title, so his role is inferred.",
+    "A search snippet suggested that Blessing Anonye (PhD) and Julia Maryam Arasteh (postdoc) are under 'Previous core team members', so I excluded them."
    ],
    "sources": [
     {
-     "title": "Lawley Lab - Wellcome Sanger Institute",
+     "title": "Lawley Lab, Wellcome Sanger Institute",
      "url": "https://www.sanger.ac.uk/group/lawley-lab/"
     },
     {
-     "title": "Dr Trevor Lawley - Sanger",
+     "title": "Trevor Lawley profile, Sanger",
      "url": "https://www.sanger.ac.uk/person/lawley-trevor/"
-    },
-    {
-     "title": "MPhil and PhD student supervisors - Sanger",
-     "url": "https://sanger.ac.uk/about/study/mphil-and-phd-student-supervisors"
     }
    ],
    "broken_links": [],
-   "refreshed_at": "2026-12-08T13:22:21+00:00",
+   "refreshed_at": "2026-12-17T13:21:12+00:00",
    "error": null,
    "pi_profile": {
     "name": "Trevor Lawley",
@@ -44806,7 +44808,7 @@
      "name": "Andre Mu",
      "role": "Postdoc",
      "year": null,
-     "focus": "Not stated on the lab page (Research Fellow, ESPOD). This role is probably postdoc-level, but I did not confirm it.",
+     "focus": "Not stated on the lab page. Listed as Research Fellow (ESPOD), so counted as postdoc-level.",
      "email": null,
      "profile_url": "https://www.sanger.ac.uk/person/mu-andre/"
     },
@@ -44835,8 +44837,8 @@
      "profile_url": "https://www.sanger.ac.uk/person/gichuki-bonface/"
     }
    ],
-   "department": "Parasites and Microbes programme (Faculty group)",
-   "location": "Hinxton, Cambridge, UK",
+   "department": "Parasites and Microbes programme",
+   "location": "Hinxton, Cambridgeshire, UK",
    "current_institution": "Wellcome Sanger Institute",
    "members_page": "https://www.sanger.ac.uk/group/lawley-lab/"
   },
