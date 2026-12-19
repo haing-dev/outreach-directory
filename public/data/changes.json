@@ -2,9 +2,981 @@
  "weeks": [
   {
    "week": "2026-12-19",
-   "generated_at": "2026-12-19T06:26:28+00:00",
+   "generated_at": "2026-12-19T22:19:42+00:00",
    "checked": 30,
    "items": [
+    {
+     "type": "flag",
+     "entry_id": "mit-shalek",
+     "entry_name": "Shalek Lab",
+     "text": "Could not verify the member roster: shaleklab.com returned a bot-check loading page and the IMES profile timed out."
+    },
+    {
+     "type": "flag",
+     "entry_id": "mit-shalek",
+     "entry_name": "Shalek Lab",
+     "text": "An unverified Ragon staging page (https://ragonstaging.partners.org/shalek) lists many postdocs and students, but it is undated, so check names against the live lab site before use."
+    },
+    {
+     "type": "flag",
+     "entry_id": "mit-shalek",
+     "entry_name": "Shalek Lab",
+     "text": "The ragoninstitute.org/shalek roster is dated 2020 and is stale."
+    },
+    {
+     "type": "flag",
+     "entry_id": "mit-shalek",
+     "entry_name": "Shalek Lab",
+     "text": "The CSB faculty page lists older titles (Assistant Professor). A search snippet says he is now IMES Director, so confirm the current title on the MIT profile."
+    },
+    {
+     "type": "flag",
+     "entry_id": "mit-shalek",
+     "entry_name": "Shalek Lab",
+     "text": "No institution move was found: the PI is still at MIT. Lab affiliations include the Broad Institute, Ragon Institute and MGH."
+    },
+    {
+     "type": "flag",
+     "entry_id": "mit-uhler",
+     "entry_name": "Uhler Lab",
+     "text": "No move found: the PI is still at MIT (EECS/IDSS) and the Broad Institute. The csbphd.mit.edu page lists her older title, Henry L. Grace Doherty Assistant Professor. Other sources list her as Andrew and Erna Viterbi Professor."
+    },
+    {
+     "type": "flag",
+     "entry_id": "mit-uhler",
+     "entry_name": "Uhler Lab",
+     "text": "The members page footer reads 2024, so the roster may be out of date. Verify it before contacting anyone."
+    },
+    {
+     "type": "flag",
+     "entry_id": "mit-uhler",
+     "entry_name": "Uhler Lab",
+     "text": "Jiaqi (Vicky) Zhang is listed as both graduate student and postdoc. Her current status is unclear."
+    },
+    {
+     "type": "flag",
+     "entry_id": "mit-uhler",
+     "entry_name": "Uhler Lab",
+     "text": "The page gives no research descriptions or years for members, so the focus lines are inferred from co-advisors and affiliations."
+    },
+    {
+     "type": "flag",
+     "entry_id": "mit-uhler",
+     "entry_name": "Uhler Lab",
+     "text": "I could not fetch a Google Scholar page for the PI, so scholar_url is null. The uhler.lids.mit.edu domain did not resolve."
+    },
+    {
+     "type": "flag",
+     "entry_id": "mit-gifford",
+     "entry_name": "Gifford Lab",
+     "text": "The lab team page lists no current postdocs or PhD students. The five 'Group Members' shown (Zheng Dai, Jon Krog, Bianca Lepe, Hyunjin Park, Sachit Saksena) are all labeled with PhD years 2022-2025 and with employers outside the lab, so they appear to be alumni."
+    },
+    {
+     "type": "flag",
+     "entry_id": "mit-gifford",
+     "entry_name": "Gifford Lab",
+     "text": "The CSB PhD page describes Gifford as post-tenure and not taking students."
+    },
+    {
+     "type": "flag",
+     "entry_id": "mit-gifford",
+     "entry_name": "Gifford Lab",
+     "text": "The team page has no 'last updated' date, so currency cannot be verified."
+    },
+    {
+     "type": "flag",
+     "entry_id": "mit-gifford",
+     "entry_name": "Gifford Lab",
+     "text": "No institutional move found; the PI is still listed at MIT."
+    },
+    {
+     "type": "flag",
+     "entry_id": "mit-gifford",
+     "entry_name": "Gifford Lab",
+     "text": "I did not verify the PI's Google Scholar profile, so scholar_url is null."
+    },
+    {
+     "type": "flag",
+     "entry_id": "mit-young",
+     "entry_name": "Young Lab",
+     "text": "PI has not moved. He is still at MIT and the Whitehead Institute."
+    },
+    {
+     "type": "flag",
+     "entry_id": "mit-young",
+     "entry_name": "Young Lab",
+     "text": "The lab site (younglab.org) lists names only. It has no per-person focus, profile links or emails, so those fields are null."
+    },
+    {
+     "type": "flag",
+     "entry_id": "mit-young",
+     "entry_name": "Young Lab",
+     "text": "Members list was read from the lab home page. I could not open a separate people page (younglab.wi.mit.edu timed out), so the list may be incomplete or out of date."
+    },
+    {
+     "type": "flag",
+     "entry_id": "mit-young",
+     "entry_name": "Young Lab",
+     "text": "The page spells one postdoc 'Giuseppi Dall'Agnese', which may be a typo or a duplicate of Alessandra Dall'Agnese. Verify before contacting."
+    },
+    {
+     "type": "flag",
+     "entry_id": "mit-young",
+     "entry_name": "Young Lab",
+     "text": "Henry Kilgore (postdoc, protein chemistry and localization) appeared in a July 2025 Whitehead news item but is not on the lab page's current list. He may have left."
+    },
+    {
+     "type": "flag",
+     "entry_id": "mit-lieberman",
+     "entry_name": "Lieberman Lab",
+     "text": "PI is still at MIT; no move found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "mit-lieberman",
+     "entry_name": "Lieberman Lab",
+     "text": "The people page lists no years, research focus, individual profile links or emails for any member."
+    },
+    {
+     "type": "flag",
+     "entry_id": "mit-lieberman",
+     "entry_name": "Lieberman Lab",
+     "text": "The people page has no last-updated date; the footer says © 2026."
+    },
+    {
+     "type": "flag",
+     "entry_id": "mit-lieberman",
+     "entry_name": "Lieberman Lab",
+     "text": "Alex Crits-Christoph is listed as Computational Biology Program Scientist. This is staff, so he is excluded from members."
+    },
+    {
+     "type": "flag",
+     "entry_id": "mit-lieberman",
+     "entry_name": "Lieberman Lab",
+     "text": "I did not check Google Scholar, so the PI's scholar_url is null."
+    },
+    {
+     "type": "members_changed",
+     "entry_id": "princeton-raphael",
+     "entry_name": "Raphael Group (computational cancer genomics)",
+     "text": "joined: Runpeng Luo; left: Annita Chang, Noah Cape, Runpeng (John) Luo, Xavi Loinaz, Yufan Xia"
+    },
+    {
+     "type": "flag",
+     "entry_id": "princeton-raphael",
+     "entry_name": "Raphael Group (computational cancer genomics)",
+     "text": "The PI is still at Princeton University (Computer Science). I found no sign of a move."
+    },
+    {
+     "type": "flag",
+     "entry_id": "princeton-raphael",
+     "entry_name": "Raphael Group (computational cancer genomics)",
+     "text": "The people page has no last-updated date. Its footer reads '© 2014-2017', but it lists members who started in 2024, so the footer looks stale. Some entries may be out of date."
+    },
+    {
+     "type": "flag",
+     "entry_id": "princeton-raphael",
+     "entry_name": "Raphael Group (computational cancer genomics)",
+     "text": "The people page gives no individual research focus, emails or profile links. Those fields are left null rather than guessed."
+    },
+    {
+     "type": "flag",
+     "entry_id": "princeton-raphael",
+     "entry_name": "Raphael Group (computational cancer genomics)",
+     "text": "The PI's Google Scholar URL was not verified, so it is null."
+    },
+    {
+     "type": "flag",
+     "entry_id": "princeton-raphael",
+     "entry_name": "Raphael Group (computational cancer genomics)",
+     "text": "'William Howard-Synder' is spelled as it appears on the page and may be a typo."
+    },
+    {
+     "type": "flag",
+     "entry_id": "princeton-zhong",
+     "entry_name": "E.Z. Lab for Molecular Machine Learning",
+     "text": "PI is still at Princeton. No move found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "princeton-zhong",
+     "entry_name": "E.Z. Lab for Molecular Machine Learning",
+     "text": "The team page lists no academic years and gives no update date."
+    },
+    {
+     "type": "flag",
+     "entry_id": "princeton-zhong",
+     "entry_name": "E.Z. Lab for Molecular Machine Learning",
+     "text": "Google Scholar URL not verified, so it is left null."
+    },
+    {
+     "type": "flag",
+     "entry_id": "princeton-zhong",
+     "entry_name": "E.Z. Lab for Molecular Machine Learning",
+     "text": "Emails come from the lab team page, where they appear obfuscated as 'name (at) princeton.edu'."
+    },
+    {
+     "type": "flag",
+     "entry_id": "princeton-zhong",
+     "entry_name": "E.Z. Lab for Molecular Machine Learning",
+     "text": "The /people URL returned 404. The team page is at /team/."
+    },
+    {
+     "type": "flag",
+     "entry_id": "princeton-joseph",
+     "entry_name": "Joseph Group",
+     "text": "The lab people/team pages returned HTTP 403, so the member roster could not be verified. Members are left empty rather than guessed."
+    },
+    {
+     "type": "flag",
+     "entry_id": "princeton-joseph",
+     "entry_name": "Joseph Group",
+     "text": "Search snippets mention only first names (Dominic, Pablo, Nate, Ananya) with no surnames, roles or current status. The lab opened in January 2023 and its first students were Ananya and Nate. A Michael Kostolansky profile exists at https://josephgroup.princeton.edu/people/michael-kostolansky, but his"
+    },
+    {
+     "type": "flag",
+     "entry_id": "princeton-joseph",
+     "entry_name": "Joseph Group",
+     "text": "The PI's current Princeton affiliation was confirmed only from search snippets and 2023-2024 news. No move was seen, but I did not verify the current people page."
+    },
+    {
+     "type": "flag",
+     "entry_id": "princeton-joseph",
+     "entry_name": "Joseph Group",
+     "text": "Search sources spell the first name both 'Jerelle' and 'Jerrelle'."
+    },
+    {
+     "type": "flag",
+     "entry_id": "princeton-joseph",
+     "entry_name": "Joseph Group",
+     "text": "The Google Scholar URL was not found."
+    },
+    {
+     "type": "members_changed",
+     "entry_id": "princeton-storey",
+     "entry_name": "Storey Lab for Statistical Genomics",
+     "text": "left: Olivia Harringmeyer"
+    },
+    {
+     "type": "flag",
+     "entry_id": "princeton-storey",
+     "entry_name": "Storey Lab for Statistical Genomics",
+     "text": "No move found: the PI is still at Princeton, based on the lab site and the search results. I did not check a current Princeton faculty page."
+    },
+    {
+     "type": "flag",
+     "entry_id": "princeton-storey",
+     "entry_name": "Storey Lab for Statistical Genomics",
+     "text": "The members page shows only a 2023 copyright date, so the list may be out of date. Confirm it with the lab."
+    },
+    {
+     "type": "flag",
+     "entry_id": "princeton-storey",
+     "entry_name": "Storey Lab for Statistical Genomics",
+     "text": "Olivia Harringmeyer is listed as a Lewis-Sigler Scholar working with the Akey and Storey labs. I left her out because the page does not call her a postdoc or PhD student. She studies structural variation and chromosomal inversions."
+    },
+    {
+     "type": "flag",
+     "entry_id": "princeton-storey",
+     "entry_name": "Storey Lab for Statistical Genomics",
+     "text": "I could not verify the PI's Google Scholar URL, so it is null."
+    },
+    {
+     "type": "flag",
+     "entry_id": "princeton-storey",
+     "entry_name": "Storey Lab for Statistical Genomics",
+     "text": "No emails are published on the members page."
+    },
+    {
+     "type": "members_changed",
+     "entry_id": "princeton-akey",
+     "entry_name": "Akey Lab",
+     "text": "left: Kaiqian Zhang"
+    },
+    {
+     "type": "flag",
+     "entry_id": "princeton-akey",
+     "entry_name": "Akey Lab",
+     "text": "The LSI profile page returned 403, so I could not open it. I could not confirm the PI's title or affiliation from it. Search results describe Akey as Professor at Princeton LSI/EEB, and the lab site loads, so I found no sign of a move."
+    },
+    {
+     "type": "flag",
+     "entry_id": "princeton-akey",
+     "entry_name": "Akey Lab",
+     "text": "The members page does not give PhD years, so I left them null."
+    },
+    {
+     "type": "flag",
+     "entry_id": "princeton-akey",
+     "entry_name": "Akey Lab",
+     "text": "Cara Weisman and Olivia Harringmeyer are listed as Lewis-Sigler Scholars, not postdocs or students, so I left them out."
+    },
+    {
+     "type": "flag",
+     "entry_id": "princeton-akey",
+     "entry_name": "Akey Lab",
+     "text": "Google Scholar URL not verified."
+    },
+    {
+     "type": "flag",
+     "entry_id": "princeton-akey",
+     "entry_name": "Akey Lab",
+     "text": "A US role would likely need a visa for a Canadian-based student."
+    },
+    {
+     "type": "flag",
+     "entry_id": "princeton-skinnider",
+     "entry_name": "Skinnider Lab",
+     "text": "No lab people/members page found; the lab site has only about, publications and a placeholder join page, so the member list is empty rather than confirmed empty"
+    },
+    {
+     "type": "flag",
+     "entry_id": "princeton-skinnider",
+     "entry_name": "Skinnider Lab",
+     "text": "The lab site says it is recruiting at all levels, from undergraduates to postdocs"
+    },
+    {
+     "type": "flag",
+     "entry_id": "princeton-skinnider",
+     "entry_name": "Skinnider Lab",
+     "text": "The Ludwig news page (the discovery URL) returned 403, so the PI's title and start date were not confirmed from it"
+    },
+    {
+     "type": "flag",
+     "entry_id": "princeton-skinnider",
+     "entry_name": "Skinnider Lab",
+     "text": "No evidence of a move: Ludwig coverage of the Nature paper (January 2026) still lists Ludwig Princeton"
+    },
+    {
+     "type": "flag",
+     "entry_id": "princeton-skinnider",
+     "entry_name": "Skinnider Lab",
+     "text": "Hantao Qiang is a lead author on DeepMet; role not verified, so not listed as a member"
+    },
+    {
+     "type": "members_changed",
+     "entry_id": "princeton-singh",
+     "entry_name": "Singh Group (computational molecular biology)",
+     "text": "joined: Ariel Bruner, Isabel Armour-Garb, Jaden Luo, James Fife, Masha Larina, Megan Schmidt, Nina Sachdev, Sam Neff, Sohit Miglani, Yuqi Zhang"
+    },
+    {
+     "type": "flag",
+     "entry_id": "princeton-singh",
+     "entry_name": "Singh Group (computational molecular biology)",
+     "text": "PI is still at Princeton; no move found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "princeton-singh",
+     "entry_name": "Singh Group (computational molecular biology)",
+     "text": "The members page gives no roles, years, research focus, emails or last-updated date. Only Minh Hoang is explicitly labelled (Postdoctoral Fellow). The other names' PhD-student status is unverified, so check it before outreach."
+    },
+    {
+     "type": "flag",
+     "entry_id": "princeton-singh",
+     "entry_name": "Singh Group (computational molecular biology)",
+     "text": "Joshua Wetzel is listed as a Research Scientist (staff), so I excluded him."
+    },
+    {
+     "type": "flag",
+     "entry_id": "princeton-singh",
+     "entry_name": "Singh Group (computational molecular biology)",
+     "text": "I did not find a Google Scholar URL."
+    },
+    {
+     "type": "flag",
+     "entry_id": "princeton-singh",
+     "entry_name": "Singh Group (computational molecular biology)",
+     "text": "PI email (msingh@cs.princeton.edu or mona@cs.princeton.edu) appears on official pages. Two different addresses were reported, so verify before use."
+    },
+    {
+     "type": "members_changed",
+     "entry_id": "princeton-wingreen",
+     "entry_name": "Wingreen Lab",
+     "text": "joined: Linnea M. Lemma; left: Abir George, Andrew Engedal, Finn A. Braaten, Lawrence S. Abad, Linnea M Lemma, Ravi Balasubramanian, Sam Silliman, Sohit Miglani, Xingjian Hou"
+    },
+    {
+     "type": "flag",
+     "entry_id": "princeton-wingreen",
+     "entry_name": "Wingreen Lab",
+     "text": "The lab site returned HTTP 403 to every direct fetch, so the details come only from search-result snippets and are unverified."
+    },
+    {
+     "type": "flag",
+     "entry_id": "princeton-wingreen",
+     "entry_name": "Wingreen Lab",
+     "text": "The seven postdocs come from a search snippet of the members page. I could not check whether the list is current."
+    },
+    {
+     "type": "flag",
+     "entry_id": "princeton-wingreen",
+     "entry_name": "Wingreen Lab",
+     "text": "The snippet showed a 'Graduate Students' heading with no names under it. The PhD student list is therefore missing, and the lab may have students I could not see."
+    },
+    {
+     "type": "flag",
+     "entry_id": "princeton-wingreen",
+     "entry_name": "Wingreen Lab",
+     "text": "The snippet showed a footer reading 'Department of Biophysics, Johns Hopkins University'. This is probably a template artifact and I could not resolve it."
+    },
+    {
+     "type": "flag",
+     "entry_id": "princeton-wingreen",
+     "entry_name": "Wingreen Lab",
+     "text": "The PI is listed as a Princeton professor in the snippets, and I found no sign of a move. I could not open the profile page to confirm."
+    },
+    {
+     "type": "flag",
+     "entry_id": "princeton-troyanskaya",
+     "entry_name": "Laboratory of Bioinformatics and Functional Genomics",
+     "text": "No move found: the PI is still at Princeton, per the CS department profile."
+    },
+    {
+     "type": "flag",
+     "entry_id": "princeton-troyanskaya",
+     "entry_name": "Laboratory of Bioinformatics and Functional Genomics",
+     "text": "The members page lists no research focus, profile links, emails or years, so those fields are null or unspecified."
+    },
+    {
+     "type": "flag",
+     "entry_id": "princeton-troyanskaya",
+     "entry_name": "Laboratory of Bioinformatics and Functional Genomics",
+     "text": "The members page has no visible date, so I could not tell how recently it was updated."
+    },
+    {
+     "type": "flag",
+     "entry_id": "princeton-troyanskaya",
+     "entry_name": "Laboratory of Bioinformatics and Functional Genomics",
+     "text": "Several members (Litman, Skok-Gibbs) are Flatiron Research Fellows, so they may be based in NYC rather than Princeton."
+    },
+    {
+     "type": "flag",
+     "entry_id": "princeton-troyanskaya",
+     "entry_name": "Laboratory of Bioinformatics and Functional Genomics",
+     "text": "The lab focus text relies partly on background knowledge, not a lab page."
+    },
+    {
+     "type": "flag",
+     "entry_id": "princeton-pritykin",
+     "entry_name": "Pritykin Lab",
+     "text": "The PI is still at Princeton; no move found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "princeton-pritykin",
+     "entry_name": "Pritykin Lab",
+     "text": "The lab site is current: its latest news item is dated Oct 27, 2026."
+    },
+    {
+     "type": "flag",
+     "entry_id": "princeton-pritykin",
+     "entry_name": "Pritykin Lab",
+     "text": "Per-member research focus and start years are not on the lab page, so those fields are null or generic."
+    },
+    {
+     "type": "flag",
+     "entry_id": "princeton-pritykin",
+     "entry_name": "Pritykin Lab",
+     "text": "Only the PI's email (pritykin@princeton.edu) is published. No member emails were found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "princeton-pritykin",
+     "entry_name": "Pritykin Lab",
+     "text": "Lewis-Sigler Scholars (Ian Traniello, Yingying Zhang), research staff (Vineet Bansal, Alexander Ostrin, Brendan Wang) and alumni were left out. Whether the Lewis-Sigler Scholars count as postdocs is unclear."
+    },
+    {
+     "type": "members_changed",
+     "entry_id": "stanford-bhatt",
+     "entry_name": "Bhatt Lab",
+     "text": "joined: Angela Shang-Mei Hickey, Imani Elaine Porter, Matthew Owen Gill, Mukundh Naresh Murthy; left: Angela Hickey, Dennis James Zhang, Imani Porter, Matthew Gill, Mukundh Murthy, Nathan Pincus"
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-bhatt",
+     "entry_name": "Bhatt Lab",
+     "text": "I did not verify the PI's title, institution or Scholar URL against a Stanford or Scholar page. Stanford is the listed institution and the members' Stanford emails are consistent with it, so I saw no sign of a move."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-bhatt",
+     "entry_name": "Bhatt Lab",
+     "text": "The PI profile and Scholar URLs are null because I did not see them."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-bhatt",
+     "entry_name": "Bhatt Lab",
+     "text": "The 'year' values are the start years shown on the people page, not year of study."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-bhatt",
+     "entry_name": "Bhatt Lab",
+     "text": "The people page also lists two medical fellows with postdoc-style research, Nathan Pincus (2025) and Mark Ragheb (2021). I left them out of the members list because they are not strictly postdocs."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-bhatt",
+     "entry_name": "Bhatt Lab",
+     "text": "The page also lists rotating students, who are not included."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-engelhardt",
+     "entry_name": "Engelhardt Lab",
+     "text": "The lab's main site and members page are hosted at Gladstone Institutes (engelhardt.gladstone.org). The Stanford profile lists no lab website."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-engelhardt",
+     "entry_name": "Engelhardt Lab",
+     "text": "The PI holds a Stanford research professor appointment and has been a Gladstone Senior Investigator since 2021. No move away from Stanford was found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-engelhardt",
+     "entry_name": "Engelhardt Lab",
+     "text": "The members page gives no research focus, years or emails for individuals, so those fields are null or generic. The member profile pages were not opened."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-engelhardt",
+     "entry_name": "Engelhardt Lab",
+     "text": "'Bioinformatics Fellow' was mapped to Postdoc without verification. Please check this before outreach."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-engelhardt",
+     "entry_name": "Engelhardt Lab",
+     "text": "Staff were excluded: Tania Mergudich Thal (Staff Research Scientist I), Aishwarya Mandyam and Leo Epstein (Research Associate II), Elizabeth Nguyen (Administrative Assistant). Priyanka Shrestha is listed as an affiliate and was also excluded."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-adeli",
+     "entry_name": "Stanford Translational AI (STAI) Lab",
+     "text": "The PI is still at Stanford. I found no move. The discovery URL is the DBDS profile page, which failed to load (bot check), so the title there is unverified."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-adeli",
+     "entry_name": "Stanford Translational AI (STAI) Lab",
+     "text": "The lab's own pages list Psychiatry & Behavioral Sciences as the primary home. Biomedical Data Science is an affiliation."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-adeli",
+     "entry_name": "Stanford Translational AI (STAI) Lab",
+     "text": "The people page text was 131,898 characters long and I read only the first 100,000. The remaining ~32,000 characters (probably alumni or other sections) were not checked."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-adeli",
+     "entry_name": "Stanford Translational AI (STAI) Lab",
+     "text": "The page also lists 8 rotation PhD students (Yao He, Hongjie Li, Puyin Li, Christina Liu, Sriya Mantena, Keith Moore, Yanchen Wang, Johnny Yang). I left them out of the members list because rotation students are not confirmed lab members."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-adeli",
+     "entry_name": "Stanford Translational AI (STAI) Lab",
+     "text": "The page also lists Mohammad H. Abbasi (Senior Data Scientist) and Souhad Chbeir (Research Scientist). I excluded them as staff."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-alsentzer",
+     "entry_name": "Alsentzer Lab",
+     "text": "PI is still at Stanford. No move found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-alsentzer",
+     "entry_name": "Alsentzer Lab",
+     "text": "The lab site alsentzerlab.stanford.edu redirects to alsentzerlab.org."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-alsentzer",
+     "entry_name": "Alsentzer Lab",
+     "text": "The team page shows no last-updated date, only a © 2026 notice."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-alsentzer",
+     "entry_name": "Alsentzer Lab",
+     "text": "The roster is small, with 1 postdoc and 3 PhD students listed."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-alsentzer",
+     "entry_name": "Alsentzer Lab",
+     "text": "Google Scholar URL not verified, so it is left null."
+    },
+    {
+     "type": "members_changed",
+     "entry_id": "stanford-ashley",
+     "entry_name": "Ashley Lab",
+     "text": "joined: Samuel Montalvo; left: Zaniar Ghazizadeh"
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-ashley",
+     "entry_name": "Ashley Lab",
+     "text": "No move: Ashley is still at Stanford and has been Chair of the Department of Medicine since 2024, so his time for lab work may be limited."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-ashley",
+     "entry_name": "Ashley Lab",
+     "text": "The lab pages show no student years, emails or individual profile pages, and I could not tell when they were last updated."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-ashley",
+     "entry_name": "Ashley Lab",
+     "text": "Zaniar Ghazizadeh (cardiac electrophysiology fellow) and Bryan Mosher (adult congenital heart disease fellow) are clinical fellows on the postdoc/visiting scholar page. I left them out of the members list as not clearly postdocs."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-ashley",
+     "entry_name": "Ashley Lab",
+     "text": "Rodrigo Mendez and Joshua Gillard have no explicit role on the page. I included them as probable postdocs, so check this."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-ashley",
+     "entry_name": "Ashley Lab",
+     "text": "I did not verify the Google Scholar URL, so it is null."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-bejerano",
+     "entry_name": "Bejerano Lab",
+     "text": "PI is still at Stanford as of the profile page I checked. I saw no sign of a move."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-bejerano",
+     "entry_name": "Bejerano Lab",
+     "text": "I could not open the lab website. bejerano.stanford.edu returned a TLS certificate mismatch error, so I could not verify the members page and the members list is empty. Check the site manually for current postdocs and PhD students."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-bejerano",
+     "entry_name": "Bejerano Lab",
+     "text": "No Google Scholar URL was found, so scholar_url is null."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-bejerano",
+     "entry_name": "Bejerano Lab",
+     "text": "Some Stanford pages show different titles for the PI (Professor vs Associate Professor), so older pages may be out of date."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-bejerano",
+     "entry_name": "Bejerano Lab",
+     "text": "A US role would likely need a visa for a Canadian-based student."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-fries",
+     "entry_name": "Fries Lab",
+     "text": "No official lab people/members page exists. The lab site https://frieslab-stanford.github.io says 'Lab website coming soon', and the Join Us page lists no members."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-fries",
+     "entry_name": "Fries Lab",
+     "text": "The member list comes only from the advisee section of the Stanford profile, so it is likely incomplete. PhD students could not be verified. Min Sun is listed there as a doctoral dissertation advisee and Shlok Natarajan under the doctoral program, but their roles were not confirmed. Yixing Jiang and"
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-fries",
+     "entry_name": "Fries Lab",
+     "text": "The lab is recruiting postdocs, with a target start of January 2027 and applications by email to jfries@stanford.edu. This is a PI contact address from the Join Us page, not a member email."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-fries",
+     "entry_name": "Fries Lab",
+     "text": "The PI's institution is confirmed as Stanford, and no move was found. Some older affiliated pages (DAWN, NMBL) still describe him as a postdoctoral fellow."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-fries",
+     "entry_name": "Fries Lab",
+     "text": "A US visa may be needed for a Canadian PhD student."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-engreitz",
+     "entry_name": "Engreitz Lab",
+     "text": "I did not search separately for the PI's institution or title. The lab site lists Engreitz at Stanford School of Medicine, Department of Genetics, and I saw no sign of a move."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-engreitz",
+     "entry_name": "Engreitz Lab",
+     "text": "The PI's title is not stated on the pages I read. 'Assistant Professor' comes from my own background knowledge, so verify it."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-engreitz",
+     "entry_name": "Engreitz Lab",
+     "text": "The team page gives no research focus, year, individual profile links or emails. The focus entries only record role and joint-lab affiliations."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-engreitz",
+     "entry_name": "Engreitz Lab",
+     "text": "The four MD-PhD students are included as PhD-track trainees. Drop them if you want only PhD students."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-engreitz",
+     "entry_name": "Engreitz Lab",
+     "text": "I did not retrieve the PI's Google Scholar URL, so it is null."
+    },
+    {
+     "type": "members_changed",
+     "entry_id": "stanford-chen",
+     "entry_name": "Chen Lab",
+     "text": "left: Ivan Lopez"
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-chen",
+     "entry_name": "Chen Lab",
+     "text": "The PI is still at Stanford, so no move was found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-chen",
+     "entry_name": "Chen Lab",
+     "text": "Ivan Lopez is listed as an MD/PhD student (focus: informatics for equitable healthcare access). He was left out because the page describes him as a medical student. His page is https://www.healthrexlab.com/team/ivan-lopez."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-chen",
+     "entry_name": "Chen Lab",
+     "text": "The Stanford Computational Medicine page is outdated. It still lists the PI as Assistant Professor and names several fellows and clinicians."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-chen",
+     "entry_name": "Chen Lab",
+     "text": "No individual emails are published. The only contact is the PI's address, jonc101@stanford.edu."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-chen",
+     "entry_name": "Chen Lab",
+     "text": "Google Scholar URL not verified."
+    },
+    {
+     "type": "members_changed",
+     "entry_id": "stanford-aghaeepour",
+     "entry_name": "Aghaeepour Lab",
+     "text": "joined: Yi Yan; left: Akanksha Arora, Amin Sadeghi, Saber Sheybani"
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-aghaeepour",
+     "entry_name": "Aghaeepour Lab",
+     "text": "I could not open the lab people pages (certificate rejected), so the roster comes only from search snippets and is incomplete and unverified. Other names that appeared were Tomin James, Marc Ghanem, Lichy Han, Amin Sadeghi, Yaxin Fang and Yijie (Jamie) Li (postdocs), plus Lei Xue, Dipro Chakraborty,"
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-aghaeepour",
+     "entry_name": "Aghaeepour Lab",
+     "text": "The people-2 page snippet was described as about 449 days old, so it may be stale."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-aghaeepour",
+     "entry_name": "Aghaeepour Lab",
+     "text": "The PI's institution was not confirmed from his Stanford profile because the page returned HTTP 500. The lab site and Stanford profile listings still show him at Stanford, and no move was found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-aghaeepour",
+     "entry_name": "Aghaeepour Lab",
+     "text": "A search result lists a Nima Aghaeepour entry on theorg.com under 'marabio'. This may be an industry or advisory affiliation and is unverified."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-aghaeepour",
+     "entry_name": "Aghaeepour Lab",
+     "text": "No member emails were verified."
+    },
+    {
+     "type": "members_changed",
+     "entry_id": "stanford-gevaert",
+     "entry_name": "Gevaert Lab",
+     "text": "joined: Hong Zheng, Jayendra \"Jay\" Shinde, Marija Pizurica, Thomas Barba, Xianghao \"Sam\" Zhan, Yuanning \"Eric\" Zheng; left: Xianghao (Sam) Zhan, Yuanning (Eric) Zheng"
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-gevaert",
+     "entry_name": "Gevaert Lab",
+     "text": "PI is still at Stanford, so I found no move."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-gevaert",
+     "entry_name": "Gevaert Lab",
+     "text": "The members page has no update date; its footer reads 2026. The roster may be stale. For example, Qinmei Xu is described as a former visiting student, and the Sam Zhan entry is brief and gives only a 2019 degree."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-gevaert",
+     "entry_name": "Gevaert Lab",
+     "text": "Only one full-time PhD student is listed (Zhan). Pizurica is a visiting student, so the lab looks postdoc-heavy."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-gevaert",
+     "entry_name": "Gevaert Lab",
+     "text": "No emails or individual profile links are listed on the page."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-gevaert",
+     "entry_name": "Gevaert Lab",
+     "text": "I did not find the PI's Google Scholar URL, so it is null."
+    },
+    {
+     "type": "members_changed",
+     "entry_id": "stanford-daneshjou",
+     "entry_name": "Daneshjou Lab",
+     "text": "joined: Aaron Fanous, MD, Sirui (David) Ding, PhD, Vicky Bikia, PhD; left: Aaron Fanous, Sirui (David) Ding, Vicky Bikia, Vivian Utti"
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-daneshjou",
+     "entry_name": "Daneshjou Lab",
+     "text": "The PI is still at Stanford. No move was found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-daneshjou",
+     "entry_name": "Daneshjou Lab",
+     "text": "The team page gives no years, individual research focuses or personal profile links, so the member focus lines are minimal."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-daneshjou",
+     "entry_name": "Daneshjou Lab",
+     "text": "The team page has no alumni section and no visible last-updated date."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-daneshjou",
+     "entry_name": "Daneshjou Lab",
+     "text": "Excluded as non-PhD or non-postdoc: Vivian Utti (PhD rotation student and MD student), Joanna Lin (MD student), Anson Zhou (MD/MBA student), master's students, undergraduates and research staff."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-daneshjou",
+     "entry_name": "Daneshjou Lab",
+     "text": "The Ank Agarwal and Ryan Park entries are MD-PhD students. The PhD component is in Biophysics and Genetics respectively."
+    },
+    {
+     "type": "members_changed",
+     "entry_id": "stanford-altman",
+     "entry_name": "Altman Lab",
+     "text": "joined: Adam Lavertu, Alexander Derry, Bethany Percha, Binbin Chen, Daniel Sosa, Emily Flynn, Emily Mallory, Gregory McInnes, Henry Cousins, Lichy Han, Margaret Guo, Stefano Rensi, Wen Torng"
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-altman",
+     "entry_name": "Altman Lab",
+     "text": "PI is still at Stanford; no move found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-altman",
+     "entry_name": "Altman Lab",
+     "text": "The members list comes from the people page as summarized by a fetch tool. It may be incomplete because the page has a 'Load More People' link."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-altman",
+     "entry_name": "Altman Lab",
+     "text": "The page shows no last-updated date, so I could not confirm that everyone listed is current. Several entries (e.g. Percha, Mallory, Lavertu, Torng, Han, Flynn) are listed with a PhD in their titles. They may be alumni and should be verified before outreach."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-altman",
+     "entry_name": "Altman Lab",
+     "text": "Individual profile pages were not opened, so member research focuses and years are null. No emails are published on the people page."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-altman",
+     "entry_name": "Altman Lab",
+     "text": "Jun Woo Kim is listed as a postdoctoral fellow and also as a Biomedical Informatics MS student. Coté Falaguera is a visiting postdoc."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-greenleaf",
+     "entry_name": "Greenleaf Lab",
+     "text": "No PI move found: still at Stanford."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-greenleaf",
+     "entry_name": "Greenleaf Lab",
+     "text": "The lab site's last meaningful update was reportedly 10/2025, so the roster may be out of date."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-greenleaf",
+     "entry_name": "Greenleaf Lab",
+     "text": "The members page gives no individual research focus or profile links, so member focus entries use only the degree, program and fellowship details shown on the page."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-greenleaf",
+     "entry_name": "Greenleaf Lab",
+     "text": "Sandy Klemm is listed as a current postdoc but also appears in the alumni section."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-greenleaf",
+     "entry_name": "Greenleaf Lab",
+     "text": "The page lists two residents, Sarah Sun and Tong Wang, who were excluded."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-he",
+     "entry_name": "He Lab",
+     "text": "No dedicated lab website or lab people/members page was found, so no current postdocs or PhD students could be verified and the members list is empty."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-he",
+     "entry_name": "He Lab",
+     "text": "PI's institution is confirmed as Stanford University and no move was found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-he",
+     "entry_name": "He Lab",
+     "text": "Titles differ between pages: Bio-X lists Assistant Professor (Research), while the Stanford profile and Neuroscience pages list Associate Professor (Research). The profile page appears to be the most current."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-he",
+     "entry_name": "He Lab",
+     "text": "The Stanford profile page was only partly read (the first 100,000 of about 228,000 characters), so a lab link or email may appear in the unread portion."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-he",
+     "entry_name": "He Lab",
+     "text": "No public email was found. The profile only offers an 'Email Profile' form."
+    },
     {
      "type": "flag",
      "entry_id": "harvard-manrai",
