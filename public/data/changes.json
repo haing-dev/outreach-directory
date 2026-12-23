@@ -2,9 +2,927 @@
  "weeks": [
   {
    "week": "2026-12-23",
-   "generated_at": "2026-12-23T10:21:43+00:00",
+   "generated_at": "2026-12-23T23:10:26+00:00",
    "checked": 30,
    "items": [
+    {
+     "type": "flag",
+     "entry_id": "broad-palotie",
+     "entry_name": "Palotie Lab",
+     "text": "The PI's current institution could not be confirmed as a move. MGH and the Broad Institute are still listed, alongside the FIMM/University of Helsinki role. The PI is split between Boston and Helsinki."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-palotie",
+     "entry_name": "Palotie Lab",
+     "text": "The ATGU page for the PI lists no lab members. The Helsinki people page was the only roster found, and it shows no postdocs and only one doctoral researcher."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-palotie",
+     "entry_name": "Palotie Lab",
+     "text": "The Helsinki page has no date or update information. The roster is mostly FinnGen staff such as project managers, bioinformaticians and nurses, so it may be incomplete or out of date."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-palotie",
+     "entry_name": "Palotie Lab",
+     "text": "No emails or individual profile links were published on the pages I checked."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-palotie",
+     "entry_name": "Palotie Lab",
+     "text": "I did not find the PI's Google Scholar page, so scholar_url is null."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-nirmal",
+     "entry_name": "Nirmal Lab",
+     "text": "No PhD students are listed as current members on the team page. The only current members are two postdocs, one undergraduate and one master's student, and the last two are excluded."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-nirmal",
+     "entry_name": "Nirmal Lab",
+     "text": "The team page has no last-updated date, so the roster may be out of date."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-nirmal",
+     "entry_name": "Nirmal Lab",
+     "text": "No PI move found. The PI is at BWH/Harvard Medical School, and the Broad affiliation appears as a secondary one."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-nirmal",
+     "entry_name": "Nirmal Lab",
+     "text": "Google Scholar URL not verified."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-nirmal",
+     "entry_name": "Nirmal Lab",
+     "text": "The lab's 'vacancy' page was not checked for open positions."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-villani",
+     "entry_name": "Villani Lab",
+     "text": "The PI is still at MGH/HMS with Broad affiliation, and no move was found. The Broad page gives the title as Institute Member, while the lab page says Associate Scientist."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-villani",
+     "entry_name": "Villani Lab",
+     "text": "The team page lists no current PhD students, only postdocs, research staff and alumni. The PhD students in the alumni section are former staff who have since moved on."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-villani",
+     "entry_name": "Villani Lab",
+     "text": "The team page does not show a last-updated date. Some details may be out of date, for example the Rachelly Normand email, which is a broadinstitute.org address."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-villani",
+     "entry_name": "Villani Lab",
+     "text": "No Google Scholar profile for the PI was seen, so scholar_url is null."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-villani",
+     "entry_name": "Villani Lab",
+     "text": "Most members are physician-scientist postdocs focused on immunology, not cancer genomics. Kamil Slowikowski, Rachelly Normand, Cosgriff and Ruiz-Morales are the most computational."
+    },
+    {
+     "type": "members_changed",
+     "entry_id": "broad-martin",
+     "entry_name": "Martin Lab",
+     "text": "joined: Kristin Tsuo, Ying Wang, Yixuan He, Yon Ho Jee, Yue Shi; left: Linda Ottensmann"
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-martin",
+     "entry_name": "Martin Lab",
+     "text": "No PI move found: sources still list MGH, Harvard Medical School and the Broad Institute (associate member)."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-martin",
+     "entry_name": "Martin Lab",
+     "text": "The team list is a section on the lab's single-page site, with no separate people page or individual profile pages. I could not see when it was last updated, so some entries may be out of date."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-martin",
+     "entry_name": "Martin Lab",
+     "text": "Google Scholar URL not verified, so it is left null."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-martin",
+     "entry_name": "Martin Lab",
+     "text": "Lerato Majara's listed email is at the University of Cape Town (myuct.ac.za), which suggests an African-based collaboration."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-martin",
+     "entry_name": "Martin Lab",
+     "text": "The lab site says Assistant Professor. Other profiles say Assistant Investigator at MGH and Associate Member at the Broad."
+    },
+    {
+     "type": "members_changed",
+     "entry_id": "broad-price",
+     "entry_name": "Price Lab",
+     "text": "left: Tonya Roysam"
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-price",
+     "entry_name": "Price Lab",
+     "text": "No move found. Alkes Price's primary appointment is at Harvard Chan; the Broad listing is an Associate Member affiliation only."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-price",
+     "entry_name": "Price Lab",
+     "text": "The lab's People page loaded without content when I fetched it. I took the roster from the /people/postdoctoral-fellows/ and /people/doctoral-students/ subpages. Check it against the live site."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-price",
+     "entry_name": "Price Lab",
+     "text": "Tonya Roysam is listed only as a Fall 2026 rotation student, so I left them out of the PhD student list."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-price",
+     "entry_name": "Price Lab",
+     "text": "The roster pages give no research focus, profile links or emails. I left those fields null or marked them 'not listed'."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-price",
+     "entry_name": "Price Lab",
+     "text": "I did not verify the PI's Google Scholar URL, so it is null."
+    },
+    {
+     "type": "members_changed",
+     "entry_id": "broad-neale",
+     "entry_name": "Neale Lab",
+     "text": "joined: Arsalan Hassan, Tony Chen; left: Robel Alemu"
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-neale",
+     "entry_name": "Neale Lab",
+     "text": "No move: Neale is still at the Broad, with MGH and HMS appointments."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-neale",
+     "entry_name": "Neale Lab",
+     "text": "I read only page 1 of the 7-page ATGU group listing. Pages 2–7 of the ATGU listing may include more current trainees (at least one search result mentioned an unnamed graduate student)."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-neale",
+     "entry_name": "Neale Lab",
+     "text": "'Research fellow' titles are treated as postdoc-level, but I could not confirm that for Panagiotaropoulou, Sealock and Chen. Robel Alemu (UCLA postdoc, visiting) is left out as an external visitor."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-neale",
+     "entry_name": "Neale Lab",
+     "text": "I did not find a Google Scholar URL, so scholar_url is null."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-neale",
+     "entry_name": "Neale Lab",
+     "text": "I did not find a date for when the people page was last updated."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-zhang",
+     "entry_name": "Zhang Lab",
+     "text": "No PI move found: still at MIT Chemistry. The Broad listing is an associate-member affiliation, and the primary appointment is MIT."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-zhang",
+     "entry_name": "Zhang Lab",
+     "text": "The members page shows no update date and has a '© 2020' footer, but it lists a 2026 start, so it has been edited recently."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-zhang",
+     "entry_name": "Zhang Lab",
+     "text": "Bojun Liu's listed email duplicates Yumeng Zhang's and is probably a page error, so I left it null."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-zhang",
+     "entry_name": "Zhang Lab",
+     "text": "The MIT chemistry directory also lists Atanu Ghosh as a postdoctoral associate. They are not on the lab page, so I excluded them as unverified."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-zhang",
+     "entry_name": "Zhang Lab",
+     "text": "Individual research focuses are not published on the lab page."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-uhler",
+     "entry_name": "Uhler Lab",
+     "text": "No PI move: Uhler remains at MIT (EECS/IDSS) with a Broad Institute Core Member appointment and directs the Schmidt Center."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-uhler",
+     "entry_name": "Uhler Lab",
+     "text": "Members page shows only '© 2024' and has no last-updated date, so the roster may be out of date by Dec 2026."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-uhler",
+     "entry_name": "Uhler Lab",
+     "text": "The roster gives no years or research descriptions, so member focus lines only show co-advisors and affiliations."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-uhler",
+     "entry_name": "Uhler Lab",
+     "text": "Scholar URL was not verified and is left null."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-uhler",
+     "entry_name": "Uhler Lab",
+     "text": "Emails come from the lab's own team page; the page was read through a summarizer and not checked directly."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-patel",
+     "entry_name": "Patel Lab",
+     "text": "The Broad Institute listing was not confirmed. Every page I checked puts Patel in Harvard Medical School's Department of Biomedical Informatics, which matches the 'Associate Member (Harvard)' hint. I found no sign that he has moved."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-patel",
+     "entry_name": "Patel Lab",
+     "text": "The members page does not publish emails or start years. It gives no date for the last update."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-patel",
+     "entry_name": "Patel Lab",
+     "text": "Profile links come from relative paths on the members page and were not opened individually."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-patel",
+     "entry_name": "Patel Lab",
+     "text": "I did not find or verify a Google Scholar URL."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-patel",
+     "entry_name": "Patel Lab",
+     "text": "Sivateja Tangirala (Research Associate) and Braden Tierney (Director of Exposomics and Microbial Data Sciences) are staff, so I left them out."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-neafsey",
+     "entry_name": "Neafsey Lab",
+     "text": "Daniel Neafsey's Harvard Chan profile lists him as Associate Professor in Immunology and Infectious Diseases. It does not mention the Broad. The Broad affiliation comes from search snippets that describe him as Associate Director of the Genomic Center for Infectious Diseases and Senior Group Leader "
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-neafsey",
+     "entry_name": "Neafsey Lab",
+     "text": "I found no postdocs listed on the people page."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-neafsey",
+     "entry_name": "Neafsey Lab",
+     "text": "Graduate students are listed without a year. Chloe Hasund's degree level is not stated."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-neafsey",
+     "entry_name": "Neafsey Lab",
+     "text": "I did not find or verify a Google Scholar profile for the PI."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-neafsey",
+     "entry_name": "Neafsey Lab",
+     "text": "The page lists several Broad-based staff, including Angela Early (Senior Group Leader) and Raphael Brosula. They are not postdocs or students, so I left them out of the member list."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-mahmood",
+     "entry_name": "Mahmood Lab",
+     "text": "Current postdocs and PhD students could NOT be verified. The /team page I could retrieve showed only the Alumni section. The roster may load dynamically ('Filter by position' control), so current members were not captured. I did not list anyone, to avoid inventing or misclassifying people."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-mahmood",
+     "entry_name": "Mahmood Lab",
+     "text": "Check the live page at https://faisal.ai/team in a browser to get the current roster."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-mahmood",
+     "entry_name": "Mahmood Lab",
+     "text": "The Broad associate-member status comes from a Danaher bio and the lab site, which lists the Broad Cancer Program. I did not confirm it on the Broad's own site."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-mahmood",
+     "entry_name": "Mahmood Lab",
+     "text": "No institutional move found. The PI is still at BWH/HMS, and the lab site says he was appointed Director of the MGB Center for AI Research in Jan 2026."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-mahmood",
+     "entry_name": "Mahmood Lab",
+     "text": "The only contact email on the lab site is a general one, written as faisalmahmood<at>bwh.harvard.edu. I did not find any member emails."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-vazquez-garcia",
+     "entry_name": "Vazquez-Garcia Lab",
+     "text": "The Broad Institute is the PI's secondary (Associate Member) affiliation. The primary appointment is at HMS/MGH, where the PI started the lab in January 2025."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-vazquez-garcia",
+     "entry_name": "Vazquez-Garcia Lab",
+     "text": "The team page lists only one postdoc and one PhD student, and the PhD student is listed as a rotation student, so the lab is small and new. It also lists staff, master's, post-baccalaureate and undergraduate members, who are excluded here."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-vazquez-garcia",
+     "entry_name": "Vazquez-Garcia Lab",
+     "text": "Adam Weiner (Tri-I PhD Program) is listed under alumni and is excluded."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-vazquez-garcia",
+     "entry_name": "Vazquez-Garcia Lab",
+     "text": "I did not find a Google Scholar URL, so scholar_url is null."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-vazquez-garcia",
+     "entry_name": "Vazquez-Garcia Lab",
+     "text": "The PI's published email, ivazquez-garcia@mgh.harvard.edu, was reported in a search summary of the MGH and HMS profile pages. I did not open those pages, so it is not in the members list. The lab site has a contact page that I did not open."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-mercader",
+     "entry_name": "Mercader Lab",
+     "text": "Lab website and people page returned HTTP 403, so the member roster could not be verified; no members listed"
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-mercader",
+     "entry_name": "Mercader Lab",
+     "text": "No PI move found; Broad bio lists him as Associate Member with MGH/HMS affiliations (one Broad team page lists him as 'Affiliate Faculty')"
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-mercader",
+     "entry_name": "Mercader Lab",
+     "text": "Scholar URL not verified"
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-mercader",
+     "entry_name": "Mercader Lab",
+     "text": "Group sits in a US institution, so the student may need a visa"
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-pinello",
+     "entry_name": "Pinello Lab",
+     "text": "The PI's current institution is MGH/HMS. I found no move. The MGH and Harvard pages I saw did not mention a Broad Institute appointment, so the 'Broad' listing is unconfirmed here, though it is plausible as an associate membership."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-pinello",
+     "entry_name": "Pinello Lab",
+     "text": "The people page does not show dates, so I can't say when it was last updated. Join year or student year is not listed for anyone."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-pinello",
+     "entry_name": "Pinello Lab",
+     "text": "Alice Zhu and Zain Patel are labelled postdocs in the source. Ann Cirincione and Lucas Ferreira are labelled 'Research Fellow', and I classed them as postdocs from the PhD credential. Please verify these roles."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-pinello",
+     "entry_name": "Pinello Lab",
+     "text": "Jiecong Lin and Manuel Tognon are visiting PhD students, and Clément Weinreich is a co-supervised student based at Institut Pasteur."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-pinello",
+     "entry_name": "Pinello Lab",
+     "text": "No member emails are published on the page. I did not check Google Scholar, so scholar_url is null."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-o-connor",
+     "entry_name": "O'Connor Lab",
+     "text": "The PI's institution is unchanged. The Broad associate membership and HMS faculty appointment are both current, and no move was found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-o-connor",
+     "entry_name": "O'Connor Lab",
+     "text": "The PI's HMS title is Assistant Professor of Biomedical Informatics. The Broad title is Associate Member."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-o-connor",
+     "entry_name": "O'Connor Lab",
+     "text": "Ajay Nadig appears to have defended his dissertation, so he may be a recent graduate rather than a current student."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-o-connor",
+     "entry_name": "O'Connor Lab",
+     "text": "The people page gives no years or individual profile links. Qiuqi (Autumn) Xu is a master's student and Shenghan Zhang is listed as alumni, so both are excluded."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-o-connor",
+     "entry_name": "O'Connor Lab",
+     "text": "I did not find a Google Scholar URL."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-zitnik",
+     "entry_name": "Zitnik Lab",
+     "text": "The PI's current institution is Harvard (HMS Department of Biomedical Informatics), and I found no sign of a move. The Broad associate-member role comes from the hint. The lab pages I fetched did not mention the Broad."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-zitnik",
+     "entry_name": "Zitnik Lab",
+     "text": "The people page gives no research focus, year or email for any member. Those fields are null or marked 'not listed'."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-zitnik",
+     "entry_name": "Zitnik Lab",
+     "text": "Member profile URLs are reported by a page-summarising tool. Google Scholar and LinkedIn links for some members were not resolved, so they are left null. Check them on the page."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-zitnik",
+     "entry_name": "Zitnik Lab",
+     "text": "The PI's exact title was not stated on the pages I fetched. 'Associate Professor' comes from the people-page summary."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-zitnik",
+     "entry_name": "Zitnik Lab",
+     "text": "The lab's own pages list only the Harvard affiliation."
+    },
+    {
+     "type": "members_changed",
+     "entry_id": "broad-meyerson",
+     "entry_name": "Meyerson Lab",
+     "text": "joined: Abdul-Rakeem Yakubu, Emily Chen, Jakob Heinz, Kaibo Ma, Leila Osterwalder, Yijun Kim; left: Abdul-Rakeem Yakubu, B.S., Emily Chen, B.S., Jakob Heinz, B.S., Kaibo Ma, B.S., Yijun Kim, B.S."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-meyerson",
+     "entry_name": "Meyerson Lab",
+     "text": "No PI move found. The lab's main home is Dana-Farber, with the Broad as a secondary affiliation."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-meyerson",
+     "entry_name": "Meyerson Lab",
+     "text": "The members page lists no individual research focus, year or email, and I did not open the individual profile pages."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-meyerson",
+     "entry_name": "Meyerson Lab",
+     "text": "The members page shows no last-updated date, only a ©2026 copyright line."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-meyerson",
+     "entry_name": "Meyerson Lab",
+     "text": "The older site meyersonlab.dana-farber.org is stale. For example, it lists Elisa Aquilanti, who has moved to a DFCI Clinical and Translational Investigator position."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-meyerson",
+     "entry_name": "Meyerson Lab",
+     "text": "The contact page says some postdoc roles (international MDs) are not hiring in 2026."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-udler",
+     "entry_name": "Udler Lab",
+     "text": "No move found: the PI is still at MGH with an Associate Member appointment at the Broad. I did not confirm that the MGH profile is current."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-udler",
+     "entry_name": "Udler Lab",
+     "text": "The members page lists no PhD students. The only student entries are a medical student (Mathula Muhundan) and people filed under Alumni, so none count as current PhD students."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-udler",
+     "entry_name": "Udler Lab",
+     "text": "Ahmed Alkanaq is listed as a postdoc under the Alumni heading, but his bio is in the present tense. I excluded him as probable alumni; verify before contacting."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-udler",
+     "entry_name": "Udler Lab",
+     "text": "Several postdocs are MD clinical fellows, and the lab is mostly clinical and statistical genetics."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-udler",
+     "entry_name": "Udler Lab",
+     "text": "The members page has no emails. The MGH Center for Genomic Medicine page (https://cgm.massgeneral.org/?p=2291) lists staff emails in the form name [@] mgh.harvard.edu. I left emails null because that page did not clearly mark who is a postdoc, and the addresses are obfuscated."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-xavier",
+     "entry_name": "Xavier Lab",
+     "text": "No move: the PI is still at the Broad Institute, with joint MGH, HMS and MIT appointments."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-xavier",
+     "entry_name": "Xavier Lab",
+     "text": "The members page is undated, but the site shows news from 12.16.2026, so it appears current."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-xavier",
+     "entry_name": "Xavier Lab",
+     "text": "The MGH Molecular Biology directory (molbio.mgh.harvard.edu/people?lab=Xavier) lists different research fellows, such as Yuan-Mao Hung, Yuchen Lei, Rui Li and Kosaku Nanki. It does not match the Broad roster, so it may be dated or include other MGH fellows."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-xavier",
+     "entry_name": "Xavier Lab",
+     "text": "No research focus, profile links or emails are published per member. The lab-wide contact addresses are on the lab page, and I left them out to avoid listing staff emails as member emails."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-xavier",
+     "entry_name": "Xavier Lab",
+     "text": "Google Scholar profile not verified."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-ovchinnikov",
+     "entry_name": "Ovchinnikov Lab",
+     "text": "The PI's MIT Biology profile does not mention the Broad Institute. His main appointment is MIT Biology, so the Broad listing may be a secondary or associate affiliation, which I could not confirm. The Simons Foundation page lists Harvard, which is probably outdated."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-ovchinnikov",
+     "entry_name": "Ovchinnikov Lab",
+     "text": "The members page lists graduate students only by program (Bio, EECS, CSB, Micro, BE, Harvard). I treated them all as PhD students, but this is unconfirmed. Years of study are not given."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-ovchinnikov",
+     "entry_name": "Ovchinnikov Lab",
+     "text": "The members page has no date, and it lists no emails or research focus for individual members. Focus entries come from lab news or are marked as not given."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-ovchinnikov",
+     "entry_name": "Ovchinnikov Lab",
+     "text": "Several postdocs are marked visiting or joint, so they may have other primary affiliations."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-ovchinnikov",
+     "entry_name": "Ovchinnikov Lab",
+     "text": "I found no official Google Scholar link for the PI."
+    },
+    {
+     "type": "members_changed",
+     "entry_id": "broad-raychaudhuri",
+     "entry_name": "Raychaudhuri Lab",
+     "text": "joined: Cristian Valencia, Jatin Arora, Saori Sakaue, Yuriy Baglaenko; left: Hafsa Mire, José Alquicira-Hernández, Nicholas Sugiarto, Sreekar Mantena, Yoshihiko Tomofuji, Zepeng (Phoenix) Mu"
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-raychaudhuri",
+     "entry_name": "Raychaudhuri Lab",
+     "text": "I could not verify the current PhD student roster. The official lab people page on immunogenomics.hms.harvard.edu returned 403, and the graduate-student position page returned 404. No PhD students are listed, and the list may be incomplete."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-raychaudhuri",
+     "entry_name": "Raychaudhuri Lab",
+     "text": "The BIDMC-hosted people directory mixes current members and alumni, and it does not show start or end dates. I could not confirm that the four postdocs are all current. Check each profile before contacting anyone."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-raychaudhuri",
+     "entry_name": "Raychaudhuri Lab",
+     "text": "Only the first page of the people directory was read (10 of an unknown total). Jatin Arora is listed as a Postdoctoral Fellow, but I did not confirm that status on a profile page."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-raychaudhuri",
+     "entry_name": "Raychaudhuri Lab",
+     "text": "Confirmed from the Broad bio: the PI is still at the Broad (Institute Member) with BWH and HMS appointments. No move found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-raychaudhuri",
+     "entry_name": "Raychaudhuri Lab",
+     "text": "The lab appears to be hosted on two sites: immunogenomics.hms.harvard.edu and research.bidmc.org/immunogenomics."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-lieberman",
+     "entry_name": "Lieberman Lab",
+     "text": "The PI is at MIT, which matches the hint. I found no sign of a move. I did not check the Broad Institute's own page for the Associate Member listing."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-lieberman",
+     "entry_name": "Lieberman Lab",
+     "text": "The people page gives no research focus, email, profile link or start year for any member. Those fields are null."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-lieberman",
+     "entry_name": "Lieberman Lab",
+     "text": "I did not verify a Google Scholar URL, so it is null."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-lieberman",
+     "entry_name": "Lieberman Lab",
+     "text": "The US location probably means a visa would be needed for the student."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-lieberman",
+     "entry_name": "Lieberman Lab",
+     "text": "I did not open the lab's research page, so the focus text is thin."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-zhou",
+     "entry_name": "Zhou Lab",
+     "text": "The PI's primary appointment is at MGH, with Broad Associate Member status, so the Broad listing is secondary. No move was found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-zhou",
+     "entry_name": "Zhou Lab",
+     "text": "The lab page lists no current PhD students. Grant Chau is listed as an alumnus, now a PhD student at Dartmouth."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-zhou",
+     "entry_name": "Zhou Lab",
+     "text": "The lab page gives no individual profile links, and member research focuses were not stated. They are left null or generic."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-zhou",
+     "entry_name": "Zhou Lab",
+     "text": "The only email found is the PI's, wzhou@broadinstitute.org, from the lab page. No member emails were found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-zhou",
+     "entry_name": "Zhou Lab",
+     "text": "The older ATGU page lists Zhou as an 'Instructor' and appears outdated."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-reshef",
+     "entry_name": "Reshef Lab",
+     "text": "The Broad listing is correct only in part: the lab homepage names Brigham and Women's Hospital as the PI's primary base. The PI's personal site says they are a rheumatology fellow at BWH, which may be out of date. I did not confirm whether a move happened."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-reshef",
+     "entry_name": "Reshef Lab",
+     "text": "The only non-PI person on the people section is Andrew Bigelow, a Biomedical Informatics master's student at HMS. They are not a PhD student or postdoc, so I left them out of the members list. No current postdocs or PhD students are listed."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-reshef",
+     "entry_name": "Reshef Lab",
+     "text": "The lab site lists the email format '1stinitiallastname at broadinstitute dot org' and no individual addresses, so I recorded no emails."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-reshef",
+     "entry_name": "Reshef Lab",
+     "text": "I did not find a Google Scholar URL."
+    },
+    {
+     "type": "flag",
+     "entry_id": "broad-reshef",
+     "entry_name": "Reshef Lab",
+     "text": "The people page may be incomplete or out of date."
+    },
+    {
+     "type": "flag",
+     "entry_id": "czb-streets",
+     "entry_name": "Streets Lab",
+     "text": "No PI move found: Streets is still at UC Berkeley, with a CZ Biohub investigator affiliation."
+    },
+    {
+     "type": "flag",
+     "entry_id": "czb-streets",
+     "entry_name": "Streets Lab",
+     "text": "The people page labels members 'Graduate Student' without saying PhD. I treated them as PhD students, which is an assumption."
+    },
+    {
+     "type": "flag",
+     "entry_id": "czb-streets",
+     "entry_name": "Streets Lab",
+     "text": "The page has no member profile links, research focus, year or emails, and I could not tell when it was last updated."
+    },
+    {
+     "type": "flag",
+     "entry_id": "czb-streets",
+     "entry_name": "Streets Lab",
+     "text": "I did not verify the research focus on a lab research page, and I did not find a Google Scholar URL."
+    },
+    {
+     "type": "flag",
+     "entry_id": "czb-purdom",
+     "entry_name": "Purdom Lab",
+     "text": "The PI has not moved. She is still at UC Berkeley Statistics. Her Biohub Investigator award runs 2022 to early 2027, and sources differ on whether it started in January or February 2022."
+    },
+    {
+     "type": "flag",
+     "entry_id": "czb-purdom",
+     "entry_name": "Purdom Lab",
+     "text": "The members page has one combined 'Current Graduate Students and Post-Docs' list of six people. It does not give roles, years or research focus, and it shows no last-updated date. I labelled all six 'PhD student' as a placeholder. Some may be postdocs or MA students, so the roles need checking."
+    },
+    {
+     "type": "flag",
+     "entry_id": "czb-purdom",
+     "entry_name": "Purdom Lab",
+     "text": "No emails were found on the lab page."
+    },
+    {
+     "type": "flag",
+     "entry_id": "czb-purdom",
+     "entry_name": "Purdom Lab",
+     "text": "The Google Scholar URL was not found, so it is null."
+    },
+    {
+     "type": "flag",
+     "entry_id": "czb-purdom",
+     "entry_name": "Purdom Lab",
+     "text": "The lab's last PhD alumna listed is Hao Wang (2024), whose thesis was on patient-level single-cell RNA-seq analysis."
+    },
+    {
+     "type": "flag",
+     "entry_id": "czb-paull",
+     "entry_name": "AI and Computational Biology group (Biohub New York)",
+     "text": "The people page lists no postdocs or PhD students. It lists only Ph.D.-level staff: Diane Adjavon (AI Scientist), Rowan Cassius (AI Scientist), Elise Flynn (Data Lead), Alireza Karbalayghareh (Senior AI Scientist) and Andrew Moorman (AI Scientist)."
+    },
+    {
+     "type": "flag",
+     "entry_id": "czb-paull",
+     "entry_name": "AI and Computational Biology group (Biohub New York)",
+     "text": "Evan Paull joined Biohub NY in 2024. Before that he worked at Schrödinger and BenevolentAI, and he did a postdoc at Columbia with Andrea Califano. No move is flagged."
+    },
+    {
+     "type": "flag",
+     "entry_id": "czb-paull",
+     "entry_name": "AI and Computational Biology group (Biohub New York)",
+     "text": "This is an industry-style institute platform rather than an academic lab, so PhD student positions are unlikely. Paull's profile page and Google Scholar page were not verified."
+    },
+    {
+     "type": "flag",
+     "entry_id": "czb-paull",
+     "entry_name": "AI and Computational Biology group (Biohub New York)",
+     "text": "The members page has no individual profile links or emails."
+    },
+    {
+     "type": "flag",
+     "entry_id": "czb-barreiro",
+     "entry_name": "Barreiro Lab",
+     "text": "The lab website (luis-barreirolab.org) failed to load because its HTTPS certificate has expired, so the people/members page could not be opened. No members are listed because none could be verified."
+    },
+    {
+     "type": "flag",
+     "entry_id": "czb-barreiro",
+     "entry_name": "Barreiro Lab",
+     "text": "No PI move found: the PI is still at the University of Chicago. The 'Chan Zuckerberg Biohub' listing refers to the CZ Biohub Chicago investigator appointment, not a change of institution."
+    },
+    {
+     "type": "flag",
+     "entry_id": "czb-barreiro",
+     "entry_name": "Barreiro Lab",
+     "text": "Search results mentioned Raul Aguirre-Gamboa as a past Chicago Fellow with Barreiro as mentor. That page is dated and I could not confirm he is a current member, so I left him out."
+    },
+    {
+     "type": "flag",
+     "entry_id": "czb-barreiro",
+     "entry_name": "Barreiro Lab",
+     "text": "The PI's Google Scholar URL was not found, so it is null."
+    },
+    {
+     "type": "flag",
+     "entry_id": "czb-barreiro",
+     "entry_name": "Barreiro Lab",
+     "text": "A previous position was Canada Research Chair at Université de Montréal (per Wikipedia). The PI is a Canadian-trained connection, and a US visa may be needed for the student."
+    },
+    {
+     "type": "flag",
+     "entry_id": "czb-altemose",
+     "entry_name": "Altemose Lab",
+     "text": "The listing says the lab is at Chan Zuckerberg Biohub. In fact the PI is faculty in Stanford Genetics, and CZ Biohub is an investigator award (2023-2028). This is not an independent institute, and there is no move."
+    },
+    {
+     "type": "flag",
+     "entry_id": "czb-altemose",
+     "entry_name": "Altemose Lab",
+     "text": "www.altemoselab.org redirects to a Google Sites page hosted under stanford.edu."
+    },
+    {
+     "type": "flag",
+     "entry_id": "czb-altemose",
+     "entry_name": "Altemose Lab",
+     "text": "The members page gives no years for members and no focus for most of them. Emails appear as usernames with @stanford.edu appended, and I treated them as the published addresses."
+    },
+    {
+     "type": "flag",
+     "entry_id": "czb-altemose",
+     "entry_name": "Altemose Lab",
+     "text": "Stanford is in the US, so the student may need a visa."
+    },
+    {
+     "type": "flag",
+     "entry_id": "czb-altemose",
+     "entry_name": "Altemose Lab",
+     "text": "Lab opened July 2023."
+    },
+    {
+     "type": "members_changed",
+     "entry_id": "czb-ioannidis",
+     "entry_name": "Ioannidis Group",
+     "text": "joined: Alex Zhao, Ayesha Bajwa, Daniel Lewinsohn, Oberon Dixon-Luinenburg"
+    },
+    {
+     "type": "flag",
+     "entry_id": "czb-ioannidis",
+     "entry_name": "Ioannidis Group",
+     "text": "No dedicated lab website or lab people page was found. The roster comes from the CCB profile page, and two names (Alex Zhao, Daniel Lewinsohn) come from other labs' pages, so it may be incomplete or out of date."
+    },
+    {
+     "type": "flag",
+     "entry_id": "czb-ioannidis",
+     "entry_name": "Ioannidis Group",
+     "text": "No postdocs were found on any page I checked."
+    },
+    {
+     "type": "flag",
+     "entry_id": "czb-ioannidis",
+     "entry_name": "Ioannidis Group",
+     "text": "Ayesha Bajwa and Oberon Dixon-Luinenburg are listed as Designated Emphasis students (their home PhD programs are elsewhere). I counted them as PhD students."
+    },
+    {
+     "type": "flag",
+     "entry_id": "czb-ioannidis",
+     "entry_name": "Ioannidis Group",
+     "text": "Ryan Chung's CCB profile lists the Ioannidis lab. I left him out because I couldn't confirm whether he is current or an alumnus."
+    },
+    {
+     "type": "flag",
+     "entry_id": "czb-ioannidis",
+     "entry_name": "Ioannidis Group",
+     "text": "No PI move was found. The PI is still at UC Berkeley, and the CZ Biohub link is an Investigator award (2022-2027), not a change of institution."
+    },
     {
      "type": "flag",
      "entry_id": "broad-gusev",
