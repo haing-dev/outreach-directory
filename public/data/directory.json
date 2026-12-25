@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T14:07:06+00:00",
+ "generated_at": "2026-12-25T19:56:21+00:00",
  "model": "claude-sonnet-5-5",
  "effort": "medium",
  "entries": [
@@ -351,26 +351,26 @@
    "group": "Notable PIs",
    "department_hint": null,
    "id": "other-vanloo",
-   "url": "https://mdanderson.org/research/departments-labs-institutes/labs/van-loo-laboratory.html",
-   "focus": "The lab uses \"molecular archeology of cancer\" to reconstruct how tumours evolve. It works out evolutionary history and subclonal structure from genomic data. It asks how cancers develop, how metastases spread and how resistance to therapy emerges. The listed areas are genomics, genome evolution, epigenetics and DNA methylation, with gastrointestinal, pancreatic, colorectal and sarcoma cancers. The lab is strongly computational: it has several data scientists and quantitative graduate students. I could not open the research page, so the specific methods (for example copy-number and clonality tools) come from the PI's known work and are not confirmed from the lab pages.",
+   "url": "https://www.mdanderson.org/research/departments-labs-institutes/labs/van-loo-laboratory.html",
+   "focus": "The lab studies how tumours evolve, using what it calls 'molecular archeology of cancer' to reconstruct their evolutionary history and subclonal architecture. It develops and applies computational methods for whole-genome and whole-exome sequencing data, including copy-number and clonal-structure analysis, to study somatic mutation and structural change. Applications include metastasis, therapy resistance and pan-cancer evolution. The lab is a mix of computational and data-science researchers, and it also works with clinical and visiting collaborators.",
    "topics": [
-    "tumour evolution",
-    "cancer genomics",
-    "subclonal reconstruction",
+    "cancer evolution",
+    "tumour whole-genome sequencing",
+    "subclonal architecture",
     "copy number / structural variation",
     "metastasis",
-    "DNA methylation"
+    "therapy resistance"
    ],
    "fit": {
     "score": 4,
-    "reason": "Strong overlap with cancer whole-genome sequencing, somatic mutation and structural variant analysis, and computational methods. Single-cell and spatial work is less clearly evident, and a US role may need a visa."
+    "reason": "The lab's tumour WGS, somatic mutation, copy-number and structural-variant methods overlap strongly with the student's interests, but single-cell/spatial and ML work is less evident and the role would need a US visa."
    },
    "flags": [
-    "PI is still at MD Anderson. He was previously a group leader at the Francis Crick Institute (London) and KU Leuven. A Crick lab page still appears in search results, but the MD Anderson page is the current one.",
-    "The members page does not give research focus or year of study for individuals, so those fields are null or generic.",
-    "Visiting members were excluded from the members list as they are not core lab postdocs or students. They are Toby Baker (UCLA), Jonas Demeulemeester (KU Leuven), Ben O'Leary (ICR), Maxime Tarabichi (ULB), Benjamin B. Morris (visiting postdoc, MD Anderson email), and Dexin Yang (visiting PhD student,",
-    "Noshad Hosseini is listed as an alumnus (postdoc, 2025–2026).",
-    "The lab's own site was not reachable, and no Google Scholar URL was seen, so scholar_url is null."
+    "PI has moved. Van Loo previously led a lab at the Francis Crick Institute and KU Leuven. He is now at MD Anderson in Houston, and the Crick and VIB pages are older.",
+    "The members page gives no research focus, year or personal profile links for individual members, so those fields are null or generic.",
+    "Dexin Yang (Visiting PhD student) and Benjamin B. Morris (Visiting postdoctoral fellow) are listed as visiting members, not core lab members, so they are excluded. Staff, rotation students and alumni are also excluded.",
+    "A Google Scholar URL was not seen, so it is left null.",
+    "The role would be in the US, so the student would likely need a visa."
    ],
    "sources": [
     {
@@ -378,17 +378,21 @@
      "url": "https://www.mdanderson.org/research/departments-labs-institutes/labs/van-loo-laboratory/lab-members.html"
     },
     {
+     "title": "Peter Van Loo – MD Anderson faculty profile",
+     "url": "https://faculty.mdanderson.org/profiles/peter_vanloo.html"
+    },
+    {
      "title": "Van Loo Laboratory (MD Anderson)",
-     "url": "https://mdanderson.org/research/departments-labs-institutes/labs/van-loo-laboratory.html"
+     "url": "https://www.mdanderson.org/research/departments-labs-institutes/labs/van-loo-laboratory.html"
     }
    ],
    "broken_links": [],
-   "refreshed_at": "2026-12-18T16:19:29+00:00",
+   "refreshed_at": "2026-12-25T19:55:55+00:00",
    "error": null,
    "pi_profile": {
     "name": "Peter Van Loo",
-    "title": "Professor and CPRIT Scholar",
-    "profile_url": "http://faculty.mdanderson.org/profiles/peter_vanloo.html",
+    "title": "Professor and CPRIT Scholar in Cancer Research",
+    "profile_url": "https://faculty.mdanderson.org/profiles/peter_vanloo.html",
     "scholar_url": null
    },
    "members": [
@@ -396,7 +400,7 @@
      "name": "Andrew Lynch",
      "role": "Postdoc",
      "year": null,
-     "focus": "Not stated on the members page",
+     "focus": "Not described on the members page",
      "email": null,
      "profile_url": null
     },
@@ -404,7 +408,7 @@
      "name": "Leah Weber",
      "role": "Postdoc",
      "year": null,
-     "focus": "Not stated on the members page",
+     "focus": "Not described on the members page",
      "email": null,
      "profile_url": null
     },
@@ -412,7 +416,7 @@
      "name": "Evit John",
      "role": "PhD student",
      "year": null,
-     "focus": "Biostatistics, UTHealth School of Public Health; topic not stated",
+     "focus": "Not described; UTHealth School of Public Health, Biostatistics",
      "email": null,
      "profile_url": null
     },
@@ -420,7 +424,7 @@
      "name": "Lanning Welsch",
      "role": "PhD student",
      "year": null,
-     "focus": "Quantitative Sciences; topic not stated",
+     "focus": "Not described; UT MD Anderson UTHealth GSBS, Quantitative Sciences",
      "email": null,
      "profile_url": null
     },
@@ -428,7 +432,7 @@
      "name": "Siqi (Lesky) Lai",
      "role": "PhD student",
      "year": null,
-     "focus": "Quantitative Sciences; topic not stated",
+     "focus": "Not described; UT MD Anderson UTHealth GSBS, Quantitative Sciences",
      "email": null,
      "profile_url": null
     },
@@ -436,7 +440,7 @@
      "name": "Thomas Mitchell",
      "role": "PhD student",
      "year": null,
-     "focus": "Quantitative Sciences; topic not stated",
+     "focus": "Not described; UT MD Anderson UTHealth GSBS, Quantitative Sciences",
      "email": null,
      "profile_url": null
     },
@@ -444,12 +448,12 @@
      "name": "Yixiao Cheng",
      "role": "PhD student",
      "year": null,
-     "focus": "Quantitative Sciences, MD Anderson UTHealth GSBS; topic not stated",
+     "focus": "Not described; UT MD Anderson UTHealth GSBS, Quantitative Sciences",
      "email": null,
      "profile_url": null
     }
    ],
-   "department": "Departments not named on the lab page. Graduate students come through the MD Anderson UTHealth Graduate School's Quantitative Sciences program and Biostatistics (UTHealth School of Public Health).",
+   "department": "Department of Genetics (Division of Discovery Science); joint appointment in Department of Genomic Medicine",
    "location": "Houston, Texas, USA",
    "current_institution": "The University of Texas MD Anderson Cancer Center",
    "members_page": "https://www.mdanderson.org/research/departments-labs-institutes/labs/van-loo-laboratory/lab-members.html"
@@ -18509,25 +18513,24 @@
    "department_hint": "Biomedical Informatics, HMS",
    "id": "harvard-park",
    "url": "https://compbio.hms.harvard.edu/",
-   "focus": "The lab develops computational and statistical methods to analyse large genomic datasets. It aims to understand the genetic and epigenetic mechanisms of disease. A major theme is mutational processes in normal and cancer cells, including somatic mutations and structural variants, and how they affect gene regulation. The lab also builds data-analysis infrastructure and software for large consortia. Its roster includes a SMaHT Data Analysis Center team and a 4D Nucleome data coordination team. The topic list below also reflects the lab's chromatin and 3D genome work, which I did not check on the research page.",
+   "focus": "The lab uses computational and statistical analysis of large genomic datasets to study the genetic and epigenetic mechanisms of disease. A main interest is mutational processes in normal and cancer cells, and how they affect gene regulation. The lab takes part in large consortia: SMaHT (somatic mosaicism across human tissues), the Brain Somatic Mosaicism Network (autism and schizophrenia), the Ludwig Center (cancer therapy resistance) and the International Cancer Genome Consortium. It also leads the Data Coordination and Analysis Center for the 4D Nucleome project, which covers 3D genome and chromatin data.",
    "topics": [
-    "somatic mutation",
+    "somatic mutation / mosaicism",
     "cancer genomics",
-    "structural variants",
-    "computational methods",
-    "chromatin / 3D genome",
-    "consortium data analysis"
+    "whole-genome sequencing analysis",
+    "epigenomics / 4D Nucleome",
+    "computational method development"
    ],
    "fit": {
-    "score": 5,
-    "reason": "Strong overlap with the student's interests in cancer genomics, somatic mutation and structural variant analysis, and computational methods. The lab also has a close UBC connection, since its research scientist Hye-Jung Chun has a UBC PhD. Single-cell and spatial omics coverage is less certain, and "
+    "score": 4,
+    "reason": "Strong overlap with the student's cancer WGS, somatic mutation and computational-methods interests. Single-cell/spatial work is only a partial match, and a US visa would likely be needed."
    },
    "flags": [
-    "No PI move found: the DBMI page and the lab site both list Park at Harvard Medical School.",
-    "Individual research foci and emails are not published on the people page, so those fields are null or 'not stated'.",
-    "The people page has no dates for current members, so student years are unknown.",
-    "Tim Guan (summer intern/undergraduate) was excluded.",
-    "Staff and research scientists were excluded. Hye-Jung Chun, who has a UBC PhD, is a research associate and Associate Director of the SMaHT Data Analysis Center."
+    "The PI is still at Harvard Medical School, so there has been no move.",
+    "The people page does not show research focus, emails or the year of study for members. Individual profile pages were not opened.",
+    "Not included as postdocs or PhD students: research scientist Elizabeth (Hye-Jung) Chun (PhD from UBC, Associate Director of the SMaHT Data Analysis Center), staff and engineers, and undergraduate intern Tim Guan.",
+    "Kate Woo is listed as a postdoc but is described as a Visiting Scholar.",
+    "Recent alumni include Julia Markowski (postdoc, 2022–2026) and Dominik Glodzik (2021–2026). Yifan Zhao (PhD, 2020–2025) and Teng Gao (PhD, 2022–2024) have also left."
    ],
    "sources": [
     {
@@ -18539,17 +18542,21 @@
      "url": "https://compbio.hms.harvard.edu/people"
     },
     {
-     "title": "Peter Park - HMS DBMI",
+     "title": "Peter J Park profile (Park Lab)",
+     "url": "https://compbio.hms.harvard.edu/people/peter-j-park"
+    },
+    {
+     "title": "Peter Park (HMS DBMI)",
      "url": "https://dbmi.hms.harvard.edu/people/peter-park"
     }
    ],
    "broken_links": [],
-   "refreshed_at": "2026-12-18T16:19:05+00:00",
+   "refreshed_at": "2026-12-25T19:55:19+00:00",
    "error": null,
    "pi_profile": {
     "name": "Peter J. Park",
-    "title": "Professor of Biomedical Informatics; Director, Bioinformatics and Integrative Genomics (BIG) PhD program",
-    "profile_url": "https://dbmi.hms.harvard.edu/people/peter-park",
+    "title": "Professor of Biomedical Informatics",
+    "profile_url": "https://compbio.hms.harvard.edu/people/peter-j-park",
     "scholar_url": null
    },
    "members": [
@@ -18557,7 +18564,7 @@
      "name": "Cait Harrigan",
      "role": "Postdoc",
      "year": null,
-     "focus": "Not stated on the people page",
+     "focus": "Not listed on the people page (PhD, Toronto)",
      "email": null,
      "profile_url": "https://compbio.hms.harvard.edu/people/cait-harrigan"
     },
@@ -18565,7 +18572,7 @@
      "name": "Christophe Boetto",
      "role": "Postdoc",
      "year": null,
-     "focus": "Not stated on the people page",
+     "focus": "Not listed on the people page (PhD, Institut Pasteur / Université de Paris Cité)",
      "email": null,
      "profile_url": "https://compbio.hms.harvard.edu/people/christophe-boetto"
     },
@@ -18573,7 +18580,7 @@
      "name": "Corinne Sexton",
      "role": "Postdoc",
      "year": null,
-     "focus": "Not stated on the people page",
+     "focus": "Not listed on the people page (PhD, UNLV)",
      "email": null,
      "profile_url": "https://compbio.hms.harvard.edu/people/corinne-sexton"
     },
@@ -18581,7 +18588,7 @@
      "name": "Han (Flora) Qu",
      "role": "Postdoc",
      "year": null,
-     "focus": "Not stated on the people page",
+     "focus": "Not listed on the people page (PhD, UC Riverside)",
      "email": null,
      "profile_url": "https://compbio.hms.harvard.edu/people/han-qu"
     },
@@ -18589,7 +18596,7 @@
      "name": "Hu Jin",
      "role": "Postdoc",
      "year": null,
-     "focus": "Not stated on the people page",
+     "focus": "Not listed on the people page (PhD in Physics, UIUC)",
      "email": null,
      "profile_url": "https://compbio.hms.harvard.edu/people/hu-jin"
     },
@@ -18597,7 +18604,7 @@
      "name": "Kyung Ah (Kate) Woo",
      "role": "Postdoc",
      "year": null,
-     "focus": "Listed as Visiting Scholar under Postdoctoral Fellows. Focus not stated.",
+     "focus": "Listed under postdoctoral fellows as a Visiting Scholar (MD and PhD, Seoul National University). Focus not listed.",
      "email": null,
      "profile_url": "https://compbio.hms.harvard.edu/people/kyung-ah-woo"
     },
@@ -18605,7 +18612,7 @@
      "name": "L. Joe Luquette",
      "role": "Postdoc",
      "year": null,
-     "focus": "Not stated on the people page",
+     "focus": "Not listed on the people page (PhD, BIG, HMS)",
      "email": null,
      "profile_url": "https://compbio.hms.harvard.edu/people/lovelace-joe-luquette"
     },
@@ -18613,7 +18620,7 @@
      "name": "Sangmi (Sandra) Lee",
      "role": "Postdoc",
      "year": null,
-     "focus": "Not stated on the people page",
+     "focus": "Not listed on the people page (PhD, KAIST)",
      "email": null,
      "profile_url": "https://compbio.hms.harvard.edu/people/sangmi-sandra-lee"
     },
@@ -18621,7 +18628,7 @@
      "name": "Vinay Viswanadham",
      "role": "Postdoc",
      "year": null,
-     "focus": "Not stated on the people page",
+     "focus": "Not listed on the people page (PhD, BIG, HMS)",
      "email": null,
      "profile_url": "https://compbio.hms.harvard.edu/people/vinay-viswanadham"
     },
@@ -18629,7 +18636,7 @@
      "name": "Yuwei Zhang",
      "role": "Postdoc",
      "year": null,
-     "focus": "Not stated on the people page",
+     "focus": "Not listed on the people page (PhD, City University of Hong Kong)",
      "email": null,
      "profile_url": "https://compbio.hms.harvard.edu/people/yuwei-zhang"
     },
@@ -18637,7 +18644,7 @@
      "name": "Allen Lynch",
      "role": "PhD student",
      "year": null,
-     "focus": "BIG PhD program. Focus not stated.",
+     "focus": "Not listed on the people page (BIG PhD program)",
      "email": null,
      "profile_url": "https://compbio.hms.harvard.edu/people/allen-lynch"
     },
@@ -18645,7 +18652,7 @@
      "name": "Ann Caplin",
      "role": "PhD student",
      "year": null,
-     "focus": "BIG PhD program. Focus not stated.",
+     "focus": "Not listed on the people page (BIG PhD program)",
      "email": null,
      "profile_url": "https://compbio.hms.harvard.edu/people/ann-caplin"
     },
@@ -18653,7 +18660,7 @@
      "name": "Daniel Feng",
      "role": "PhD student",
      "year": null,
-     "focus": "BIG PhD program. Focus not stated.",
+     "focus": "Not listed on the people page (BIG PhD program)",
      "email": null,
      "profile_url": "https://compbio.hms.harvard.edu/people/daniel-feng"
     },
@@ -18661,14 +18668,14 @@
      "name": "Yujie Guo",
      "role": "PhD student",
      "year": null,
-     "focus": "BIG PhD program. Focus not stated.",
+     "focus": "Not listed on the people page (BIG PhD program)",
      "email": null,
      "profile_url": "https://compbio.hms.harvard.edu/people/yujie-guo"
     }
    ],
-   "department": "Department of Biomedical Informatics (HMS); affiliated with the Ludwig Center at Harvard, the Division of Genetics at Brigham and Women's Hospital, and Harvard-MIT HST",
-   "location": "Boston, Massachusetts, USA",
-   "current_institution": "Harvard Medical School, Harvard University",
+   "department": "Department of Biomedical Informatics; affiliated with the Ludwig Center at Harvard, the Division of Genetics at Brigham and Women's Hospital, and Harvard-MIT HST. Park also directs the HMS Bioinformat",
+   "location": "Boston, MA, USA",
+   "current_institution": "Harvard Medical School (Harvard University)",
    "members_page": "https://compbio.hms.harvard.edu/people"
   },
   {
@@ -19413,46 +19420,50 @@
    "department_hint": "EECS / Mathematics",
    "id": "mit-berger",
    "url": "https://labberger.github.io",
-   "focus": "The lab works at the intersection of computer science, mathematics and biology. It builds algorithms and machine learning methods for biological networks, protein structure and evolution, and single-cell and regulatory genomics. A second theme is precision medicine and medical genomics, including privacy-preserving and fairness-aware genomic analysis and uncertainty quantification. Current students and postdocs work on protein language models, diffusion and generative models for structure, graph representation learning for single-cell data, and computational genomics.",
+   "focus": "The lab designs algorithms that extract biological insight from large datasets. Its listed research areas are biological networks and machine learning, evolutionary and computational biology, and precision medicine and medical genomics. Past work covers compressive genomics, network inference, structural bioinformatics, and genomic privacy. Current members work on protein language models and structure/diffusion models, single-cell genomics and regulatory genomics, and privacy, fairness and uncertainty quantification for genomic data. Methods are mostly machine learning, applied mathematics and statistics.",
    "topics": [
     "computational biology",
     "machine learning for genomics",
     "protein language models",
     "single-cell genomics",
-    "regulatory genomics",
-    "privacy and fairness in genomics"
+    "genomic privacy",
+    "regulatory genomics"
    ],
    "fit": {
     "score": 3,
-    "reason": "The lab is strong in ML methods for genomics and single-cell omics, which match two of the student's interests, but it does little on cancer, tumour WGS or structural variants and somatic mutation analysis. Visa and location add some friction."
+    "reason": "The lab overlaps on ML for genomics and single-cell methods, but it does little cancer genomics, tumour WGS or structural-variant work, and it focuses more on protein and structural ML. The student would also need a US visa."
    },
    "flags": [
-    "No PI move found: the MIT-affiliated CSB PhD faculty page still lists Berger in EECS and Mathematics.",
-    "The members page shows only a '© 2026' line and no update date, so the roster may be stale.",
-    "No individual emails are published; the only contact is the general lab address bab@mit.edu.",
-    "Year of study is not listed for anyone.",
-    "David Kwabi-Addo (EECS MEng) is listed but was left out because MEng is not a PhD."
+    "No move found: the PI is still at MIT, listed in both EECS and Mathematics.",
+    "The members page shows no update date, only a 2026 copyright footer, and no start years, so the year field is null for everyone.",
+    "The page text said 13 PhD students, but only 12 were listed, so the roster may be incomplete.",
+    "No individual emails are published on the page. The lab contact is bab@mit.edu, taken from the CSB faculty page.",
+    "Google Scholar URL not verified."
    ],
    "sources": [
     {
-     "title": "Berger Lab at MIT CSAIL - group",
+     "title": "Berger Lab group page",
      "url": "https://labberger.github.io/group"
     },
     {
-     "title": "Bonnie Berger - MIT CSB PhD faculty page",
+     "title": "Berger Lab home",
+     "url": "https://labberger.github.io"
+    },
+    {
+     "title": "CSB PhD: Bonnie Berger faculty page",
      "url": "https://csbphd.mit.edu/faculty/bonnie-berger/"
     },
     {
-     "title": "Berger Lab at MIT CSAIL",
-     "url": "https://labberger.github.io"
+     "title": "Berger CSAIL page",
+     "url": "https://people.csail.mit.edu/bab/"
     }
    ],
    "broken_links": [],
-   "refreshed_at": "2026-12-18T16:18:43+00:00",
+   "refreshed_at": "2026-12-25T19:55:10+00:00",
    "error": null,
    "pi_profile": {
     "name": "Bonnie Berger",
-    "title": "Simons Professor of Mathematics and Professor of Electrical Engineering and Computer Science",
+    "title": "Simons Professor of Mathematics; Professor of Electrical Engineering and Computer Science; Head of the Computation and Biology group, CSAIL",
     "profile_url": "https://csbphd.mit.edu/faculty/bonnie-berger/",
     "scholar_url": null
    },
@@ -19461,7 +19472,7 @@
      "name": "Ruochi Zhang",
      "role": "Postdoc",
      "year": null,
-     "focus": "Graph representation learning, single-cell genomics, gene regulation",
+     "focus": "Graph representation learning, single-cell genomics, gene regulation (Eric and Wendy Schmidt Postdoctoral Fellow)",
      "email": null,
      "profile_url": "https://ruochiz.com"
     },
@@ -19477,7 +19488,7 @@
      "name": "Bowen Jing",
      "role": "PhD student",
      "year": null,
-     "focus": "Protein structure, molecular dynamics, diffusion models (co-advised with Tommi Jaakkola)",
+     "focus": "Protein structure, molecular dynamics, diffusion models (EECS, co-advised with Tommi Jaakkola)",
      "email": null,
      "profile_url": "https://people.csail.mit.edu/bjing"
     },
@@ -19485,7 +19496,7 @@
      "name": "Daniel Lazarev",
      "role": "PhD student",
      "year": null,
-     "focus": "Variational principles for optimal data representations, entropy and information, statistical genetics (Math PhD + Stony Brook MD)",
+     "focus": "Variational principles for data representations, entropy and information, statistical genetics (Math PhD + Stony Brook MD)",
      "email": null,
      "profile_url": null
     },
@@ -19493,7 +19504,7 @@
      "name": "Daniel Schäffer",
      "role": "PhD student",
      "year": null,
-     "focus": "Regulatory genomics, evolution, host-pathogen interactions",
+     "focus": "Regulatory genomics, evolution, host-pathogen interactions (CSB)",
      "email": null,
      "profile_url": "https://orcid.org/0000-0003-3608-152X"
     },
@@ -19501,7 +19512,7 @@
      "name": "Helen Kang",
      "role": "PhD student",
      "year": null,
-     "focus": "Regulatory genomics, single-cell analysis (co-advised with Rajat Gupta)",
+     "focus": "Regulatory genomics, single-cell analysis (CSB, co-advised with Rajat Gupta)",
      "email": null,
      "profile_url": null
     },
@@ -19509,7 +19520,7 @@
      "name": "Lillian Zhang",
      "role": "PhD student",
      "year": null,
-     "focus": "Computational genomics",
+     "focus": "Computational genomics (EECS)",
      "email": null,
      "profile_url": null
     },
@@ -19517,7 +19528,7 @@
      "name": "Megan Le",
      "role": "PhD student",
      "year": null,
-     "focus": "Computational genomics (co-advised with Heng Li)",
+     "focus": "Computational genomics (EECS, co-advised with Heng Li)",
      "email": null,
      "profile_url": "https://megankle.com"
     },
@@ -19525,7 +19536,7 @@
      "name": "Mihir Bafna",
      "role": "PhD student",
      "year": null,
-     "focus": "Generative modeling, structural biology, single-cell",
+     "focus": "Generative modeling, structural biology, single-cell (EECS)",
      "email": null,
      "profile_url": "https://mihirbafna.github.io/"
     },
@@ -19533,7 +19544,7 @@
      "name": "Onkar Gujral",
      "role": "PhD student",
      "year": null,
-     "focus": "Machine learning for biology, interpretability",
+     "focus": "Machine learning for biology, interpretability (Math)",
      "email": null,
      "profile_url": null
     },
@@ -19541,7 +19552,7 @@
      "name": "Seokmin Ha",
      "role": "PhD student",
      "year": null,
-     "focus": "Causal inference, mathematical modeling",
+     "focus": "Causal inference, mathematical modeling (Math)",
      "email": null,
      "profile_url": null
     },
@@ -19549,7 +19560,7 @@
      "name": "Shuvom Sadhuka",
      "role": "PhD student",
      "year": null,
-     "focus": "Uncertainty quantification, fairness, privacy",
+     "focus": "Uncertainty quantification, fairness, privacy (EECS)",
      "email": null,
      "profile_url": "https://shuvom-s.github.io"
     },
@@ -19557,14 +19568,14 @@
      "name": "Varun Ullanat",
      "role": "PhD student",
      "year": null,
-     "focus": "Protein language models, antibody design, diffusion models",
+     "focus": "Protein language models, antibody design, diffusion models (EECS)",
      "email": null,
      "profile_url": "https://www.linkedin.com/in/varun-ullanat-39aa68187"
     }
    ],
-   "department": "EECS and Mathematics; CSAIL Computation and Biology group",
+   "department": "EECS and Mathematics; CSAIL Computation and Biology group; Computational and Systems Biology (CSB) PhD program",
    "location": "Cambridge, MA, USA",
-   "current_institution": "Massachusetts Institute of Technology",
+   "current_institution": "Massachusetts Institute of Technology (MIT)",
    "members_page": "https://labberger.github.io/group"
   },
   {
@@ -19578,46 +19589,46 @@
    "department_hint": "Biological Engineering",
    "id": "mit-bryson",
    "url": "https://www.brysonlab.org/",
-   "focus": "The lab studies how Mycobacterium tuberculosis infection varies between hosts and what lets some lesions clear the bacteria completely. They build quantitative tools and models that span scales, from single infected cells to whole infected animals, using both immunology and microbiology approaches. They aim to identify the macrophage processes that kill bacteria and the mechanisms bacteria use to resist them. They also want to reprogram macrophage function as a basis for TB vaccine design. Computational and systems-level work is part of the program, but the lab is infection and immunology focused, not cancer focused.",
+   "focus": "The lab combines immunoengineering, molecular microbiology, and synthetic and systems biology to develop therapeutics for infectious diseases and immunologic disorders. Its main system is Mycobacterium tuberculosis (Mtb). The lab studies why infection outcomes differ between individuals and what pushes lesions toward bacterial clearance. It builds tools to study infection from single cells up to infected animals, including macrophage and innate immune profiling. Its long-term goal is to reverse-engineer a TB vaccine by working out which macrophage processes kill Mtb, how the bacteria resist them, and how macrophage function can be modulated.",
    "topics": [
     "tuberculosis",
     "macrophage biology",
-    "host-pathogen interactions",
+    "innate immunity",
     "systems immunology",
     "vaccine design",
-    "quantitative modeling"
+    "immunoengineering"
    ],
    "fit": {
     "score": 2,
-    "reason": "The lab does quantitative and single-cell-scale work on TB host-pathogen biology, which overlaps only loosely with the student's computational and single-cell methods interests, and it has no cancer genomics, structural variant or tumour sequencing work; a US visa may also be needed."
+    "reason": "The lab works on TB host-pathogen immunology with systems-biology and some computational methods, so it overlaps only weakly with the student's focus on cancer genomics, structural variants and tumour sequencing. It is also a US lab, so a visa may be needed."
    },
    "flags": [
-    "PI is still at MIT, so no move was found. The csbphd.mit.edu page lists him as Assistant Professor, while the lab site lists him as Associate Professor. The lab site title is probably the more current one.",
-    "brysonlab.mit.edu/team redirects (301) to www.brysonlab.org. The site footer shows a 2025 copyright and has no last-updated date.",
-    "The roster is inconsistent. A search snippet of the old team page listed Diana Gong and Owen Leddy as alumni, but the new site lists them under graduate students. I left them out as probable alumni, so verify before contacting them.",
-    "Heyuan (Michael) Ni appears only on the new site and was not on the older roster.",
-    "The site does not say whether the 'graduate students' are all PhD students."
+    "PI is still at MIT, with no move found. The csbphd.mit.edu page still says Assistant Professor, but the lab site says Associate Professor, so the csbphd page looks out of date.",
+    "The old URL brysonlab.mit.edu/team redirects (301) to brysonlab.org.",
+    "The team page gives no year, research focus or visible email for members. Emails sit behind obfuscated email icons, so none are listed here.",
+    "A Ragon Institute staging page (ragonstaging.partners.org/bryson) lists an older roster. Only Diana Gong and Owen Leddy overlap with the current site, and I did not use that page for members.",
+    "Search results spelled Cal Gunnarsson's name differently from the lab site, which has 'Gunnarson'. I used the lab site's spelling."
    ],
    "sources": [
     {
-     "title": "MIT CSB PhD - Bryan Bryson",
-     "url": "https://csbphd.mit.edu/faculty/bryan-bryson/"
-    },
-    {
-     "title": "Bryson Lab website (team section)",
+     "title": "Bryson Lab homepage and team",
      "url": "https://www.brysonlab.org/"
     },
     {
-     "title": "Bryson Lab team (old URL, redirects)",
+     "title": "MIT CSB PhD faculty page: Bryan Bryson",
+     "url": "https://csbphd.mit.edu/faculty/bryan-bryson/"
+    },
+    {
+     "title": "Old Bryson Lab team URL (redirects to brysonlab.org)",
      "url": "https://brysonlab.mit.edu/team"
     }
    ],
    "broken_links": [],
-   "refreshed_at": "2026-12-18T16:18:52+00:00",
+   "refreshed_at": "2026-12-25T19:55:01+00:00",
    "error": null,
    "pi_profile": {
     "name": "Bryan Bryson",
-    "title": "Associate Professor of Biological Engineering; Core Member, Ragon Institute of MGH, MIT and Harvard",
+    "title": "Associate Professor of Biological Engineering, MIT; Core Member, Ragon Institute of MGH, MIT and Harvard",
     "profile_url": "https://csbphd.mit.edu/faculty/bryan-bryson/",
     "scholar_url": null
    },
@@ -19626,7 +19637,7 @@
      "name": "Jonathan Padilla Gomez",
      "role": "Postdoc",
      "year": null,
-     "focus": "Not stated on the team page.",
+     "focus": "Not listed on the team page",
      "email": null,
      "profile_url": null
     },
@@ -19634,7 +19645,7 @@
      "name": "Lerato Hlaka",
      "role": "Postdoc",
      "year": null,
-     "focus": "Not stated on the team page; the lab works on TB host-pathogen biology.",
+     "focus": "Not listed on the team page",
      "email": null,
      "profile_url": null
     },
@@ -19642,15 +19653,15 @@
      "name": "Ben Allsup",
      "role": "PhD student",
      "year": null,
-     "focus": "Not stated on the team page.",
+     "focus": "Not listed on the team page",
      "email": null,
      "profile_url": null
     },
     {
-     "name": "Cal Gunnarsson",
+     "name": "Cal Gunnarson",
      "role": "PhD student",
      "year": null,
-     "focus": "Not stated on the team page.",
+     "focus": "Not listed on the team page",
      "email": null,
      "profile_url": null
     },
@@ -19658,7 +19669,15 @@
      "name": "Christine Zheng",
      "role": "PhD student",
      "year": null,
-     "focus": "Not stated on the team page.",
+     "focus": "Not listed on the team page",
+     "email": null,
+     "profile_url": null
+    },
+    {
+     "name": "Diana Gong",
+     "role": "PhD student",
+     "year": null,
+     "focus": "Not listed on the team page",
      "email": null,
      "profile_url": null
     },
@@ -19666,7 +19685,7 @@
      "name": "Heyuan (Michael) Ni",
      "role": "PhD student",
      "year": null,
-     "focus": "Not stated on the team page.",
+     "focus": "Not listed on the team page",
      "email": null,
      "profile_url": null
     },
@@ -19674,7 +19693,15 @@
      "name": "Jacob Hochfelder",
      "role": "PhD student",
      "year": null,
-     "focus": "Not stated on the team page.",
+     "focus": "Not listed on the team page",
+     "email": null,
+     "profile_url": null
+    },
+    {
+     "name": "Owen Leddy",
+     "role": "PhD student",
+     "year": null,
+     "focus": "Not listed on the team page",
      "email": null,
      "profile_url": null
     },
@@ -19682,12 +19709,12 @@
      "name": "Rachel McGinn",
      "role": "PhD student",
      "year": null,
-     "focus": "Not stated on the team page.",
+     "focus": "Not listed on the team page",
      "email": null,
      "profile_url": null
     }
    ],
-   "department": "Department of Biological Engineering; Ragon Institute of MGH, MIT and Harvard",
+   "department": "Biological Engineering; Ragon Institute of MGH, MIT and Harvard",
    "location": "Cambridge, MA, USA",
    "current_institution": "Massachusetts Institute of Technology (MIT)",
    "members_page": "https://www.brysonlab.org/"
@@ -20158,42 +20185,42 @@
    "department_hint": "Chemical Engineering",
    "id": "mit-coley",
    "url": "https://coley.mit.edu",
-   "focus": "The lab combines AI and chemistry to model how molecules behave, interact and react. It uses those models to design new molecules, mainly for therapeutic discovery. Its main methods are machine learning for synthesis planning and retrosynthesis, reaction outcome and mechanism prediction, generative models for small-molecule and 3D structure-based drug design, and mass-spectrometry structure elucidation. Most work is computational, and laboratory automation is used to test hypotheses and generate experimental data. The lab does not work on genomics or sequencing.",
+   "focus": "The lab combines chemical engineering, computer science and chemistry to make computer-assisted chemical discovery more useful. Most of its work is computational. It builds machine learning methods for retrosynthesis and synthesis planning, reaction outcome and mechanism prediction, and generative design of small molecules. It also works on structure elucidation from mass spectra and on 3D drug design. Laboratory automation and high-throughput experiments are used to test model predictions and to produce high-quality data for drug discovery, chemical synthesis and materials science.",
    "topics": [
-    "computer-aided synthesis planning",
+    "retrosynthesis / synthesis planning",
     "generative molecular design",
     "reaction prediction",
-    "mass spectrometry / structure elucidatio",
+    "mass spectrometry structure elucidation",
     "lab automation",
-    "drug discovery ML"
+    "ML for drug discovery"
    ],
    "fit": {
-    "score": 1,
-    "reason": "The lab works on ML for small-molecule chemistry and synthesis. It has no cancer genomics, sequencing, structural variant or single-cell work, so the only overlap is generic ML methods."
+    "score": 2,
+    "reason": "The lab shares an interest in computational methods and machine learning, but its work is small-molecule chemistry. It has almost no cancer genomics, sequencing, structural variant or single-cell work, and the only cancer link is a nanoparticle therapeutics project. A US role would probably also nee"
    },
    "flags": [
-    "No move: the PI is still at MIT.",
-    "The two MIT pages give slightly different titles: the lab page says Associate Professor, and the CSB PhD page still says Assistant Professor.",
-    "Google Scholar URL not verified, so left null.",
-    "Anna Marija Sumrova is a visiting student from the University of Cambridge.",
-    "Cohort years are not listed on the people page."
+    "No move found: the PI is still at MIT.",
+    "The Google Scholar URL was not verified, so it is null.",
+    "The CSB PhD page gives a different title wording ('Henri Slezynger (1957) Career Development Assistant Professor'). The lab page gives Associate Professor, Class of 1957 Career Development Professor. I used the lab page, and the title may need a check.",
+    "Anna Marija Sumrova is a visiting PhD student from Cambridge, so she may not count as a core member.",
+    "Year of study is not listed for any member."
    ],
    "sources": [
     {
-     "title": "Coley Group People",
+     "title": "Coley Group - People",
      "url": "https://coley.mit.edu/people"
     },
     {
-     "title": "MIT CSB PhD faculty page: Connor W. Coley",
+     "title": "MIT CSB PhD - Connor W. Coley",
      "url": "https://csbphd.mit.edu/faculty/connor-w-coley/"
     }
    ],
    "broken_links": [],
-   "refreshed_at": "2026-12-18T16:20:05+00:00",
+   "refreshed_at": "2026-12-25T19:56:21+00:00",
    "error": null,
    "pi_profile": {
     "name": "Connor W. Coley",
-    "title": "Associate Professor, Class of 1957 Career Development Professor (Chemical Engineering; EECS)",
+    "title": "Associate Professor, Class of 1957 Career Development Professor, Chemical Engineering (also EECS and the Schwarzman College of Computing)",
     "profile_url": "https://csbphd.mit.edu/faculty/connor-w-coley/",
     "scholar_url": null
    },
@@ -20202,7 +20229,7 @@
      "name": "Ashfaq Iftakher",
      "role": "Postdoc",
      "year": null,
-     "focus": "Process-aware computer-aided synthesis planning, multiscale decision-making",
+     "focus": "Process-chemistry-aware synthesis planning; multiscale decision-making",
      "email": null,
      "profile_url": "https://www.linkedin.com/in/ashfaqiftakher/"
     },
@@ -20210,7 +20237,7 @@
      "name": "Jonas Rein",
      "role": "Postdoc",
      "year": null,
-     "focus": "Data-driven methods plus organic chemistry to find synthesis gaps (co-advised with Masha Elkin)",
+     "focus": "Combining organic chemistry with data-driven methods to find gaps in organic synthesis (co-advised with Masha Elkin)",
      "email": null,
      "profile_url": "https://www.linkedin.com/in/jonas-rein-68a59a23b"
     },
@@ -20218,7 +20245,7 @@
      "name": "Jordan Liles",
      "role": "Postdoc",
      "year": null,
-     "focus": "ML-driven catalyst design, automated reaction optimization, asymmetric methods",
+     "focus": "ML for catalyst design and automation-assisted reaction optimization",
      "email": null,
      "profile_url": "https://www.linkedin.com/in/jordan-liles-934879126/"
     },
@@ -20226,7 +20253,7 @@
      "name": "Runzhong Wang",
      "role": "Postdoc",
      "year": null,
-     "focus": "ML and combinatorial optimization for computational metabolomics",
+     "focus": "ML and combinatorial optimization; computational metabolomics",
      "email": null,
      "profile_url": "https://twitter.com/runzhong_wang"
     },
@@ -20234,7 +20261,7 @@
      "name": "Alex Stoneman",
      "role": "PhD student",
      "year": null,
-     "focus": "High-throughput experimentation and ML for nanoparticle cancer therapeutics (with Paula Hammond)",
+     "focus": "High-throughput experimentation and ML for nanoparticle-based cancer treatments (co-advised by Paula Hammond)",
      "email": null,
      "profile_url": "https://www.linkedin.com/in/alex-stoneman/"
     },
@@ -20242,7 +20269,7 @@
      "name": "Anji Zhang",
      "role": "PhD student",
      "year": null,
-     "focus": "ML for reaction outcome prediction and optimization (with Timothy Jamison)",
+     "focus": "ML for reaction outcome prediction and reaction optimization (co-advised by Timothy Jamison)",
      "email": null,
      "profile_url": "https://www.linkedin.com/in/anji-zhang/"
     },
@@ -20250,7 +20277,7 @@
      "name": "Anna Marija Sumrova",
      "role": "PhD student",
      "year": null,
-     "focus": "Computational analysis of spectral data (visiting from Cambridge)",
+     "focus": "Computational tools for spectral data analysis (visiting student from the University of Cambridge)",
      "email": null,
      "profile_url": "https://www.linkedin.com/in/amsumrova/"
     },
@@ -20258,7 +20285,7 @@
      "name": "Bryan Wang",
      "role": "PhD student",
      "year": null,
-     "focus": "ML to understand and design enzymes (with Rafael Gómez-Bombarelli)",
+     "focus": "ML for understanding and designing enzymes (co-advised by Rafael Gómez-Bombarelli)",
      "email": null,
      "profile_url": "https://www.linkedin.com/in/bryan-wang-8259a21a9/"
     },
@@ -20266,7 +20293,7 @@
      "name": "Hongxuan Liu",
      "role": "PhD student",
      "year": null,
-     "focus": "Discrete diffusion for small-molecule generation; structure elucidation from tandem MS",
+     "focus": "Discrete diffusion generative models for small molecules; structure elucidation from tandem MS",
      "email": null,
      "profile_url": "https://harrylaucngd.github.io"
     },
@@ -20276,13 +20303,13 @@
      "year": null,
      "focus": "Computer-aided multistep retrosynthesis for complex molecules",
      "email": null,
-     "profile_url": "http://www.linkedin.com/in/jihye-roh-77219a24a"
+     "profile_url": "https://www.linkedin.com/in/jihye-roh-77219a24a"
     },
     {
      "name": "Joules Provenzano",
      "role": "PhD student",
      "year": null,
-     "focus": "Environmental degradation pathways of complex mixtures (with Desirée Plata)",
+     "focus": "Experimental and data-driven study of environmental degradation pathways (co-advised by Desirée Plata)",
      "email": null,
      "profile_url": null
     },
@@ -20290,7 +20317,7 @@
      "name": "Kenji Walker",
      "role": "PhD student",
      "year": null,
-     "focus": "AI/ML for small-molecule drug design (HST, with Angela Koehler)",
+     "focus": "AI/ML for small-molecule drug design (HST; co-advised by Angela Koehler)",
      "email": null,
      "profile_url": "https://www.linkedin.com/in/kenjiwalker/"
     },
@@ -20306,7 +20333,7 @@
      "name": "Kevin Yu",
      "role": "PhD student",
      "year": null,
-     "focus": "Predictive chemistry, synthesis planning, cheminformatics for reaction discovery",
+     "focus": "Synthesis planning; ML and cheminformatics for reaction discovery (EECS)",
      "email": null,
      "profile_url": "https://www.linkedin.com/in/kevin-yu-854b09174/"
     },
@@ -20314,7 +20341,7 @@
      "name": "Magdalena Lederbauer",
      "role": "PhD student",
      "year": null,
-     "focus": "ML for MS structure elucidation and reaction discovery",
+     "focus": "Physics-constrained neural networks and generative models for structure elucidation and reaction discovery",
      "email": null,
      "profile_url": "https://www.linkedin.com/in/magdalena-lederbauer/"
     },
@@ -20322,7 +20349,7 @@
      "name": "Matthew Cox",
      "role": "PhD student",
      "year": null,
-     "focus": "Post-training LLMs and LLM agents for computational chemistry and materials",
+     "focus": "Post-training LLMs and LLM agents for computational chemistry and materials science",
      "email": null,
      "profile_url": "https://mcox3406.github.io"
     },
@@ -20330,7 +20357,7 @@
      "name": "Mingrou Xie",
      "role": "PhD student",
      "year": null,
-     "focus": "Reactivity in porous materials via computational chemistry and ML (with Gómez-Bombarelli)",
+     "focus": "Chemical reactivity in porous materials; catalysis for green chemistry",
      "email": null,
      "profile_url": "https://www.linkedin.com/in/xiemingrou/"
     },
@@ -20338,7 +20365,7 @@
      "name": "Mrunali Manjrekar",
      "role": "PhD student",
      "year": null,
-     "focus": "ML for small-molecule discovery and generation from mass spectra",
+     "focus": "ML for small-molecule discovery and generation from mass spectra (Computational and Systems Biology)",
      "email": null,
      "profile_url": null
     },
@@ -20348,13 +20375,13 @@
      "year": null,
      "focus": "ML for reaction mechanism elucidation and discovery",
      "email": null,
-     "profile_url": "http://www.linkedin.com/in/nicholas-casetti-3a95b9170"
+     "profile_url": "https://www.linkedin.com/in/nicholas-casetti-3a95b9170"
     },
     {
      "name": "Shitong Luo",
      "role": "PhD student",
      "year": null,
-     "focus": "Bridging ML and experiments",
+     "focus": "Bridging machine learning and experiments (EECS)",
      "email": null,
      "profile_url": "https://luost.me/"
     },
@@ -20362,7 +20389,7 @@
      "name": "Suong Tran",
      "role": "PhD student",
      "year": null,
-     "focus": "ML and data-driven synthesis planning",
+     "focus": "ML and data-driven approaches to synthesis planning",
      "email": null,
      "profile_url": "https://www.linkedin.com/in/suong-tran-6925a8195/"
     },
@@ -20378,7 +20405,7 @@
      "name": "Xiaoqi Sun",
      "role": "PhD student",
      "year": null,
-     "focus": "Autonomous data-driven synthesis and ML for reaction prediction",
+     "focus": "Autonomous data-driven synthesis; ML for reaction prediction",
      "email": null,
      "profile_url": "https://www.linkedin.com/in/xiaoqisun29/"
     },
@@ -20386,7 +20413,7 @@
      "name": "Zahmiria Johnson",
      "role": "PhD student",
      "year": null,
-     "focus": "Computational chemistry to drug development and automated labs (with Oleta Johnson)",
+     "focus": "Translating computational chemistry to drug development and automated labs (co-advised by Oleta Johnson)",
      "email": null,
      "profile_url": "https://www.linkedin.com/in/zahmiria/"
     },
@@ -20399,7 +20426,7 @@
      "profile_url": "https://www.linkedin.com/in/zhengkai-tu-51554257/"
     }
    ],
-   "department": "Chemical Engineering; Electrical Engineering and Computer Science; Schwarzman College of Computing",
+   "department": "Chemical Engineering; also EECS and Schwarzman College of Computing",
    "location": "Cambridge, MA, USA",
    "current_institution": "Massachusetts Institute of Technology",
    "members_page": "https://coley.mit.edu/people"
@@ -20881,42 +20908,38 @@
    "department_hint": "Biological Engineering",
    "id": "mit-alm",
    "url": "http://almlab.mit.edu/",
-   "focus": "The Alm Lab studies the human microbiome and its role in health and disease. It combines computational and experimental methods. Its main themes are microbial community-based therapeutics, personalized medicine and the discovery of inexpensive, noninvasive biomarkers. It also runs wastewater-based public-health surveillance, with smart sewers that monitor human activity and smart toilets that track health. Other work covers viral metagenomics (viromes), vaginal microbiome ecology and evolution with GWAS on isolate genomes, synthetic microbial communities and bioinformatics frameworks that integrate genomes, meta-omics and isolates.",
+   "focus": "The Alm Lab studies how the human microbiome affects health and disease. It combines computational and theoretical work with experimental approaches to understand and engineer microbial communities. Specific themes include therapeutics built on synthetic microbial communities, microbial ecology and evolution (for example vaginal microbes and bacterial physiology), and wastewater-based public-health surveillance ('smart sewers') with metagenomics and viral metagenomics. The lab also works on smart toilets and low-cost noninvasive biomarkers, and has a Singapore (SMART) arm.",
    "topics": [
     "human microbiome",
     "wastewater surveillance",
-    "metagenomics / virome",
-    "microbial community therapeutics",
+    "synthetic microbial communities",
+    "metagenomics",
     "microbial ecology and evolution",
-    "computational biology"
+    "noninvasive biomarkers"
    ],
    "fit": {
     "score": 2,
-    "reason": "The lab has a strong computational and metagenomic focus, but it works on microbiome and wastewater surveillance. It does not work on cancer genomics, structural variants, somatic mutations or single-cell and spatial omics, so only the general computational-genomics skills overlap."
+    "reason": "The lab shares computational and metagenomic-methods skills with the student, but it works on microbiome and wastewater surveillance, not cancer genomics, structural variants, or single-cell and spatial omics."
    },
    "flags": [
-    "The members page has no date and looks stale. Its references are COVID-era, and it still lists Eric Alm as the PI with no sign of a move. The CSB PhD page lists him as Professor of Biological Engineering, while the members page's search snippet called him an associate professor, so the page is proba",
-    "Ethan Evans is listed as a current member with no role stated, so he is excluded from the roster.",
-    "Individual profile links exist on the members page as relative paths, such as Xiao_Amy.html. I did not open them, so profile_url is null for every member.",
-    "No member emails are published on the page. Only staff emails appear, and they are not included here.",
-    "The PI's Google Scholar URL was not verified."
+    "The members page shows no last-updated date and may be stale. It is on the legacy web.mit.edu host, so verify the roster before reaching out.",
+    "Ethan Evans is listed without a stated role, so I left him out.",
+    "I did not find a Google Scholar URL, so it is null.",
+    "The PI's title is Professor on the CSB PhD page, but the lab page snippet said Associate Professor. I used the CSB page.",
+    "No move of the PI was found; MIT is confirmed on the CSB faculty page."
    ],
    "sources": [
     {
-     "title": "Eric Alm - MIT CSB PhD faculty page",
+     "title": "CSB PhD – Eric Alm",
      "url": "https://csbphd.mit.edu/faculty/eric-alm/"
     },
     {
-     "title": "Alm Lab Members",
+     "title": "Alm Lab – Lab Members",
      "url": "https://web.mit.edu/almlab/members.html"
-    },
-    {
-     "title": "Alm Lab website",
-     "url": "http://almlab.mit.edu/"
     }
    ],
    "broken_links": [],
-   "refreshed_at": "2026-12-18T16:19:50+00:00",
+   "refreshed_at": "2026-12-25T19:56:07+00:00",
    "error": null,
    "pi_profile": {
     "name": "Eric J. Alm",
@@ -20929,25 +20952,25 @@
      "name": "An-Ni Zhang",
      "role": "Postdoc",
      "year": null,
-     "focus": "Bioinformatics framework integrating genomes, meta-omics and isolates",
+     "focus": "Bioinformatics framework integrating genomes, meta-omics and isolates for the human microbiome",
      "email": null,
-     "profile_url": null
+     "profile_url": "https://web.mit.edu/almlab/anni_zhang.html"
     },
     {
      "name": "Fatima Aysha Hussain",
      "role": "Postdoc",
      "year": null,
-     "focus": "Ecology and evolution of the vaginal microbiome; isolate and genome collection for GWAS",
+     "focus": "Ecology and evolution of vaginal microbes; isolate and genome collection for GWAS",
      "email": null,
-     "profile_url": null
+     "profile_url": "https://web.mit.edu/almlab/FatimaHussain.html"
     },
     {
      "name": "Federica Armas",
      "role": "Postdoc",
      "year": null,
-     "focus": "Moving from mycobacteria and probiotics to population-level wastewater biomarkers for public health",
+     "focus": "Moving from mycobacteria and probiotics to wastewater population-level biomarkers for public health",
      "email": null,
-     "profile_url": null
+     "profile_url": "https://web.mit.edu/almlab/Federica.armas.html"
     },
     {
      "name": "Jen Nguyen",
@@ -20955,51 +20978,51 @@
      "year": null,
      "focus": "Bacterial physiology and ecology; synthetic communities and culturing protocols",
      "email": null,
-     "profile_url": null
+     "profile_url": "https://web.mit.edu/almlab/JenNguyen.html"
     },
     {
      "name": "Tu Nguyen",
      "role": "Postdoc",
      "year": null,
-     "focus": "Microbial communities in gut, respiratory, skin and reproductive tissues",
+     "focus": "Microbial communities across the body and their roles in health and disease",
      "email": null,
-     "profile_url": null
+     "profile_url": "https://web.mit.edu/almlab/lttu_nguyen.html"
     },
     {
      "name": "Wei Lin Lee",
      "role": "Postdoc",
      "year": null,
-     "focus": "Wastewater-based methods for early outbreak detection",
+     "focus": "Wastewater-based methods for early detection of infectious disease outbreaks",
      "email": null,
-     "profile_url": null
+     "profile_url": "https://web.mit.edu/almlab/weilin_lee.html"
     },
     {
      "name": "Xiaoqiong Gu",
      "role": "Postdoc",
      "year": null,
-     "focus": "Viromes, human-induced factors and public health in city ecosystems; viral metagenomics in clinical samples",
+     "focus": "Viromes, human-induced factors and public health in urban ecosystems; viral metagenomics of clinical samples",
      "email": null,
-     "profile_url": null
+     "profile_url": "https://web.mit.edu/almlab/xiaoqiong_gu.html"
     },
     {
      "name": "Amy Xiao",
      "role": "PhD student",
      "year": null,
-     "focus": "Wastewater surveillance for infectious disease; COVID-19 tracking with Biobot Analytics; viral shedding models",
+     "focus": "Wastewater surveillance for infectious disease tracking; modeling COVID-19 viral shedding",
      "email": null,
-     "profile_url": null
+     "profile_url": "https://web.mit.edu/almlab/Xiao_Amy.html"
     },
     {
      "name": "Haixin Sarah Bi",
      "role": "PhD student",
      "year": null,
-     "focus": "Not listed on the members page",
+     "focus": "Not described on the page",
      "email": null,
      "profile_url": null
     }
    ],
-   "department": "Biological Engineering; also affiliated with the Broad Institute and the SMART centre (Singapore)",
-   "location": "Cambridge, Massachusetts, USA",
+   "department": "Biological Engineering; also Computational and Systems Biology PhD program; Broad Institute associate member (per lab page)",
+   "location": "Cambridge, MA, USA",
    "current_institution": "Massachusetts Institute of Technology (MIT)",
    "members_page": "https://web.mit.edu/almlab/members.html"
   },
@@ -21924,55 +21947,60 @@
    "department_hint": "Biological Engineering",
    "id": "mit-bathe",
    "url": "http://bathebionano.org/",
-   "focus": "The lab designs DNA and RNA as sequence-programmable materials, building nanoscale structures with computational design and experiment. Medical applications include DNA-based vaccines and immunotherapies that organize antigens to focus immune responses. They also build nucleic-acid nanoparticles for targeted delivery of genetic medicines, including to the central nervous system. Other work covers DNA-templated quantum dots and quantum rods for photonics and sensing, molecular computing, DNA data storage, ambient-temperature preservation of genomic information, neuronal profiling, and functional RNA assemblies.",
+   "focus": "The lab designs programmable nanoscale materials from DNA and RNA, treating these molecules as construction materials as well as genetic information. Biomedical work includes nucleic-acid nanomaterials for immunotherapies, vaccines and targeted delivery of genetic medicines, including to the central nervous system. The lab also develops methods to profile neurons. Non-medical work uses DNA to organize molecules and quantum dots for quantum photonics, sensing and information processing, and develops molecular approaches to data storage, computing and room-temperature nucleic-acid biobanking. The lab's stated interests include computational modeling and biophysics. I did not verify its specific methods beyond these descriptions.",
    "topics": [
-    "DNA nanotechnology",
-    "RNA nanostructures",
-    "vaccines and immunotherapy",
-    "genetic medicine delivery",
+    "DNA/RNA nanotechnology",
+    "nucleic acid delivery",
     "DNA data storage",
-    "quantum photonics"
+    "quantum photonics / excitonics",
+    "computational modeling",
+    "biophysics"
    ],
    "fit": {
     "score": 1,
-    "reason": "The lab works on DNA/RNA nanomaterials, delivery and DNA data storage, with little overlap with cancer genomics, tumour sequencing, structural variants or single-cell/spatial omics. The only loose link is the computational design work, and a US lab would likely need a visa."
+    "reason": "The lab works on DNA/RNA nanomaterials, delivery and DNA data storage, with almost no overlap with cancer genomics, structural variants, tumour sequencing or single-cell/spatial omics, apart from general computational modeling."
    },
    "flags": [
-    "PI is still at MIT. The MIT BE directory and the CSB PhD program page both list him there, so no move was found.",
-    "I could not open bathebionano.org, which returned a TLS certificate mismatch. The members list is therefore empty and needs to be filled in manually from the team page.",
-    "Search snippets showed the team page has an 'alumni' heading that includes former postdocs Joseph Berleant and Beny Falkovich. Do not assume anyone on that page is current without checking the section heading.",
-    "A 2025 CV and news coverage name possible recent postdocs and students (such as Chi Chen, Xin Luo and Duy An Le), but I could not confirm their current status."
+    "PI confirmed at MIT (Biological Engineering); no move found.",
+    "Could not open bathebionano.org: its TLS certificate is invalid (served from wpengine), so the people page was not read and the roster is unverified.",
+    "The team page URL appeared in search results but was not read. Search snippets suggested it lists alumni (for example, Joseph Berleant and Reuven Falkovich as former postdocs), so any names would need checking against the live page.",
+    "Google Scholar URL not found.",
+    "A 2025 CV exists at https://meche.mit.edu/sites/default/files/cv/BatheMark-CV-2025.pdf and probably lists current members. The fetch returned only compressed PDF data, so I could not read it."
    ],
    "sources": [
     {
-     "title": "CSB PhD faculty page: Mark Bathe",
+     "title": "MIT CSB PhD - Mark Bathe",
      "url": "https://csbphd.mit.edu/faculty/mark-bathe/"
     },
     {
-     "title": "MIT BE directory: Mark Bathe",
-     "url": "https://be.mit.edu/directory/mark-bathe"
+     "title": "MIT BE - Mark Bathe",
+     "url": "https://be.mit.edu/faculty/mark-bathe/"
     },
     {
-     "title": "Bathe BioNanoLab Team (not fetched, TLS error)",
+     "title": "MIT CCSE - Mark Bathe",
+     "url": "https://cse.mit.edu/people/mark-bathe/"
+    },
+    {
+     "title": "Bathe BioNanoLab Team (search result only, not opened)",
      "url": "http://bathebionano.org/bathe-bionanolab-team/"
     },
     {
-     "title": "Bathe BioNanoLab home",
-     "url": "http://bathebionano.org/"
+     "title": "Bathe CV 2025 (MIT copy)",
+     "url": "https://meche.mit.edu/sites/default/files/cv/BatheMark-CV-2025.pdf"
     }
    ],
    "broken_links": [],
-   "refreshed_at": "2026-12-18T16:19:19+00:00",
+   "refreshed_at": "2026-12-25T19:55:40+00:00",
    "error": null,
    "pi_profile": {
     "name": "Mark Bathe",
     "title": "Professor of Biological Engineering",
-    "profile_url": "https://be.mit.edu/directory/mark-bathe",
-    "scholar_url": "https://scholar.google.com/citations?hl=en&user=ARaURTkAAAAJ&view_op=list_works&sortby=pubdate"
+    "profile_url": "https://be.mit.edu/faculty/mark-bathe/",
+    "scholar_url": null
    },
    "members": [],
-   "department": "Department of Biological Engineering; Computational and Systems Biology PhD program",
-   "location": "Cambridge, Massachusetts, USA",
+   "department": "Department of Biological Engineering; affiliated PI, MIT Center for Computational Science & Engineering",
+   "location": "Cambridge, MA, USA",
    "current_institution": "Massachusetts Institute of Technology (MIT)",
    "members_page": "http://bathebionano.org/bathe-bionanolab-team/"
   },
@@ -23260,59 +23288,51 @@
    "group": null,
    "department_hint": "EECS / IDSS",
    "id": "mit-broderick",
-   "url": "https://tamarabroderick.com/",
-   "focus": "The group develops methods to quickly, easily, and reliably quantify uncertainty and robustness in modern data analysis. Its core areas are machine learning and statistics, with an emphasis on Bayesian inference. Work includes scalable approximate Bayesian inference, nonparametric and unsupervised models, and checking whether data-analysis conclusions are sensitive to small changes in the data or the model. Alumni work includes genomics-related projects, but the homepage does not describe any current cancer or sequencing work.",
+   "url": "http://tamarabroderick.com/",
+   "focus": "The group works on quantifying uncertainty and robustness in modern, complex data analyses. Its methods centre on Bayesian inference and graphical models, with an emphasis on scalable, nonparametric and unsupervised approaches. It aims to make it fast, easy and reliable for practitioners to learn from data. The MIT CSB PhD page lists the research area as Biological Networks and Machine Learning, so applications reach into computational biology. The page I checked did not say which specific biological datasets the group uses.",
    "topics": [
     "Bayesian inference",
     "uncertainty quantification",
     "robustness / sensitivity analysis",
-    "nonparametric models",
-    "scalable machine learning",
-    "statistics"
+    "nonparametric Bayes",
+    "scalable approximate inference",
+    "statistical ML"
    ],
    "fit": {
     "score": 2,
-    "reason": "It is a methods-focused statistical ML group whose uncertainty and robustness tools could apply to genomics, but the pages I checked list no cancer genomics, sequencing, structural-variant or single-cell/spatial work, and the lab is in the US, so the student may need a visa."
+    "reason": "The group is a methods group in Bayesian ML and robustness, and its published focus doesn't include cancer genomics, structural variants or single-cell/spatial omics. Its computational biology tie is indirect, through a general statistical-methods interest, and a US visa would likely be needed."
    },
    "flags": [
-    "No move found: the PI is listed as Associate Professor with tenure at MIT.",
-    "The homepage lists current members in one combined 'PhD Students and Postdocs' list without roles, years or research descriptions. Each person's role is therefore unverified; 'PhD student' is a default label and any of them could be a postdoc.",
-    "Eric Weine's link goes to a general LIDS students page, not a personal page.",
-    "No member emails are published on the page I checked.",
-    "The CSAIL lab page (csail.mit.edu/research/broderick-lab) returned 403, and the old 'people.html' URL returned 404."
+    "No PI move found: MIT is current. The old people.csail.mit.edu/tbroderick URL redirects to tamarabroderick.com.",
+    "The group site lists PhD students and postdocs together without separating roles. I labelled all five as PhD students without checking each one, so some may be postdocs.",
+    "The group site gave no research focus or year for individual members, so those fields are null or 'not stated'.",
+    "The CSAIL Broderick Lab page was last updated in 2017, so it is outdated.",
+    "The groups.csail.mit.edu/tamaralab people page returned 403 and I could not check it."
    ],
    "sources": [
     {
-     "title": "Tamara Broderick personal/group homepage",
-     "url": "https://tamarabroderick.com/"
-    },
-    {
-     "title": "MIT EECS profile",
-     "url": "https://www.eecs.mit.edu/people/tamara-broderick"
-    },
-    {
-     "title": "MIT IDSS profile",
-     "url": "https://idss.mit.edu/staff/tamara-broderick"
-    },
-    {
-     "title": "CSAIL Broderick Lab",
-     "url": "https://www.csail.mit.edu/research/broderick-lab"
+     "title": "Tamara Broderick personal/group site",
+     "url": "http://tamarabroderick.com/"
     },
     {
      "title": "MIT CSB PhD faculty page",
      "url": "https://csbphd.mit.edu/faculty/tamara-broderick/"
     },
     {
-     "title": "Google Scholar",
-     "url": "https://scholar.google.com/citations?user=dPX0wQcAAAAJ"
+     "title": "MIT EECS profile",
+     "url": "https://www.eecs.mit.edu/people/tamara-broderick"
+    },
+    {
+     "title": "CSAIL Broderick Lab page",
+     "url": "https://www.csail.mit.edu/research/broderick-lab"
     }
    ],
    "broken_links": [],
-   "refreshed_at": "2026-12-18T16:19:35+00:00",
+   "refreshed_at": "2026-12-25T19:55:46+00:00",
    "error": null,
    "pi_profile": {
     "name": "Tamara Broderick",
-    "title": "Associate Professor (with tenure), EECS, MIT",
+    "title": "Associate Professor with tenure, Electrical Engineering & Computer Science (EECS), MIT",
     "profile_url": "https://www.eecs.mit.edu/people/tamara-broderick",
     "scholar_url": "https://scholar.google.com/citations?user=dPX0wQcAAAAJ"
    },
@@ -23321,7 +23341,7 @@
      "name": "Eric Weine",
      "role": "PhD student",
      "year": null,
-     "focus": "Not described on the homepage. The page does not say whether this person is a postdoc or a PhD student, so the role is unconfirmed.",
+     "focus": "Not stated on the page",
      "email": null,
      "profile_url": "https://lids.mit.edu/people/students"
     },
@@ -23329,7 +23349,7 @@
      "name": "Jenny Y. Huang",
      "role": "PhD student",
      "year": null,
-     "focus": "Not described on the homepage. The page does not say whether this person is a postdoc or a PhD student, so the role is unconfirmed.",
+     "focus": "Not stated on the page",
      "email": null,
      "profile_url": "https://jennyhuang19.github.io//"
     },
@@ -23337,7 +23357,7 @@
      "name": "Madelyn Andersen",
      "role": "PhD student",
      "year": null,
-     "focus": "Not described on the homepage. The page does not say whether this person is a postdoc or a PhD student, so the role is unconfirmed.",
+     "focus": "Not stated on the page",
      "email": null,
      "profile_url": "https://madelynandersen.github.io/"
     },
@@ -23345,7 +23365,7 @@
      "name": "Manuel Quintero",
      "role": "PhD student",
      "year": null,
-     "focus": "Not described on the homepage. The page does not say whether this person is a postdoc or a PhD student, so the role is unconfirmed.",
+     "focus": "Not stated on the page",
      "email": null,
      "profile_url": "https://manuelquinteroc.github.io/"
     },
@@ -23353,15 +23373,15 @@
      "name": "Shahzar Rizvi",
      "role": "PhD student",
      "year": null,
-     "focus": "Not described on the homepage. The page does not say whether this person is a postdoc or a PhD student, so the role is unconfirmed.",
+     "focus": "Not stated on the page",
      "email": null,
      "profile_url": "https://shahzarrizvi.github.io"
     }
    ],
-   "department": "EECS; LIDS; Institute for Data, Systems, and Society (IDSS); Statistics and Data Science Center; MachineLearning@MIT; MIFODS",
+   "department": "EECS; Institute for Data, Systems, and Society (IDSS); also associated with LIDS and CSAIL",
    "location": "Cambridge, Massachusetts, USA",
    "current_institution": "Massachusetts Institute of Technology (MIT)",
-   "members_page": "https://tamarabroderick.com/"
+   "members_page": "http://tamarabroderick.com/"
   },
   {
    "name": "Lieberman Lab",
