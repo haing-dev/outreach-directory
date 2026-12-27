@@ -2,9 +2,946 @@
  "weeks": [
   {
    "week": "2026-12-27",
-   "generated_at": "2026-12-27T01:42:54+00:00",
+   "generated_at": "2026-12-27T16:22:28+00:00",
    "checked": 30,
    "items": [
+    {
+     "type": "flag",
+     "entry_id": "stanford-newman",
+     "entry_name": "Newman Lab",
+     "text": "No move detected: the PI is still at Stanford and is also a CZ Biohub SF Investigator."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-newman",
+     "entry_name": "Newman Lab",
+     "text": "The members page has no last-updated date, and no emails or individual profile links are listed."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-newman",
+     "entry_name": "Newman Lab",
+     "text": "The Stanford profile lists Minji Kang as a postdoc sponsee, but the lab page lists Minji Kang as a PhD student in Computer Science. I used the lab page."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-newman",
+     "entry_name": "Newman Lab",
+     "text": "The Stanford profile also lists Ryan Goto as a doctoral program advisee, but this person is not on the lab members page, so I excluded them."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-newman",
+     "entry_name": "Newman Lab",
+     "text": "The lab page also lists two MD/PhD clinical and research fellows (Ken Chen, Tom Watkins), a medical student and a lab manager. These are not postdocs or PhD students, so I excluded them."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-ioannidis",
+     "entry_name": "Ioannidis Lab",
+     "text": "The discovery URL (dbds.stanford.edu) is only the department profile. The actual lab site is ioannidislab.ai, which I found via the Stanford Profiles page."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-ioannidis",
+     "entry_name": "Ioannidis Lab",
+     "text": "PI is still at Stanford; no move found. The title is Assistant Professor (Research), a research-track appointment, which may matter for long-term supervision."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-ioannidis",
+     "entry_name": "Ioannidis Lab",
+     "text": "No current postdocs are listed. Javier Blanco-Portillo is listed under alumni (2026) with a postdoc position elsewhere."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-ioannidis",
+     "entry_name": "Ioannidis Lab",
+     "text": "Daniel Mas Montserrat is listed as 'Chief Researcher', which is not a postdoc or PhD student role, so I excluded him. The other excluded current members are research staff, M.S. students, undergraduates, research affiliates and a visiting student."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-ioannidis",
+     "entry_name": "Ioannidis Lab",
+     "text": "The people page gives no per-person research focus, year, profile links or emails. The focus fields are marked as not listed, and the emails are null."
+    },
+    {
+     "type": "members_changed",
+     "entry_id": "stanford-gentles",
+     "entry_name": "Gentles Lab",
+     "text": "left: Emma Heaton"
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-gentles",
+     "entry_name": "Gentles Lab",
+     "text": "PI is still at Stanford, with no move found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-gentles",
+     "entry_name": "Gentles Lab",
+     "text": "The people page gives no member years, emails or individual profile links, and I could not confirm when it was last updated."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-gentles",
+     "entry_name": "Gentles Lab",
+     "text": "Emma Heaton is listed as a graduate student, but her primary affiliation is the Majeti lab and the page does not say she is in a PhD program. I left her out of the member list."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-gentles",
+     "entry_name": "Gentles Lab",
+     "text": "I did not locate the PI's Google Scholar URL, so it is null."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-gentles",
+     "entry_name": "Gentles Lab",
+     "text": "The PI's title is Research Faculty, a non-tenure-line track. Check funding and student-hosting arrangements before reaching out."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-kundaje",
+     "entry_name": "Kundaje Lab",
+     "text": "PI is still at Stanford; no move found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-kundaje",
+     "entry_name": "Kundaje Lab",
+     "text": "Members page footer says last updated 11/19/2026, so it is current."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-kundaje",
+     "entry_name": "Kundaje Lab",
+     "text": "The people page lists no emails, and most members have no focus listed."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-kundaje",
+     "entry_name": "Kundaje Lab",
+     "text": "Google Scholar URL was not verified, so it is null."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-kundaje",
+     "entry_name": "Kundaje Lab",
+     "text": "The student would likely need a visa for a US role."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-sidow",
+     "entry_name": "Sidow Lab",
+     "text": "Could not verify a current members page: sidowlab.org is now a 'domain for sale' placeholder, and the older mendel.stanford.edu/sidowlab site does not resolve. Member list left empty rather than guessed."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-sidow",
+     "entry_name": "Sidow Lab",
+     "text": "Stanford pages disagree on rank: the profile and CEHG pages say Professor, and the Bio-X page says Associate Professor (probably outdated)."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-sidow",
+     "entry_name": "Sidow Lab",
+     "text": "The PI's institution (Stanford) is confirmed, and no move was found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-sidow",
+     "entry_name": "Sidow Lab",
+     "text": "The lab's recent activity could not be checked, so contact the PI or check recent publications before reaching out."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-sidow",
+     "entry_name": "Sidow Lab",
+     "text": "Scholar URL not verified."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-wang",
+     "entry_name": "Wang Lab",
+     "text": "No institution move found: PI is still at Stanford."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-wang",
+     "entry_name": "Wang Lab",
+     "text": "The members page has no last-updated date. Its latest entry is a 02/2026 start, so it appears reasonably current."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-wang",
+     "entry_name": "Wang Lab",
+     "text": "The members page gives no individual project descriptions or profile links. Member 'focus' entries are programs or backgrounds only."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-wang",
+     "entry_name": "Wang Lab",
+     "text": "A search snippet suggested the page listed only a few members. The fetched page showed 9, and I used the fetched page."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-wang",
+     "entry_name": "Wang Lab",
+     "text": "Google Scholar profile not verified, so scholar_url is null."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-hie",
+     "entry_name": "Laboratory of Evolutionary Design",
+     "text": "No move found: Hie is still listed at Stanford (Chemical Engineering and Data Science) with an Arc Institute Innovation Investigator affiliation."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-hie",
+     "entry_name": "Laboratory of Evolutionary Design",
+     "text": "The people page gives no research focus, year or email for any member. Focus entries are department and advisor affiliations only."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-hie",
+     "entry_name": "Laboratory of Evolutionary Design",
+     "text": "Haoyu Dai (listed as 'Graduate student') and Aakarsh Vermani (PhD rotation student) are on the page but were left out of the member list."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-hie",
+     "entry_name": "Laboratory of Evolutionary Design",
+     "text": "The page's last-updated date could not be verified."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-hie",
+     "entry_name": "Laboratory of Evolutionary Design",
+     "text": "Hie's Google Scholar URL was not seen, so it is left null."
+    },
+    {
+     "type": "members_changed",
+     "entry_id": "stanford-sabatti",
+     "entry_name": "Sabatti Lab",
+     "text": "left: Sarah Zhao"
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-sabatti",
+     "entry_name": "Sabatti Lab",
+     "text": "The lab has no separate people page. The team is listed on the main lab page."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-sabatti",
+     "entry_name": "Sabatti Lab",
+     "text": "The lab page does not state a role for Alexandru Lopotenco, Sarah Zhao or Jamie Liu, so I left them out of the members list. Lopotenco works on an ARPA-H intrinsic capacity score, and Zhao on phenotype imputation for genetic studies. Both are co-advised by Candes. Liu is rotating and explores virtua"
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-sabatti",
+     "entry_name": "Sabatti Lab",
+     "text": "No member emails are published. The PI's contact is 'Sabatti AT stanford DOT edu', and the administrative associate is Natalie La Mariana (nlamaria@stanford.edu)."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-sabatti",
+     "entry_name": "Sabatti Lab",
+     "text": "The PI's profile lists her as Associate Director of HAI (2026–present). I found no sign that she has moved institutions."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-sabatti",
+     "entry_name": "Sabatti Lab",
+     "text": "A US role would likely need a visa for a Canadian student."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-wall",
+     "entry_name": "Wall Lab",
+     "text": "PI is still at Stanford; no move found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-wall",
+     "entry_name": "Wall Lab",
+     "text": "No postdocs are listed on the people page. Jae-Yoon Jung is listed as a Research Fellow (joined 2009; gene-disease associations for mental disorders) and was not counted as a postdoc."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-wall",
+     "entry_name": "Wall Lab",
+     "text": "The people page has no last-updated date and no emails. Some join dates are old (2016), so the roster may be stale."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-wall",
+     "entry_name": "Wall Lab",
+     "text": "Master's students (Marie Huynh, Ying Sun) and staff were excluded."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-wall",
+     "entry_name": "Wall Lab",
+     "text": "Scholar URL was not verified, so it is null."
+    },
+    {
+     "type": "members_changed",
+     "entry_id": "stanford-lundberg",
+     "entry_name": "Lundberg Lab",
+     "text": "left: Emily Laura Meyer"
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-lundberg",
+     "entry_name": "Lundberg Lab",
+     "text": "No PI move found: Stanford Bioengineering lists her as a recent arrival (the 'joins the Stanford Bioengineering Department' announcement), and her lab site is at Stanford."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-lundberg",
+     "entry_name": "Lundberg Lab",
+     "text": "Google Scholar URL not verified, so it is null."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-lundberg",
+     "entry_name": "Lundberg Lab",
+     "text": "The people section is an anchor on the main page, not a separate page. Its first fetch had parsing ambiguities."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-lundberg",
+     "entry_name": "Lundberg Lab",
+     "text": "Iva Sutevski and Xikun Zhang appear under the 'Alumni' heading with PhD-student roles. Their status is unclear and they are excluded from the members list. Verify before contacting them."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-lundberg",
+     "entry_name": "Lundberg Lab",
+     "text": "Emily Laura Meyer is a visiting PhD student from Copenhagen and is excluded. Several members have SciLifeLab (Stockholm) email addresses."
+    },
+    {
+     "type": "members_changed",
+     "entry_id": "stanford-witte",
+     "entry_name": "Witte Lab",
+     "text": "joined: Jane Fan"
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-witte",
+     "entry_name": "Witte Lab",
+     "text": "I could not open a lab people/members page. The guessed URLs med.stanford.edu/wittelab/people.html and med.stanford.edu/wittelab.html both returned 404."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-witte",
+     "entry_name": "Witte Lab",
+     "text": "The member list comes from the 'advisees' section of the PI's Stanford profile, not a lab roster. It may be incomplete or out of date, and I did not verify focus areas, years or emails."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-witte",
+     "entry_name": "Witte Lab",
+     "text": "The PI is still at Stanford; no move was found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-witte",
+     "entry_name": "Witte Lab",
+     "text": "A search result showed a contact page at med.stanford.edu/wittelab/contact.html, which said the lab has openings for students, postdocs and fellows. When I fetched it directly it returned 404, so it may have moved."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-witte",
+     "entry_name": "Witte Lab",
+     "text": "The profile also lists six master's students. I excluded them."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-pritchard",
+     "entry_name": "Pritchard Lab",
+     "text": "I could not confirm the PI's institution from a dated official page beyond Stanford profile listings. I found no sign of a move."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-pritchard",
+     "entry_name": "Pritchard Lab",
+     "text": "The members page has no personal links or emails. The lab contact page (contactInfo.html) was not checked."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-pritchard",
+     "entry_name": "Pritchard Lab",
+     "text": "The Google Scholar URL was not verified, so it is null."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-pritchard",
+     "entry_name": "Pritchard Lab",
+     "text": "The lab is recruiting a staff scientist and considers postdoc applications on a rolling basis."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-pritchard",
+     "entry_name": "Pritchard Lab",
+     "text": "The member list comes from a single fetch of the members page. Recent start dates (Leqi Xu July 2026, Wangjie Liu Oct 2026) suggest it is current."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-palacios",
+     "entry_name": "Palacios Lab",
+     "text": "No move found: the PI is still at Stanford, now listed as Associate Professor (a 2nd-hand biox.stanford.edu page still says Assistant Professor)."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-palacios",
+     "entry_name": "Palacios Lab",
+     "text": "The members page shows no update date, and most members have no year listed."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-palacios",
+     "entry_name": "Palacios Lab",
+     "text": "The lab site says it is recruiting undergraduate students, graduate students and postdocs, but this may be out of date."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-palacios",
+     "entry_name": "Palacios Lab",
+     "text": "No individual member emails or profile pages were found. The PI's contact email is on the lab site, but I did not include it as a member email."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-palacios",
+     "entry_name": "Palacios Lab",
+     "text": "Google Scholar URL not verified."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-salzman",
+     "entry_name": "Salzman Lab",
+     "text": "I could not open the lab members page. Every salzmanlab.stanford.edu URL I tried returned 404 to my fetcher, so the member list is incomplete and unverified. Please check the page manually."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-salzman",
+     "entry_name": "Salzman Lab",
+     "text": "The Stanford profile page for the PI mentions a leave from 2025-09-01 to 2026-06-01, which came from a search summary and not from the page. Confirm the PI's current status and whether she is taking students."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-salzman",
+     "entry_name": "Salzman Lab",
+     "text": "Search snippets of the members page showed an older roster. Conor Messer was listed as a grad student. Vicky Cepeda was listed as a Biochemistry grad student, and a 2021 news post says she joined the lab full time. Her current role is unknown, so I left her out. Linda Szabo was listed as a student, "
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-salzman",
+     "entry_name": "Salzman Lab",
+     "text": "A 2024-04-23 news post welcomed Khoa Hoang, Conor Messer and Daniel Cotte. Their roles are unknown, so I left out Hoang and Cotte."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-salzman",
+     "entry_name": "Salzman Lab",
+     "text": "Some pages list the PI as Professor of Medicine (Blood & Marrow Transplantation), which conflicts with the profile title. No move away from Stanford was found."
+    },
+    {
+     "type": "needs_review",
+     "entry_id": "stanford-salzman",
+     "entry_name": "Salzman Lab",
+     "text": "Link not found (404)",
+     "url": "http://salzmanlab.stanford.edu/"
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-huang",
+     "entry_name": "Huang Lab",
+     "text": "No move found: the PI is still at Stanford, and the Stanford Bioengineering page matches."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-huang",
+     "entry_name": "Huang Lab",
+     "text": "The members page has no last-updated date. Its footer reads © 2026, so it appears to be maintained."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-huang",
+     "entry_name": "Huang Lab",
+     "text": "The page gives no year or research focus for members, only their program or department."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-huang",
+     "entry_name": "Huang Lab",
+     "text": "Jiawei Sun's email address (jsun2019) suggests an earlier-cohort student, but this is not confirmed."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-huang",
+     "entry_name": "Huang Lab",
+     "text": "Not included: Amin Sajjadian (undergraduate), Lisa Willis (staff data scientist) and Jennifer Gucwa (lab manager)."
+    },
+    {
+     "type": "members_changed",
+     "entry_id": "stanford-rivas",
+     "entry_name": "Rivas Lab",
+     "text": "joined: Ivan Lopez, Salma Zainana; left: Jack O'Sullivan, Ruoyi Cai, Scott Oshiro"
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-rivas",
+     "entry_name": "Rivas Lab",
+     "text": "No move found: the PI is still listed at Stanford (Department of Biomedical Data Science)."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-rivas",
+     "entry_name": "Rivas Lab",
+     "text": "The lab people page (med.stanford.edu/rivaslab/People) returned a 404, and mrivas.su.domains/people also returned a 404, so no official roster could be read."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-rivas",
+     "entry_name": "Rivas Lab",
+     "text": "The three members come from the Stanford profile's advisee list. The list shows advisor and sponsor relationships and may be incomplete or out of date. Check these names before using them."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-rivas",
+     "entry_name": "Rivas Lab",
+     "text": "Search snippets of the older people page showed dated entries (for example, a 'Fall 2016' student). I left them out because they are likely alumni."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-rivas",
+     "entry_name": "Rivas Lab",
+     "text": "Google Scholar URL not verified."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-musen",
+     "entry_name": "Stanford Center for Biomedical Informatics Research (BMIR)",
+     "text": "The Musen Lab members page lists no PhD students. The other listed members are software developers, engineers and staff, which I excluded."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-musen",
+     "entry_name": "Stanford Center for Biomedical Informatics Research (BMIR)",
+     "text": "The PI's profile lists Shijie Wan as another postdoc faculty sponsorship, but that person is not on the lab page, so I did not include them."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-musen",
+     "entry_name": "Stanford Center for Biomedical Informatics Research (BMIR)",
+     "text": "The PI profile lists Kae Nurge as a doctoral advisee. This is not confirmed as a Musen Lab PhD student, so I did not include them."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-musen",
+     "entry_name": "Stanford Center for Biomedical Informatics Research (BMIR)",
+     "text": "The PI remains at Stanford. No move was found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-musen",
+     "entry_name": "Stanford Center for Biomedical Informatics Research (BMIR)",
+     "text": "The PI's profile page was truncated, so I could not find a Google Scholar link and left it null."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-covert",
+     "entry_name": "Covert Lab",
+     "text": "No move: the Stanford Bioengineering page confirms Covert is at Stanford and is department chair."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-covert",
+     "entry_name": "Covert Lab",
+     "text": "The members page footer reads © 2023 and shows no last-updated date, so the roster may be out of date. Year labels may also be stale."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-covert",
+     "entry_name": "Covert Lab",
+     "text": "The members page has no individual profile links or emails."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-covert",
+     "entry_name": "Covert Lab",
+     "text": "An older roster at web.stanford.edu/group/covert is clearly outdated and was not used."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-covert",
+     "entry_name": "Covert Lab",
+     "text": "Google Scholar URL not verified, so it is left null."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-snyder",
+     "entry_name": "Snyder Lab",
+     "text": "PI has been at Stanford Genetics since 2009 (previously at Yale 1986–2009). No move found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-snyder",
+     "entry_name": "Snyder Lab",
+     "text": "The faculty page given in discovery is a department listing. The lab's own site is med.stanford.edu/snyderlab."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-snyder",
+     "entry_name": "Snyder Lab",
+     "text": "The postdoc and graduate student pages show no last-updated date, only a ©2026 footer. I could not confirm that the lists are current."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-snyder",
+     "entry_name": "Snyder Lab",
+     "text": "The postdoc page also lists non-postdocs, which I left out: Maya Kasowski (Clinical Instructor), Sophia Rose (Instructor) and Meng Wang (Research Scientist)."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-snyder",
+     "entry_name": "Snyder Lab",
+     "text": "The postdoc page links no individual profiles. Graduate student links are LinkedIn pages."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-rusu",
+     "entry_name": "Rusu Lab",
+     "text": "The members page looks outdated and is inconsistent. It mixes current members and alumni under one heading. Several people are listed as alumni, and the page includes bios from 2019 and 2022. The postdoc and PhD rosters could not be confirmed as current."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-rusu",
+     "entry_name": "Rusu Lab",
+     "text": "The page lists Cynthia Li as a PhD student, but her bio says Master's (ICME). I excluded her as unclear."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-rusu",
+     "entry_name": "Rusu Lab",
+     "text": "Rewa Sood (former PhD candidate) and Wei Shao (former postdoc, now at the University of Florida) are alumni and are excluded. Karin Stacke (visiting PhD researcher in 2022, now at Sectra) is also excluded as an alumna."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-rusu",
+     "entry_name": "Rusu Lab",
+     "text": "Hassan Jahanandish's page entry links to Negar Golestani's LinkedIn, which is probably an error, so I left his link null."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-rusu",
+     "entry_name": "Rusu Lab",
+     "text": "The PI's Stanford profile notes a partial leave from 2026-08-01 to 2027-05-31."
+    },
+    {
+     "type": "members_changed",
+     "entry_id": "stanford-shah",
+     "entry_name": "Shah Lab",
+     "text": "joined: Francois Grolleau; left: Ali Nowroozi, Chen-Yang Su"
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-shah",
+     "entry_name": "Shah Lab",
+     "text": "No PI move found: Shah is still at Stanford."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-shah",
+     "entry_name": "Shah Lab",
+     "text": "I did not open the lab's own members page (https://shahlab.stanford.edu/doku.php?id=lab_members). The roster comes from the Stanford Computational Medicine page, so it may differ from the lab's list."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-shah",
+     "entry_name": "Shah Lab",
+     "text": "I did not open the individual profile pages, so member focus areas are mostly blank and no emails were verified."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-shah",
+     "entry_name": "Shah Lab",
+     "text": "Google Scholar URL not found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-tibshirani",
+     "entry_name": "Tibshirani Group",
+     "text": "PI is still at Stanford; no move found (profile lists Biomedical Data Science and Statistics, since 2015)."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-tibshirani",
+     "entry_name": "Tibshirani Group",
+     "text": "No dedicated lab people or members page was found. The personal site statistics.stanford.edu/~tibs/ returned a 404."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-tibshirani",
+     "entry_name": "Tibshirani Group",
+     "text": "The Stanford profile advisee list shows these people. Their current status, roles and years are unverified, so none are listed as members: doctoral advisor for Ryan Goto, Max Schuessler and Min Sun; co-advisor for Aymen Echarghaoui, Jing Shang and Ivy Zhang; doctoral program entries for Yixing Jiang"
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-tibshirani",
+     "entry_name": "Tibshirani Group",
+     "text": "No postdocs were listed on the profile."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-tibshirani",
+     "entry_name": "Tibshirani Group",
+     "text": "Daisy Yi Ding appears in search results as a Biomedical Data Science PhD candidate advised by Tibshirani. Her current status is unverified."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-dror",
+     "entry_name": "Dror Lab",
+     "text": "PI is still at Stanford; no move found. Stanford CS page lists the title as Associate Professor, while the Bio-X and lab search snippets say Professor. The title may be out of date on one of them."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-dror",
+     "entry_name": "Dror Lab",
+     "text": "The people page has no date or 'last updated' information, so the roster may be stale."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-dror",
+     "entry_name": "Dror Lab",
+     "text": "The people page gives no research focus or year for members, and the LinkedIn links on it were not captured. Member profile_url is therefore null."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-dror",
+     "entry_name": "Dror Lab",
+     "text": "Google Scholar URL was not verified, so it is null."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-linderman",
+     "entry_name": "Linderman Lab",
+     "text": "No move found: the PI is still listed at Stanford."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-linderman",
+     "entry_name": "Linderman Lab",
+     "text": "The /people/ URL returns 404. Members are listed in the Group section of the main page."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-linderman",
+     "entry_name": "Linderman Lab",
+     "text": "The members page gives no years, research focus or emails for individuals. Most profile links are LinkedIn."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-linderman",
+     "entry_name": "Linderman Lab",
+     "text": "Only the PI's email is listed on the page (scott.linderman@stanford.edu). It is not included in the members list."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-linderman",
+     "entry_name": "Linderman Lab",
+     "text": "The US location may require a visa for the student."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-yeung-levy",
+     "entry_name": "Medical AI and Computer Vision Lab",
+     "text": "PI is still at Stanford, so no move was found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-yeung-levy",
+     "entry_name": "Medical AI and Computer Vision Lab",
+     "text": "A Stanford School of Medicine directory listing appears to show the PI on partial leave from 2026-09-01 to 2027-02-28. The listing was jumbled, so confirm before relying on it."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-yeung-levy",
+     "entry_name": "Medical AI and Computer Vision Lab",
+     "text": "The lab accepts rotation PhD students already admitted to Stanford, and postdocs by email. It warns that it may not be able to respond to outside inquiries."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-yeung-levy",
+     "entry_name": "Medical AI and Computer Vision Lab",
+     "text": "The people page gave no research focus, year or email for any member. Those fields are null or marked unverified."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-yeung-levy",
+     "entry_name": "Medical AI and Computer Vision Lab",
+     "text": "The people page URL was inferred from the site's relative navigation links, and its fetched content did not state its own address."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-montgomery",
+     "entry_name": "Montgomery Lab",
+     "text": "No PI move found: the Stanford profile lists Stanford as current."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-montgomery",
+     "entry_name": "Montgomery Lab",
+     "text": "The members page has 'Postdocs' and 'Graduate Students' sections, but the names did not load in the fetched text, so the roster is unverified and the members list is empty. Check the page in a browser."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-montgomery",
+     "entry_name": "Montgomery Lab",
+     "text": "The lab's med.stanford.edu People page only redirects to the GitHub-hosted roster."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-montgomery",
+     "entry_name": "Montgomery Lab",
+     "text": "The PI is co-director of an NHGRI PhD T32 training grant and Faculty Director of Graduate Admissions for the Biomedical Data Science program."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-montgomery",
+     "entry_name": "Montgomery Lab",
+     "text": "No Google Scholar URL was seen, so scholar_url is null."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-quake",
+     "entry_name": "Quake Lab",
+     "text": "No PI move found: still at Stanford, and also Co-President of the Chan Zuckerberg Biohub."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-quake",
+     "entry_name": "Quake Lab",
+     "text": "The people page gives no research focus, years or member emails, and I did not open the individual profile pages. Member focus lines are therefore mostly blank."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-quake",
+     "entry_name": "Quake Lab",
+     "text": "The only email on the page is the lab contact, ltdunn@stanford.edu (Laura Dunn, administrator), so it is not listed in the members' fields."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-quake",
+     "entry_name": "Quake Lab",
+     "text": "I did not open the lab's Research Overview page, so the focus text is unverified."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-quake",
+     "entry_name": "Quake Lab",
+     "text": "The Google Scholar URL was not found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-plevritis",
+     "entry_name": "Plevritis Lab",
+     "text": "PI is still at Stanford (also Chair of Biomedical Data Science); no move found."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-plevritis",
+     "entry_name": "Plevritis Lab",
+     "text": "Individual profile pages give few research details, so member focus entries are sparse."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-plevritis",
+     "entry_name": "Plevritis Lab",
+     "text": "Asmita Sood's role is inconsistent between sources (MS vs PhD)."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-plevritis",
+     "entry_name": "Plevritis Lab",
+     "text": "Excluded from the list: Elizabeth Miller (rotation student), Jeremy Edwards (visiting scholar), and staff Anum Khan, Zahra Mesrizadeh, Anna Kaur and Corinne Beck."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-plevritis",
+     "entry_name": "Plevritis Lab",
+     "text": "PI's Google Scholar URL was not verified, so it is null."
+    },
+    {
+     "type": "members_changed",
+     "entry_id": "stanford-hernandez-boussard",
+     "entry_name": "Hernandez-Boussard Lab",
+     "text": "joined: Namu Park, Yanran Wang, Yeon Mi Hwang"
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-hernandez-boussard",
+     "entry_name": "Hernandez-Boussard Lab",
+     "text": "The PI is still at Stanford. No move was found. The profile lists her as Associate Dean of Research since 2022."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-hernandez-boussard",
+     "entry_name": "Hernandez-Boussard Lab",
+     "text": "The people page lists no research focus, year or individual profile links for members. The member focus entries above are only the program or department affiliations shown there."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-hernandez-boussard",
+     "entry_name": "Hernandez-Boussard Lab",
+     "text": "The lab is currently recruiting a postdoc (open position page on the lab site)."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-hernandez-boussard",
+     "entry_name": "Hernandez-Boussard Lab",
+     "text": "I did not find or verify a Google Scholar URL, so scholar_url is null."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-hernandez-boussard",
+     "entry_name": "Hernandez-Boussard Lab",
+     "text": "The people page has no last-updated date. It lists master's and undergraduate students and staff, who are excluded here."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-qiu",
+     "entry_name": "Qiu Lab",
+     "text": "No PI move: the PI is still at Stanford. The lab started on 2023-12-16 according to Stanford sources."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-qiu",
+     "entry_name": "Qiu Lab",
+     "text": "The members page has no last-updated date, only a '© 2026' footer."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-qiu",
+     "entry_name": "Qiu Lab",
+     "text": "The members page gives no research focus or year for current members. Only the general lab address xiaojie@stanford.edu is listed, and no individual emails."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-qiu",
+     "entry_name": "Qiu Lab",
+     "text": "Google Scholar URL not verified, so it is null."
+    },
+    {
+     "type": "flag",
+     "entry_id": "stanford-qiu",
+     "entry_name": "Qiu Lab",
+     "text": "The PI's 2024 NIH Director's New Innovator Award is listed on the Stanford profile. Profile links for members are relative paths on the lab site, which I resolved against devo-evo.com. I did not open the individual profile pages."
+    },
     {
      "type": "flag",
      "entry_id": "mit-shalek",
